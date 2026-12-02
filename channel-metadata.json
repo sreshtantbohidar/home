@@ -1579,6 +1579,18 @@
       "tvg-language": "fra",
       "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionTV.ru.webp",
       "tvg-name": "FashionTV (Russia)"
+    },
+    "FashionTV Paris L'Original (480p fallback)": {
+      "group-title": "Lifestyle",
+      "tvg-id": "FashionTVParisLOriginal.fr@SD",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionTVParisLOriginal.fr.webp",
+      "tvg-name": "FashionTV Paris L'Original (480p)"
+    },
+    "FashionTV Paris L'Original": {
+      "group-title": "Lifestyle",
+      "tvg-id": "FashionTVParisLOriginal.fr@SD",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionTVParisLOriginal.fr.webp",
+      "tvg-name": "FashionTV Paris L'Original"
     }
   }
 }
