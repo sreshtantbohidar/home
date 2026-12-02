@@ -1,0 +1,49 @@
+{
+  "checked_date": "2026-12-02",
+  "category": "Hindi Entertainment",
+  "channels_checked": 23,
+  "failed_original_entries": 7,
+  "repaired_entries": [
+    {
+      "channel": "Colors HD",
+      "old_url": "http://202.70.146.135:8000/play/a00b/index.m3u8",
+      "new_url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ColorsAPAC.m3u8",
+      "decoded_seconds": 8,
+      "identity_verified": true
+    },
+    {
+      "channel": "& Tv",
+      "old_url": "https://drk6xq0vhn.gpcdn.net/live/and_tv_hd_abr/index.m3u8",
+      "new_url": "https://3f56f997.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/U2Ftc3VuZy1nYl9BbmRUVl9ITFM/playlist.m3u8",
+      "decoded_seconds": 8,
+      "identity_verified": true
+    },
+    {
+      "channel": "Anmol TV",
+      "old_url": "https://drk6xq0vhn.gpcdn.net/live/zee_anmol_abr/index.m3u8",
+      "new_url": "http://103.175.73.12:8080/live/256/256_0.m3u8",
+      "decoded_seconds": 8,
+      "identity_verified": true
+    },
+    {
+      "channel": "Manoranjan TV",
+      "old_url": "https://streams.tangotv.in/MANORANJANTV/ORIGIN/index.m3u8",
+      "new_url": "https://cdn.pishow.tv/ott/live/1013/master.m3u8",
+      "decoded_seconds": 8,
+      "identity_verified": true
+    }
+  ],
+  "unresolved": [
+    "Sony SAB",
+    "Star Plus HD",
+    "Zee Tv"
+  ],
+  "notes": [
+    "Replacement feeds decoded 8 seconds of audio and video; channel identities checked against on-screen logos.",
+    "Colors replacement is SD; display label and guide identity adjusted accordingly.",
+    "Sony SAB candidate rejected: decoded sample shows static with a placeholder watermark rather than the channel.",
+    "Other categories left unchanged. Stream checks are snapshots from this network, not continuous playback guarantees.",
+    "Colors APAC and &TV UK are regional feeds and are labeled explicitly; schedules may differ from Indian domestic feeds.",
+    "Sony SAB existing alternate passes transport checks but shows static; it was not used as a replacement."
+  ]
+}

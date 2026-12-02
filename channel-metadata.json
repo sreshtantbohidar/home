@@ -1522,6 +1522,16 @@
       "tvg-name": "World Fashion Channel International",
       "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/WorldFashionChannelInternational.ru.webp",
       "tvg-language": "English"
+    },
+    "Colors (SD, APAC)": {
+      "tvg-name": "Colors",
+      "tvg-id": "Colors.in",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Colors.in.webp"
+    },
+    "&TV (UK)": {
+      "tvg-name": "&TV",
+      "tvg-id": "&TV.HD.in",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/AndTV.in.webp"
     }
   }
 }
