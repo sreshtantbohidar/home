@@ -539,3 +539,7 @@ http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/97242/hls/pl.m3u8
 http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/97493/hls/pl.m3u8
 #EXTINF:-1 group-title="Lifestyle" tvg-name="EroLuxe POV",EroLuxe POV
 http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/97184/hls/pl.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-id="PlayboyTV.us@SD" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/PlayboyTV.webp" tvg-name="Playboy TV",Playboy TV SD
+http://5.57.74.130:8000/play/a0c8/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-id="PlayboyTV.us@HD" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/PlayboyTV.webp" tvg-name="Playboy TV",Playboy TV HD
+http://5.57.74.130:8000/play/a0ez/index.m3u8
