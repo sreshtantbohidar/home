@@ -1,0 +1,62 @@
+[
+  {
+    "name": "Sony SAB HD (1080p) [Geo-blocked]",
+    "url": "https://sl.vodep39240327.workers.dev/channel/SONY%20SAB%20HD.m3u8",
+    "attributes": {
+      "group-title": "Hindi Entertainment",
+      "tvg-id": "Sony.SAB.HD.in",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/SonySAB.in.webp",
+      "tvg-name": "Sony SAB"
+    },
+    "directives": [],
+    "category": "Hindi Entertainment",
+    "checked_date": "2026-12-02",
+    "reason": "Static placeholder instead of channel content",
+    "status": "backlog"
+  },
+  {
+    "name": "Sony Sab HD",
+    "url": "https://drk6xq0vhn.gpcdn.net/live/sub_hd_abr/index.m3u8",
+    "attributes": {
+      "group-title": "Hindi Entertainment",
+      "tvg-id": "Sony.SAB.HD.in",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/SonySAB.in.webp",
+      "tvg-name": "Sony SAB"
+    },
+    "directives": [],
+    "category": "Hindi Entertainment",
+    "checked_date": "2026-12-02",
+    "reason": "HTTP 404 Not Found",
+    "status": "backlog"
+  },
+  {
+    "name": "Star Plus HD",
+    "url": "http://202.70.146.135:8000/play/a009/index.m3u8",
+    "attributes": {
+      "group-title": "Hindi Entertainment",
+      "tvg-id": "Star.Plus.HD.in",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StarPlus.in.webp",
+      "tvg-name": "StarPlus"
+    },
+    "directives": [],
+    "category": "Hindi Entertainment",
+    "checked_date": "2026-12-02",
+    "reason": "HTTP 403 Forbidden",
+    "status": "backlog"
+  },
+  {
+    "name": "Zee Tv",
+    "url": "https://drk6xq0vhn.gpcdn.net/live/zee_tv_hd_abr/index.m3u8",
+    "attributes": {
+      "group-title": "Hindi Entertainment",
+      "tvg-id": "Zee.TV.in",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ZeeTV.in.webp",
+      "tvg-name": "Zee TV"
+    },
+    "directives": [],
+    "category": "Hindi Entertainment",
+    "checked_date": "2026-12-02",
+    "reason": "HTTP 404 Not Found",
+    "status": "backlog"
+  }
+]

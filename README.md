@@ -6,6 +6,10 @@ A categorized M3U playlist for Next Gen and other compatible IPTV players.
 - [Combined programme guide](https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/guide.xml.gz)
 - Sources: Odia, Doordarshan, News, Hindi Music, English Music, Hindi Entertainment, English Entertainment, Movies, English Movies, Kids, Sports, Knowledge and Lifestyle under `sources/`.
 
+## December 2, 2026: offline Hindi Entertainment backlog
+
+Moved four unusable entries (two Sony SAB links, Star Plus HD and Zee TV) out of the active playlist. Their original URLs and metadata remain in [the backlog playlist](backlog/hindi-entertainment.m3u), with [check results and reasons](backlog/hindi-entertainment.json), for later research. Backlog files are excluded from scheduled playlist generation. The active playlist now has **276 unique streams**. No other channels were changed. Refresh the playlist in Next Gen to load this change.
+
 ## November 1, 2026: entertainment, fashion and cartoons
 
 Added **39 playback-verified channels**: 10 English Entertainment, 10 Hindi Entertainment, 9 Lifestyle and 10 Kids. The playlist now has **280 unique streams**, all with local icons.
