@@ -1,0 +1,697 @@
+{
+  "date": "2026-12-02",
+  "added": [
+    "CCTV-Women's Fashion (1080p)",
+    "Code Fashion TV (1080p)"
+  ],
+  "verified_full_hd": [
+    {
+      "name": "FashionTV Secrets (1080p)",
+      "url": "https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67c0c39764ad6f7dab07aa0b&AV_APPNAME=[ADS.APP_NAME]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_CCPA=[ADS.US_PRIVACY]&AV_CLIENT_SECTION=ftv_secrets&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_CAT=IAB7&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_EPISODE=&AV_CONTENT_GENRE=fashion+and+lifestyle&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_KEYWORDS=&AV_CONTENT_LANGUAGE=en&AV_CONTENT_LENGTH=&AV_CONTENT_NETWORK=&AV_CONTENT_PROVIDER=FTV&AV_CONTENT_RATING=R&AV_CONTENT_SEASON=&AV_CONTENT_SERIES=&AV_CONTENT_TITLE=&AV_CONTENT_URL=&AV_DNT=[ADS.DNT]&AV_GDPR=[ADS.GDPR]&AV_HEIGHT=[ADS.H]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_OSVERS=[ADS.DEVICE_OSV]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_VAUTH=[ADS.VAUTH]&AV_WIDTH=[ADS.W]&Content_Id=[ADS.ADS_CONTENTID]&ads.vidaa_ads_param=1191723366&cb=[CACHEBUSTER]&content_channel_name=ftv+-fashiontv+Secrets&content_livestream=1",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "FashionTVSecrets.fr@HD",
+        "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionTVSecrets.fr.webp",
+        "tvg-name": "FashionTV Secrets"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "codec_name": "scte_35",
+          "codec_type": "data"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "codec_name": "scte_35",
+          "codec_type": "data"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 854,
+          "height": 480
+        },
+        {
+          "codec_name": "scte_35",
+          "codec_type": "data"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "codec_name": "scte_35",
+          "codec_type": "data"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "codec_name": "scte_35",
+          "codec_type": "data"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "codec_name": "scte_35",
+          "codec_type": "data"
+        }
+      ],
+      "decoded_seconds": 5.008,
+      "status": "playback_ok",
+      "full_hd_verified": true,
+      "verified_width": 1920,
+      "verified_height": 1080,
+      "hd_decoded_seconds": 8.016,
+      "hd_error": ""
+    },
+    {
+      "name": "FashionTV (Russia)",
+      "url": "http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "FashionTV.ru@SD",
+        "tvg-language": "fra",
+        "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionTV.ru.webp",
+        "tvg-name": "FashionTV (Russia)"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 480,
+          "height": 270
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 640,
+          "height": 360
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1024,
+          "height": 576
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        }
+      ],
+      "decoded_seconds": 5.0,
+      "status": "playback_ok",
+      "full_hd_verified": true,
+      "verified_width": 1920,
+      "verified_height": 1080,
+      "hd_decoded_seconds": 8.0,
+      "hd_error": ""
+    },
+    {
+      "name": "CCTV-Women's Fashion",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "CCTVWomensFashion.cn",
+        "tvg-name": "CCTV-Women's Fashion"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        }
+      ],
+      "decoded_seconds": 5.0,
+      "status": "playback_ok",
+      "frame": ".runtime\\hindi-repair-dec02\\fashion-new-frames\\CCTVWomensFashion.cn.jpg",
+      "full_hd_verified": true,
+      "verified_width": 1920,
+      "verified_height": 1080,
+      "hd_decoded_seconds": 8.0,
+      "hd_error": ""
+    },
+    {
+      "name": "Code Fashion TV",
+      "url": "https://cdn2.invivo.bg/Codefashion_5500/index.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "CodeFashionTV.bg",
+        "tvg-name": "Code Fashion TV"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1024,
+          "height": 576
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "decoded_seconds": 5.0,
+      "status": "playback_ok",
+      "frame": ".runtime\\hindi-repair-dec02\\fashion-new-frames\\CodeFashionTV.bg.jpg",
+      "full_hd_verified": true,
+      "verified_width": 1920,
+      "verified_height": 1080,
+      "hd_decoded_seconds": 8.0,
+      "hd_error": ""
+    }
+  ],
+  "uhd_verified": false,
+  "candidate_checks": [
+    {
+      "name": "CCTV-Women's Fashion",
+      "url": "http://223.110.245.169/PLTV/4/224/3221227026/index.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "CCTVWomensFashion.cn",
+        "tvg-name": "CCTV-Women's Fashion"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [],
+      "status": "failed",
+      "error": "[tcp @ 000000000075c540] Connection to tcp://223.110.245.169:80 failed: Error number -138 occurred\nhttp://223.110.245.169/PLTV/4/224/3221227026/index.m3u8: Error number -138 occurred\n"
+    },
+    {
+      "name": "CCTV-Women's Fashion",
+      "url": "http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "CCTVWomensFashion.cn",
+        "tvg-name": "CCTV-Women's Fashion"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        }
+      ],
+      "decoded_seconds": 5.0,
+      "status": "playback_ok"
+    },
+    {
+      "name": "Code Fashion TV",
+      "url": "https://cdn2.invivo.bg/Codefashion_5500/index.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "CodeFashionTV.bg",
+        "tvg-name": "Code Fashion TV"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1024,
+          "height": 576
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080
+        }
+      ],
+      "decoded_seconds": 5.0,
+      "status": "playback_ok"
+    },
+    {
+      "name": "Fashion",
+      "url": "http://stream.mcquack.net/288/index.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "Fashion.ua",
+        "tvg-name": "Fashion"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [],
+      "status": "failed",
+      "error": "http://stream.mcquack.net/288/index.m3u8: Server returned 403 Forbidden (access denied)\n"
+    },
+    {
+      "name": "FashionTV",
+      "url": "http://163.61.226.31:9981/stream/channelid/943090988?profile=pass",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "FashionTV.in",
+        "tvg-name": "FashionTV"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [],
+      "status": "failed",
+      "error": "[http @ 00000000006a8680] Error reading HTTP response: End of file\nhttp://163.61.226.31:9981/stream/channelid/943090988?profile=pass: End of file\n"
+    },
+    {
+      "name": "FashionTV",
+      "url": "https://fta.ektv.in/live/144/144_0.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "FashionTV.in",
+        "tvg-name": "FashionTV"
+      },
+      "directives": [
+        "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+      ],
+      "category": "Lifestyle",
+      "streams": [],
+      "status": "failed",
+      "error": "https://fta.ektv.in/live/144/144_0.m3u8: Server returned 404 Not Found\n"
+    },
+    {
+      "name": "FashionTV",
+      "url": "https://fta.ektv.in/live/332/master.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "FashionTV.in",
+        "tvg-name": "FashionTV"
+      },
+      "directives": [
+        "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/147.0.0.0 Safari/537.36"
+      ],
+      "category": "Lifestyle",
+      "streams": [],
+      "status": "failed",
+      "error": "https://fta.ektv.in/live/332/master.m3u8: Server returned 404 Not Found\n"
+    },
+    {
+      "name": "FashionTV",
+      "url": "https://mumt01.tangotv.in/O5aw8Zn3FASHIONTV/index.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "FashionTV.in",
+        "tvg-name": "FashionTV"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [],
+      "status": "failed",
+      "error": "https://mumt01.tangotv.in/O5aw8Zn3FASHIONTV/index.m3u8: Server returned 404 Not Found\n"
+    },
+    {
+      "name": "FashionTV",
+      "url": "https://samitaorigin.tangotv.in/FASHIONTV/SAMITAORIGIN/index.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "FashionTV.in",
+        "tvg-name": "FashionTV"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [],
+      "status": "failed",
+      "error": "[tls @ 00000000007c44c0] Error in the pull function.\n[tls @ 00000000007c44c0] IO error: Error number -138 occurred\n[https @ 0000000000865040] Error reading HTTP response: Error number -138 occurred\nhttps://samitaorigin.tangotv.in/FASHIONTV/SAMITAORIGIN/index.m3u8: Error number -138 occurred\n"
+    },
+    {
+      "name": "Fashion TV",
+      "url": "http://stream.mcquack.net/287/index.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "FashionTV.ua",
+        "tvg-name": "Fashion TV"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [],
+      "status": "failed",
+      "error": "http://stream.mcquack.net/287/index.m3u8: Server returned 403 Forbidden (access denied)\n"
+    },
+    {
+      "name": "FashionTV Europe",
+      "url": "https://68f1accef2154d2195cae87dec183843.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_FashionTV/playlist.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "FashionTVEurope.fr",
+        "tvg-name": "FashionTV Europe"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [],
+      "status": "failed",
+      "error": "https://68f1accef2154d2195cae87dec183843.mediatailor.us-east-1.amazonaws.com/v1/master/44f73ba4d03e9607dcd9bebdcb8494d86964f1d8/RakutenTV-eu_FashionTV/playlist.m3u8: Server returned 5XX Server Error reply\n"
+    },
+    {
+      "name": "FashionTV UHD",
+      "url": "https://fash2043.cloudycdn.services//slive/_definst_/ftv_ftv_4k_hevc_73d_42080_default_466_hls.smil/playlist.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "FashionTVUHD.fr"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [],
+      "status": "failed",
+      "error": "[tcp @ 00000000006ea2c0] Failed to resolve hostname fash2043.cloudycdn.services: The name does not resolve for the supplied parameters\nhttps://fash2043.cloudycdn.services//slive/_definst_/ftv_ftv_4k_hevc_73d_42080_default_466_hls.smil/playlist.m3u8: I/O error\n"
+    },
+    {
+      "name": "FashionTV UHD",
+      "url": "https://fash2043.cloudycdn.services/slive/ftv_ftv_4k_hevc_73d_42080_default_466_hls.smil/playlist.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "FashionTVUHD.fr"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [],
+      "status": "failed",
+      "error": "[tcp @ 00000000007b4c00] Failed to resolve hostname fash2043.cloudycdn.services: The name does not resolve for the supplied parameters\nhttps://fash2043.cloudycdn.services/slive/ftv_ftv_4k_hevc_73d_42080_default_466_hls.smil/playlist.m3u8: I/O error\n"
+    },
+    {
+      "name": "UHD candidate identity unverified",
+      "url": "https://d18dyiwu97wm6q.cloudfront.net/playlist2160p.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [],
+      "status": "failed",
+      "error": "[tcp @ 0000000000755a40] Failed to resolve hostname d18dyiwu97wm6q.cloudfront.net: The name does not resolve for the supplied parameters\nhttps://d18dyiwu97wm6q.cloudfront.net/playlist2160p.m3u8: I/O error\n"
+    },
+    {
+      "name": "FashionTV Thailand",
+      "url": "http://110.164.192.112:1935/LiveStream/fashiontv_live1.stream/playlist.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [],
+      "status": "failed",
+      "error": "[tcp @ 0000000000166300] Connection to tcp://110.164.192.112:1935 failed: Error number -138 occurred\nhttp://110.164.192.112:1935/LiveStream/fashiontv_live1.stream/playlist.m3u8: Error number -138 occurred\n"
+    },
+    {
+      "name": "FashionTV Secrets (1080p)",
+      "url": "https://ssai.aniview.com/api/v1/hls/stream.m3u8?AVS_SSAIID=67c0c39764ad6f7dab07aa0b&AV_APPNAME=[ADS.APP_NAME]&AV_APPPKGNAME=[ADS.APP_BUNDLE]&AV_APPSTOREURL=[ADS.APP_STORE_URL]&AV_CCPA=[ADS.US_PRIVACY]&AV_CLIENT_SECTION=ftv_secrets&AV_CONSENT=[ADS.GDPR_CONSENT]&AV_CONTENT_CAT=IAB7&AV_CONTENT_CHANNEL=&AV_CONTENT_CONTEXT=&AV_CONTENT_EPISODE=&AV_CONTENT_GENRE=fashion+and+lifestyle&AV_CONTENT_ID=[ADS.VIDAA_ADS_CONTENTID]&AV_CONTENT_KEYWORDS=&AV_CONTENT_LANGUAGE=en&AV_CONTENT_LENGTH=&AV_CONTENT_NETWORK=&AV_CONTENT_PROVIDER=FTV&AV_CONTENT_RATING=R&AV_CONTENT_SEASON=&AV_CONTENT_SERIES=&AV_CONTENT_TITLE=&AV_CONTENT_URL=&AV_DNT=[ADS.DNT]&AV_GDPR=[ADS.GDPR]&AV_HEIGHT=[ADS.H]&AV_IDFA=[ADS.IFA]&AV_IFA_TYPE=[ADS.IFA_TYPE]&AV_LANGUAGE=[ADS.DEVICE_LANGUAGE]&AV_OSVERS=[ADS.DEVICE_OSV]&AV_RTB_DEVICE_TYPE=[ADS.DEVICE_TYPE]&AV_VAUTH=[ADS.VAUTH]&AV_WIDTH=[ADS.W]&Content_Id=[ADS.ADS_CONTENTID]&ads.vidaa_ads_param=1191723366&cb=[CACHEBUSTER]&content_channel_name=ftv+-fashiontv+Secrets&content_livestream=1",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "FashionTVSecrets.fr@HD",
+        "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionTVSecrets.fr.webp",
+        "tvg-name": "FashionTV Secrets"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "codec_name": "scte_35",
+          "codec_type": "data"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "codec_name": "scte_35",
+          "codec_type": "data"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 854,
+          "height": 480
+        },
+        {
+          "codec_name": "scte_35",
+          "codec_type": "data"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "codec_name": "scte_35",
+          "codec_type": "data"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "codec_name": "scte_35",
+          "codec_type": "data"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "codec_name": "scte_35",
+          "codec_type": "data"
+        }
+      ],
+      "decoded_seconds": 5.008,
+      "status": "playback_ok"
+    },
+    {
+      "name": "FashionTV (Russia)",
+      "url": "http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "FashionTV.ru@SD",
+        "tvg-language": "fra",
+        "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionTV.ru.webp",
+        "tvg-name": "FashionTV (Russia)"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 480,
+          "height": 270
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 640,
+          "height": 360
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1024,
+          "height": 576
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        }
+      ],
+      "decoded_seconds": 5.0,
+      "status": "playback_ok"
+    }
+  ],
+  "active_streams": 246,
+  "notes": [
+    "Highest advertised 1920x1080 video rendition explicitly selected and decoded for eight seconds with audio; new channel identities confirmed visually.",
+    "Existing FashionTV Secrets and FashionTV Russia have working Full HD renditions; Russia label made explicit without changing its adaptive master URL.",
+    "FashionTV Paris remains the working 480p variant. No verified 4K source was found; UHD candidates were not added.",
+    "New channels carry Bulgarian and Chinese programming, respectively; language tags and local WebP logos included.",
+    "Both README files remain empty; backlog layout unchanged.",
+    "Short sample checks are not a continuous playback or regional-availability guarantee."
+  ]
+}

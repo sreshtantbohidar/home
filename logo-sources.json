@@ -1931,5 +1931,19 @@
     "names": [
       "World Fashion Channel International"
     ]
+  },
+  "CCTVWomensFashion.cn": {
+    "file": "logos/CCTVWomensFashion.cn.webp",
+    "source": "https://i.imgur.com/FVbP0aP.png",
+    "names": [
+      "CCTV-Women's Fashion (1080p)"
+    ]
+  },
+  "CodeFashionTV.bg": {
+    "file": "logos/CodeFashionTV.bg.webp",
+    "source": "https://i.imgur.com/mVc2g64.png",
+    "names": [
+      "Code Fashion TV (1080p)"
+    ]
   }
 }

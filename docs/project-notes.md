@@ -6,6 +6,12 @@ A categorized M3U playlist for Next Gen and other compatible IPTV players.
 - [Combined programme guide](https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/guide.xml.gz)
 - Sources: Odia, Doordarshan, News, Hindi Music, English Music, Hindi Entertainment, English Entertainment, Movies, English Movies, Kids, Sports, Knowledge and Lifestyle under `sources/`.
 
+## December 2, 2026: verified Full HD fashion feeds
+
+Added **Code Fashion TV (1080p)**, a Bulgarian fashion channel, and **CCTV Women’s Fashion (1080p)**, a Chinese fashion/lifestyle channel, with local logos and language metadata. Their actual highest 1920×1080 renditions decoded for eight seconds with audio; channel identities were visually checked. Existing **FashionTV Secrets (1080p)** and **FashionTV (Russia, 1080p)** also passed Full HD decoding. Their adaptive source URLs remain unchanged.
+
+No working FashionTV UHD/4K stream was verified. FashionTV Paris stays on its verified 480p fallback. The active playlist now contains **246 unique streams**. [Checks](../reports/fashion-fullhd-expansion-2026-12-02.json). README files remain empty.
+
 ## December 2, 2026: Lifestyle repairs and flat backlog
 
 Restored **Kaloopy (1080p)** from its [official player](https://tv.kaloopy.com/) and **FashionTV Paris L'Original (480p)** from the working advertised rendition of its [official live stream](https://www.fashiontv.com/live). Higher FashionTV variants failed; the quality label reflects the working feed. Both passed five-second audio/video decoding and visual identity checks. The playlist now has **244 unique active streams**. [Repair details](../reports/lifestyle-repair-2026-12-02.json).
