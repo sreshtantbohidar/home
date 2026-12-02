@@ -38,3 +38,5 @@ https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/video
 http://38.75.136.137:98/gslb/dsdqpub/nxss.m3u8?auth=testpub
 #EXTINF:-1 group-title="Lifestyle" tvg-id="CodeFashionTV.bg" tvg-language="Bulgarian" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/CodeFashionTV.bg.webp" tvg-name="Code Fashion TV",Code Fashion TV (1080p)
 https://cdn2.invivo.bg/Codefashion_5500/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-name="Eroluxe",Eroluxe
+http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/95620/hls/pl.m3u8
