@@ -148,6 +148,22 @@ https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-472500/abpnews/master.m3u8
 https://cdn.pishow.tv/ott/live/1053/master.m3u8
 #EXTINF:-1 group-title="News" tvg-id="News.9.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/News9Live.in.webp" tvg-name="News9Live",News9Live
 https://amg01106-amg01106c3-amgplt0844.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01106-amg01106c3-amgplt0844/playlist.m3u8
+#EXTINF:-1 group-title="News" tvg-id="Bharat24.in" tvg-language="Hindi" tvg-name="Bharat24",Bharat24
+https://cdn.ottlive.co.in/bharat24/index.m3u8
+#EXTINF:-1 group-title="News" tvg-id="CNBCAwaaz.in" tvg-language="Hindi" tvg-name="CNBC Awaaz",CNBC Awaaz
+https://n18syndication.akamaized.net/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/master.m3u8
+#EXTINF:-1 group-title="News" tvg-id="CNBCTV18.in" tvg-language="English" tvg-name="CNBC TV18",CNBC TV18
+https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8
+#EXTINF:-1 group-title="News" tvg-id="GoodNewsToday.in" tvg-language="Hindi" tvg-name="Good News Today",Good News Today
+https://cc-89m9zu7a2upfe.akamaized.net/hls/live/2016145/gnt/gntlive/playlist.m3u8
+#EXTINF:-1 group-title="News" tvg-id="NewsNation.in" tvg-language="Hindi" tvg-name="News Nation",News Nation
+https://nn-khabriyatv.originein.in/nntv/national/master_nnna_khabriyatv.m3u8
+#EXTINF:-1 group-title="News" tvg-id="TimesNowNavbharat.in" tvg-language="Hindi" tvg-name="Times Now Navbharat",Times Now Navbharat
+https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/navbharat/navbharat_master.m3u8
+#EXTINF:-1 group-title="News" tvg-id="TV9Bharatvarsh.in" tvg-language="Hindi" tvg-name="TV9 Bharatvarsh",TV9 Bharatvarsh
+https://bharatvarshnews9.akamaized.net/ts-ap-s1-n1/playlist/amg01106-amg01106c2-amgplt0844/playlist.m3u8
+#EXTINF:-1 group-title="News" tvg-id="France24.fr@English" tvg-language="English" tvg-name="France 24 English",France 24 English
+https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8
 #EXTINF:-1 group-title="Hindi Music" tvg-id="Shemaroo.Filmy.Gaane.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ShemarooFilmiGaane.in.webp" tvg-name="Shemaroo Filmi Gaane",Shemaroo Filmi Gaane (1080p)
 https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8
 #EXTINF:-1 group-title="Hindi Music" tvg-id="YRF.Music.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/YRFMusic.in.webp" tvg-name="YRF Music",YRF Music
