@@ -34,7 +34,8 @@
         "original_url": "https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8",
         "attempt": "retry"
       }
-    ]
+    ],
+    "date": "2026-12-02"
   },
   {
     "name": "HBO Family Asia (English)",
@@ -71,7 +72,8 @@
         "original_url": "http://202.150.165.66:8088/play/103-HBOFamily/index.m3u8",
         "attempt": "retry"
       }
-    ]
+    ],
+    "date": "2026-12-02"
   },
   {
     "name": "HBO Signature Asia (English)",
@@ -108,7 +110,8 @@
         "original_url": "http://202.150.165.66:8088/play/101-HBOSignature/index.m3u8",
         "attempt": "retry"
       }
-    ]
+    ],
+    "date": "2026-12-02"
   },
   {
     "name": "AMC (US, English)",
@@ -163,7 +166,8 @@
         "original_url": "http://23.239.31.26:8989/amc/index.m3u8",
         "attempt": "alternative"
       }
-    ]
+    ],
+    "date": "2026-12-02"
   },
   {
     "name": "iFilm English",
@@ -200,6 +204,7 @@
         "original_url": "https://live.presstv.co.uk/hls/ifilmen.m3u8",
         "attempt": "retry"
       }
-    ]
+    ],
+    "date": "2026-12-02"
   }
 ]

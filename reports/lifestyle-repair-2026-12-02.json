@@ -1,0 +1,490 @@
+{
+  "date": "2026-12-02",
+  "restored": [
+    {
+      "date": "2026-12-02",
+      "old_name": "Kaloopy (720p)",
+      "name": "Kaloopy (1080p)",
+      "old_url": "https://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPYTV/tracks-v1a1/mono.ts.m3u8",
+      "url": "https://kaloopy-live.b-cdn.net/hls/live.m3u8",
+      "decoded_seconds": 5.005,
+      "identity_verified": true,
+      "source": "https://tv.kaloopy.com/",
+      "old_backlog_record": {
+        "name": "Kaloopy (720p)",
+        "url": "https://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPYTV/tracks-v1a1/mono.ts.m3u8",
+        "attributes": {
+          "group-title": "Lifestyle",
+          "http-user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+          "tvg-id": "KaloopyTV.us@SD",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/KaloopyTV.us.webp",
+          "tvg-name": "Kaloopy TV"
+        },
+        "directives": [],
+        "source_file": "sources/f.m3u",
+        "category": "Lifestyle",
+        "checked_date": "2026-12-02",
+        "status": "backlog",
+        "reason": "[tcp @ 00000000006b8080] Connection to tcp://streamingserver000.viewtv.cloud:443 failed: Error number -138 occurred\nhttps://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPYTV/tracks-v1a1/mono.ts.m3u8: Error number -138 occurred\n",
+        "retry_checks": [
+          {
+            "name": "Kaloopy (720p)",
+            "url": "https://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPYTV/tracks-v1a1/mono.ts.m3u8",
+            "attributes": {
+              "group-title": "Lifestyle",
+              "http-user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+              "tvg-id": "KaloopyTV.us@SD",
+              "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/KaloopyTV.us.webp",
+              "tvg-name": "Kaloopy TV"
+            },
+            "directives": [],
+            "category": "Lifestyle",
+            "streams": [],
+            "status": "failed",
+            "error": "[tcp @ 0000000000707280] Connection to tcp://streamingserver000.viewtv.cloud:443 failed: Error number -138 occurred\nhttps://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPYTV/tracks-v1a1/mono.ts.m3u8: Error number -138 occurred\n",
+            "original_url": "https://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPYTV/tracks-v1a1/mono.ts.m3u8",
+            "attempt": "retry"
+          },
+          {
+            "name": "Kaloopy (720p)",
+            "url": "https://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPY/index.m3u8",
+            "attributes": {
+              "group-title": "Lifestyle",
+              "http-user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+              "tvg-id": "KaloopyTV.us@SD",
+              "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/KaloopyTV.us.webp",
+              "tvg-name": "Kaloopy TV"
+            },
+            "directives": [],
+            "category": "Lifestyle",
+            "streams": [],
+            "status": "failed",
+            "error": "[tcp @ 00000000000a49c0] Connection to tcp://streamingserver000.viewtv.cloud:443 failed: Error number -138 occurred\nhttps://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPY/index.m3u8: Error number -138 occurred\n",
+            "original_url": "https://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPYTV/tracks-v1a1/mono.ts.m3u8",
+            "attempt": "alternative"
+          }
+        ],
+        "date": "2026-12-02"
+      }
+    },
+    {
+      "date": "2026-12-02",
+      "old_name": "FashionTV Paris L'Original (1080p)",
+      "name": "FashionTV Paris L'Original (480p)",
+      "old_url": "https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8",
+      "url": "https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/video_480854_p_0.m3u8",
+      "decoded_seconds": 5.0,
+      "identity_verified": true,
+      "source": "https://www.fashiontv.com/live",
+      "old_backlog_record": {
+        "name": "FashionTV Paris L'Original (1080p)",
+        "url": "https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8",
+        "attributes": {
+          "group-title": "Lifestyle",
+          "tvg-id": "FashionTVParisLOriginal.fr@SD",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionTVParisLOriginal.fr.webp",
+          "tvg-name": "FashionTV Paris L'Original"
+        },
+        "directives": [],
+        "source_file": "sources/f.m3u",
+        "category": "Lifestyle",
+        "checked_date": "2026-12-02",
+        "status": "backlog",
+        "reason": "Decode did not reach five seconds",
+        "retry_checks": [
+          {
+            "name": "FashionTV Paris L'Original (1080p)",
+            "url": "https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8",
+            "attributes": {
+              "group-title": "Lifestyle",
+              "tvg-id": "FashionTVParisLOriginal.fr@SD",
+              "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionTVParisLOriginal.fr.webp",
+              "tvg-name": "FashionTV Paris L'Original"
+            },
+            "directives": [],
+            "category": "Lifestyle",
+            "streams": [
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              },
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1920,
+                "height": 1080
+              },
+              {
+                "codec_name": "scte_35",
+                "codec_type": "data"
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              },
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 1280,
+                "height": 720
+              },
+              {
+                "codec_name": "scte_35",
+                "codec_type": "data"
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              },
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 0,
+                "height": 0
+              },
+              {
+                "codec_name": "scte_35",
+                "codec_type": "data"
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              },
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 0,
+                "height": 0
+              },
+              {
+                "codec_name": "scte_35",
+                "codec_type": "data"
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              },
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 426,
+                "height": 240
+              },
+              {
+                "codec_name": "scte_35",
+                "codec_type": "data"
+              },
+              {
+                "codec_name": "aac",
+                "codec_type": "audio"
+              },
+              {
+                "codec_name": "h264",
+                "codec_type": "video",
+                "width": 0,
+                "height": 0
+              },
+              {
+                "codec_name": "scte_35",
+                "codec_type": "data"
+              }
+            ],
+            "decoded_seconds": 2.002667,
+            "status": "failed",
+            "error": "Decode did not reach five seconds",
+            "original_url": "https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8",
+            "attempt": "retry"
+          }
+        ],
+        "date": "2026-12-02"
+      }
+    }
+  ],
+  "remaining_backlog": [
+    "PLAYBOY",
+    "Fashion&LifeStyle"
+  ],
+  "active_streams": 244,
+  "checks": [
+    {
+      "name": "FashionTV Paris L'Original (1080p)",
+      "url": "https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "FashionTVParisLOriginal.fr@SD",
+        "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionTVParisLOriginal.fr.webp",
+        "tvg-name": "FashionTV Paris L'Original"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "codec_name": "scte_35",
+          "codec_type": "data"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1280,
+          "height": 720
+        },
+        {
+          "codec_name": "scte_35",
+          "codec_type": "data"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "codec_name": "scte_35",
+          "codec_type": "data"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "codec_name": "scte_35",
+          "codec_type": "data"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "codec_name": "scte_35",
+          "codec_type": "data"
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 0,
+          "height": 0
+        },
+        {
+          "codec_name": "scte_35",
+          "codec_type": "data"
+        }
+      ],
+      "decoded_seconds": 2.0,
+      "status": "failed",
+      "error": "Decode did not reach five seconds"
+    },
+    {
+      "name": "FashionTV Paris L'Original (1080p)",
+      "url": "https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "FashionTVParisLOriginal.fr@SD",
+        "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionTVParisLOriginal.fr.webp",
+        "tvg-name": "FashionTV Paris L'Original"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [],
+      "status": "failed",
+      "error": "[hls @ 0000000000723880] Error when loading first segment 'https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/V_video_7201280_p_0/849512143000.ts'\nhttps://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8: Server returned 4XX Client Error, but not one of 40{0,1,3,4}\n"
+    },
+    {
+      "name": "Kaloopy (720p)",
+      "url": "https://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPYTV/tracks-v1a1/mono.ts.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "http-user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+        "tvg-id": "KaloopyTV.us@SD",
+        "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/KaloopyTV.us.webp",
+        "tvg-name": "Kaloopy TV"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [],
+      "status": "failed",
+      "error": "[tcp @ 00000000000d8c40] Connection to tcp://streamingserver000.viewtv.cloud:443 failed: Error number -138 occurred\nhttps://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPYTV/tracks-v1a1/mono.ts.m3u8: Error number -138 occurred\n"
+    },
+    {
+      "name": "Kaloopy (720p)",
+      "url": "https://kaloopy-live.b-cdn.net/hls/live.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "http-user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+        "tvg-id": "KaloopyTV.us@SD",
+        "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/KaloopyTV.us.webp",
+        "tvg-name": "Kaloopy TV"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 1920,
+          "height": 1080
+        },
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        }
+      ],
+      "decoded_seconds": 5.005,
+      "status": "playback_ok"
+    },
+    {
+      "name": "Fashion&LifeStyle",
+      "url": "http://stream.mcquack.net/119/index.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "FashionLifeStyle.ru@SD",
+        "tvg-language": "English",
+        "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionLifeStyle.ru.webp",
+        "tvg-name": "Fashion&LifeStyle"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [],
+      "status": "failed",
+      "error": "http://stream.mcquack.net/119/index.m3u8: Server returned 403 Forbidden (access denied)\n"
+    },
+    {
+      "name": "Fashion&LifeStyle",
+      "url": "https://rebroadcast.mytvtogo.net/mytvtogo/rebroadcasthdfashionlifestyle/playlist.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "FashionLifeStyle.ru@SD",
+        "tvg-language": "English",
+        "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionLifeStyle.ru.webp",
+        "tvg-name": "Fashion&LifeStyle"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [],
+      "status": "failed",
+      "error": "[tcp @ 0000000000806d00] Failed to resolve hostname rebroadcast.mytvtogo.net: The name does not resolve for the supplied parameters\nhttps://rebroadcast.mytvtogo.net/mytvtogo/rebroadcasthdfashionlifestyle/playlist.m3u8: I/O error\n"
+    },
+    {
+      "name": "FashionTV Paris L'Original (1080p)",
+      "url": "https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/video_10801920_p_0.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "FashionTVParisLOriginal.fr@SD",
+        "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionTVParisLOriginal.fr.webp",
+        "tvg-name": "FashionTV Paris L'Original"
+      },
+      "directives": [
+        "#EXTVLCOPT:http-referrer=https://www.fashiontv.com/"
+      ],
+      "category": "Lifestyle",
+      "streams": [],
+      "status": "failed",
+      "error": "https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/video_10801920_p_0.m3u8: Server returned 4XX Client Error, but not one of 40{0,1,3,4}\n"
+    },
+    {
+      "name": "FashionTV Paris L'Original (1080p)",
+      "url": "https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/video_7201280_p_0.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "FashionTVParisLOriginal.fr@SD",
+        "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionTVParisLOriginal.fr.webp",
+        "tvg-name": "FashionTV Paris L'Original"
+      },
+      "directives": [
+        "#EXTVLCOPT:http-referrer=https://www.fashiontv.com/"
+      ],
+      "category": "Lifestyle",
+      "streams": [],
+      "status": "failed",
+      "error": "https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/video_7201280_p_0.m3u8: Server returned 4XX Client Error, but not one of 40{0,1,3,4}\n"
+    },
+    {
+      "name": "FashionTV Paris L'Original (1080p)",
+      "url": "https://ftv1.b-cdn.net/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/video_480854_p_0.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "FashionTVParisLOriginal.fr@SD",
+        "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionTVParisLOriginal.fr.webp",
+        "tvg-name": "FashionTV Paris L'Original"
+      },
+      "directives": [
+        "#EXTVLCOPT:http-referrer=https://www.fashiontv.com/"
+      ],
+      "category": "Lifestyle",
+      "streams": [
+        {
+          "codec_name": "aac",
+          "codec_type": "audio"
+        },
+        {
+          "codec_name": "h264",
+          "codec_type": "video",
+          "width": 854,
+          "height": 480
+        },
+        {
+          "codec_name": "scte_35",
+          "codec_type": "data"
+        }
+      ],
+      "decoded_seconds": 5.0,
+      "status": "playback_ok"
+    },
+    {
+      "name": "Fashion&LifeStyle",
+      "url": "http://31.148.48.15/Fashion_One_HD/index.m3u8",
+      "attributes": {
+        "group-title": "Lifestyle",
+        "tvg-id": "FashionLifeStyle.ru@SD",
+        "tvg-language": "English",
+        "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionLifeStyle.ru.webp",
+        "tvg-name": "Fashion&LifeStyle"
+      },
+      "directives": [],
+      "category": "Lifestyle",
+      "streams": [],
+      "status": "failed",
+      "error": "[tcp @ 0000000000703700] Connection to tcp://31.148.48.15:80 failed: Error number -138 occurred\nhttp://31.148.48.15/Fashion_One_HD/index.m3u8: Error number -138 occurred\n"
+    }
+  ],
+  "notes": [
+    "Official Kaloopy public player configuration supplies the new live HLS address.",
+    "Official FashionTV site supplies the Bunny CDN master; 1080p and 720p fail media access, while its advertised 480p rendition decodes successfully. No access controls or certificates were bypassed.",
+    "Fashion&LifeStyle original and additional candidates remain unavailable.",
+    "Adult-only backlog entry retained without researching replacement streams.",
+    "Backlogs consolidated directly under backlog/ with a date field on every top-level JSON record."
+  ]
+}

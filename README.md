@@ -6,9 +6,15 @@ A categorized M3U playlist for Next Gen and other compatible IPTV players.
 - [Combined programme guide](https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/guide.xml.gz)
 - Sources: Odia, Doordarshan, News, Hindi Music, English Music, Hindi Entertainment, English Entertainment, Movies, English Movies, Kids, Sports, Knowledge and Lifestyle under `sources/`.
 
+## December 2, 2026: Lifestyle repairs and flat backlog
+
+Restored **Kaloopy (1080p)** from its [official player](https://tv.kaloopy.com/) and **FashionTV Paris L'Original (480p)** from the working advertised rendition of its [official live stream](https://www.fashiontv.com/live). Higher FashionTV variants failed; the quality label reflects the working feed. Both passed five-second audio/video decoding and visual identity checks. The playlist now has **244 unique active streams**. [Repair details](reports/lifestyle-repair-2026-12-02.json).
+
+Backlog files now live directly in [backlog/](backlog/README.md), grouped by category with a `date` field on every JSON record. Fashion&LifeStyle remains unavailable.
+
 ## December 2, 2026: remaining-category playback audit
 
-Checked **257 active entries across 12 other categories**, decoding five-second video/audio samples. Replaced **10 failing entries**, retained **2 original feeds that recovered on retry**, and moved **31 unusable entries** to the [category backlogs](backlog/2026-12-02/README.md). The active combined playlist now contains **242 unique streams**, including the earlier Hindi Entertainment cleanup. Three repaired duplicate entries were consolidated.
+Checked **257 active entries across 12 other categories**, decoding five-second video/audio samples. Replaced **10 failing entries**, retained **2 original feeds that recovered on retry**, and moved **31 unusable entries** to the [category backlogs](backlog/README.md). The active combined playlist now contains **242 unique streams**, including the earlier Hindi Entertainment cleanup. Three repaired duplicate entries were consolidated.
 
 Colors Cineplex uses a labeled UK SD feed; HBO Asia uses a labeled Vietnam feed with unspecified audio-language metadata. All other untouched entries retain their metadata. Checks are snapshots from one network, not continuous-availability guarantees. [Category counts and checks](reports/category-audit-2026-12-02.json). Refresh the playlist in Next Gen; no APK update is needed.
 

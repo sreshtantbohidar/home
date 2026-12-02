@@ -1,9 +1,0 @@
-#EXTM3U x-tvg-url="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/guide.xml.gz"
-#EXTINF:-1 group-title="Lifestyle" tvg-id="FashionTVParisLOriginal.fr@SD" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionTVParisLOriginal.fr.webp" tvg-name="FashionTV Paris L'Original",FashionTV Paris L'Original (1080p)
-https://edge-fast3.evrideo.tv/bfdbb576-83f7-11f0-9f89-0200170e3e04_1000028043_HLS/manifest.m3u8
-#EXTINF:-1 group-title="Lifestyle" http-user-agent="Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0" tvg-id="KaloopyTV.us@SD" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/KaloopyTV.us.webp" tvg-name="Kaloopy TV",Kaloopy (720p)
-https://streamingserver000.viewtv.cloud/VIEWTVNETWORK-KALOOPYTV/tracks-v1a1/mono.ts.m3u8
-#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/PlayboyTV.webp" tvg-name="PLAYBOY",PLAYBOY
-http://190.11.225.124:5000/live/playboy_hd/playlist.m3u8
-#EXTINF:-1 group-title="Lifestyle" tvg-id="FashionLifeStyle.ru@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionLifeStyle.ru.webp" tvg-name="Fashion&LifeStyle",Fashion&LifeStyle
-http://stream.mcquack.net/119/index.m3u8

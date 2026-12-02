@@ -30,7 +30,8 @@
         "original_url": "https://in1.sunilprasad.com.np/yuppLive/star-vision/master.m3u8",
         "attempt": "retry"
       }
-    ]
+    ],
+    "date": "2026-12-02"
   },
   {
     "name": "Shemaro Bollywood",
@@ -99,7 +100,8 @@
         "original_url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8",
         "attempt": "alternative"
       }
-    ]
+    ],
+    "date": "2026-12-02"
   },
   {
     "name": "Star Gold HD",
@@ -134,7 +136,8 @@
         "original_url": "http://202.70.146.135:8000/play/a02a/index.m3u8",
         "attempt": "retry"
       }
-    ]
+    ],
+    "date": "2026-12-02"
   },
   {
     "name": "Star Gold Select",
@@ -169,7 +172,8 @@
         "original_url": "http://202.70.146.135:8000/play/a068/index.m3u8",
         "attempt": "retry"
       }
-    ]
+    ],
+    "date": "2026-12-02"
   },
   {
     "name": "Zee Cinema HD",
@@ -221,7 +225,8 @@
         "original_url": "https://drk6xq0vhn.gpcdn.net/live/zee_cinema_hd_abr/index.m3u8",
         "attempt": "alternative"
       }
-    ]
+    ],
+    "date": "2026-12-02"
   },
   {
     "name": "Zee Bollywood",
@@ -256,7 +261,8 @@
         "original_url": "https://drk6xq0vhn.gpcdn.net/live/zee_bollywood_abr/index.m3u8",
         "attempt": "retry"
       }
-    ]
+    ],
+    "date": "2026-12-02"
   },
   {
     "name": "Sony Max 2",
@@ -291,6 +297,7 @@
         "original_url": "https://drk6xq0vhn.gpcdn.net/live/max_2_abr/index.m3u8",
         "attempt": "retry"
       }
-    ]
+    ],
+    "date": "2026-12-02"
   }
 ]

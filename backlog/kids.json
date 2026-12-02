@@ -43,7 +43,8 @@
         "original_url": "https://sl.vodep39240327.workers.dev/channel/SONY%20YAY.m3u8",
         "attempt": "retry"
       }
-    ]
+    ],
+    "date": "2026-12-02"
   },
   {
     "name": "Sony YaY",
@@ -78,7 +79,8 @@
         "original_url": "https://drk6xq0vhn.gpcdn.net/live/sony_yay_abr/index.m3u8",
         "attempt": "retry"
       }
-    ]
+    ],
+    "date": "2026-12-02"
   },
   {
     "name": "Cartoon Network HD",
@@ -113,7 +115,8 @@
         "original_url": "https://drk6xq0vhn.gpcdn.net/live/cn_hd_abr/index.m3u8",
         "attempt": "retry"
       }
-    ]
+    ],
+    "date": "2026-12-02"
   },
   {
     "name": "Cartoon Network",
@@ -148,7 +151,8 @@
         "original_url": "https://drk6xq0vhn.gpcdn.net/live/cn_sd_abr/index.m3u8",
         "attempt": "retry"
       }
-    ]
+    ],
+    "date": "2026-12-02"
   },
   {
     "name": "Discovery Kids",
@@ -183,7 +187,8 @@
         "original_url": "https://drk6xq0vhn.gpcdn.net/live/discovery_kids_abr/index.m3u8",
         "attempt": "retry"
       }
-    ]
+    ],
+    "date": "2026-12-02"
   },
   {
     "name": "Pogo",
@@ -218,6 +223,7 @@
         "original_url": "https://drk6xq0vhn.gpcdn.net/live/pogo_sd_abr/index.m3u8",
         "attempt": "retry"
       }
-    ]
+    ],
+    "date": "2026-12-02"
   }
 ]

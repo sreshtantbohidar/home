@@ -12,7 +12,8 @@
     "category": "Hindi Entertainment",
     "checked_date": "2026-12-02",
     "reason": "Static placeholder instead of channel content",
-    "status": "backlog"
+    "status": "backlog",
+    "date": "2026-12-02"
   },
   {
     "name": "Sony Sab HD",
@@ -27,7 +28,8 @@
     "category": "Hindi Entertainment",
     "checked_date": "2026-12-02",
     "reason": "HTTP 404 Not Found",
-    "status": "backlog"
+    "status": "backlog",
+    "date": "2026-12-02"
   },
   {
     "name": "Star Plus HD",
@@ -42,7 +44,8 @@
     "category": "Hindi Entertainment",
     "checked_date": "2026-12-02",
     "reason": "HTTP 403 Forbidden",
-    "status": "backlog"
+    "status": "backlog",
+    "date": "2026-12-02"
   },
   {
     "name": "Zee Tv",
@@ -57,6 +60,7 @@
     "category": "Hindi Entertainment",
     "checked_date": "2026-12-02",
     "reason": "HTTP 404 Not Found",
-    "status": "backlog"
+    "status": "backlog",
+    "date": "2026-12-02"
   }
 ]

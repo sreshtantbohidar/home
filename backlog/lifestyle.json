@@ -1,0 +1,143 @@
+[
+  {
+    "name": "PLAYBOY",
+    "url": "http://190.11.225.124:5000/live/playboy_hd/playlist.m3u8",
+    "attributes": {
+      "group-title": "Lifestyle",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/PlayboyTV.webp",
+      "tvg-name": "PLAYBOY"
+    },
+    "directives": [],
+    "source_file": "sources/f.m3u",
+    "category": "Lifestyle",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "[tcp @ 00000000000a7e00] Connection to tcp://190.11.225.124:5000 failed: Error number -138 occurred\nhttp://190.11.225.124:5000/live/playboy_hd/playlist.m3u8: Error number -138 occurred\n",
+    "retry_checks": [
+      {
+        "name": "PLAYBOY",
+        "url": "http://190.11.225.124:5000/live/playboy_hd/playlist.m3u8",
+        "attributes": {
+          "group-title": "Lifestyle",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/PlayboyTV.webp",
+          "tvg-name": "PLAYBOY"
+        },
+        "directives": [],
+        "category": "Lifestyle",
+        "streams": [],
+        "status": "failed",
+        "error": "[tcp @ 000000000079a5c0] Connection to tcp://190.11.225.124:5000 failed: Error number -138 occurred\nhttp://190.11.225.124:5000/live/playboy_hd/playlist.m3u8: Error number -138 occurred\n",
+        "original_url": "http://190.11.225.124:5000/live/playboy_hd/playlist.m3u8",
+        "attempt": "retry"
+      }
+    ],
+    "date": "2026-12-02"
+  },
+  {
+    "name": "Fashion&LifeStyle",
+    "url": "http://stream.mcquack.net/119/index.m3u8",
+    "attributes": {
+      "group-title": "Lifestyle",
+      "tvg-id": "FashionLifeStyle.ru@SD",
+      "tvg-language": "English",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionLifeStyle.ru.webp",
+      "tvg-name": "Fashion&LifeStyle"
+    },
+    "directives": [],
+    "source_file": "sources/f.m3u",
+    "category": "Lifestyle",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "http://stream.mcquack.net/119/index.m3u8: Server returned 403 Forbidden (access denied)\n",
+    "retry_checks": [
+      {
+        "name": "Fashion&LifeStyle",
+        "url": "http://stream.mcquack.net/119/index.m3u8",
+        "attributes": {
+          "group-title": "Lifestyle",
+          "tvg-id": "FashionLifeStyle.ru@SD",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionLifeStyle.ru.webp",
+          "tvg-name": "Fashion&LifeStyle"
+        },
+        "directives": [],
+        "category": "Lifestyle",
+        "streams": [],
+        "status": "failed",
+        "error": "http://stream.mcquack.net/119/index.m3u8: Server returned 403 Forbidden (access denied)\n",
+        "original_url": "http://stream.mcquack.net/119/index.m3u8",
+        "attempt": "retry"
+      },
+      {
+        "name": "Fashion&LifeStyle",
+        "url": "http://31.148.48.15/Fashion_One_HD/index.m3u8",
+        "attributes": {
+          "group-title": "Lifestyle",
+          "tvg-id": "FashionLifeStyle.ru@SD",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionLifeStyle.ru.webp",
+          "tvg-name": "Fashion&LifeStyle"
+        },
+        "directives": [],
+        "category": "Lifestyle",
+        "streams": [],
+        "status": "failed",
+        "error": "[tcp @ 00000000006b1ac0] Connection to tcp://31.148.48.15:80 failed: Error number -138 occurred\nhttp://31.148.48.15/Fashion_One_HD/index.m3u8: Error number -138 occurred\n",
+        "original_url": "http://stream.mcquack.net/119/index.m3u8",
+        "attempt": "alternative"
+      }
+    ],
+    "date": "2026-12-02",
+    "last_repair_attempt_date": "2026-12-02",
+    "repair_attempts": [
+      {
+        "name": "Fashion&LifeStyle",
+        "url": "http://stream.mcquack.net/119/index.m3u8",
+        "attributes": {
+          "group-title": "Lifestyle",
+          "tvg-id": "FashionLifeStyle.ru@SD",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionLifeStyle.ru.webp",
+          "tvg-name": "Fashion&LifeStyle"
+        },
+        "directives": [],
+        "category": "Lifestyle",
+        "streams": [],
+        "status": "failed",
+        "error": "http://stream.mcquack.net/119/index.m3u8: Server returned 403 Forbidden (access denied)\n"
+      },
+      {
+        "name": "Fashion&LifeStyle",
+        "url": "https://rebroadcast.mytvtogo.net/mytvtogo/rebroadcasthdfashionlifestyle/playlist.m3u8",
+        "attributes": {
+          "group-title": "Lifestyle",
+          "tvg-id": "FashionLifeStyle.ru@SD",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionLifeStyle.ru.webp",
+          "tvg-name": "Fashion&LifeStyle"
+        },
+        "directives": [],
+        "category": "Lifestyle",
+        "streams": [],
+        "status": "failed",
+        "error": "[tcp @ 0000000000806d00] Failed to resolve hostname rebroadcast.mytvtogo.net: The name does not resolve for the supplied parameters\nhttps://rebroadcast.mytvtogo.net/mytvtogo/rebroadcasthdfashionlifestyle/playlist.m3u8: I/O error\n"
+      },
+      {
+        "name": "Fashion&LifeStyle",
+        "url": "http://31.148.48.15/Fashion_One_HD/index.m3u8",
+        "attributes": {
+          "group-title": "Lifestyle",
+          "tvg-id": "FashionLifeStyle.ru@SD",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionLifeStyle.ru.webp",
+          "tvg-name": "Fashion&LifeStyle"
+        },
+        "directives": [],
+        "category": "Lifestyle",
+        "streams": [],
+        "status": "failed",
+        "error": "[tcp @ 0000000000703700] Connection to tcp://31.148.48.15:80 failed: Error number -138 occurred\nhttp://31.148.48.15/Fashion_One_HD/index.m3u8: Error number -138 occurred\n"
+      }
+    ]
+  }
+]

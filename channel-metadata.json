@@ -1545,6 +1545,19 @@
       "tvg-language": "English",
       "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/HBOAsia.sg.webp",
       "tvg-name": "HBO Asia (Vietnam feed)"
+    },
+    "Kaloopy (1080p)": {
+      "group-title": "Lifestyle",
+      "http-user-agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/145.0.0.0 Safari/537.36 Edg/145.0.0.0",
+      "tvg-id": "KaloopyTV.us@SD",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/KaloopyTV.us.webp",
+      "tvg-name": "Kaloopy (1080p)"
+    },
+    "FashionTV Paris L'Original (480p)": {
+      "group-title": "Lifestyle",
+      "tvg-id": "FashionTVParisLOriginal.fr@SD",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FashionTVParisLOriginal.fr.webp",
+      "tvg-name": "FashionTV Paris L'Original (480p)"
     }
   }
 }
