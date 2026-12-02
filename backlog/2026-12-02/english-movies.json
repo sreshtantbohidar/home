@@ -1,0 +1,205 @@
+[
+  {
+    "name": "TVS Drive In Movie",
+    "url": "https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8",
+    "attributes": {
+      "group-title": "English Movies",
+      "tvg-id": "TVSDriveInMovie.us",
+      "tvg-language": "English",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/TVSDriveInMovie.us.webp",
+      "tvg-name": "TVS Drive In Movie"
+    },
+    "directives": [],
+    "source_file": "sources/english_movies.m3u",
+    "category": "English Movies",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "[tls @ 0000000000723240] Peer certificate failed verification\nhttps://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8: I/O error\n",
+    "retry_checks": [
+      {
+        "name": "TVS Drive In Movie",
+        "url": "https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8",
+        "attributes": {
+          "group-title": "English Movies",
+          "tvg-id": "TVSDriveInMovie.us",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/TVSDriveInMovie.us.webp",
+          "tvg-name": "TVS Drive In Movie"
+        },
+        "directives": [],
+        "category": "English Movies",
+        "streams": [],
+        "status": "failed",
+        "error": "[tls @ 00000000001b7b80] Peer certificate failed verification\nhttps://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8: I/O error\n",
+        "original_url": "https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8",
+        "attempt": "retry"
+      }
+    ]
+  },
+  {
+    "name": "HBO Family Asia (English)",
+    "url": "http://202.150.165.66:8088/play/103-HBOFamily/index.m3u8",
+    "attributes": {
+      "group-title": "English Movies",
+      "tvg-id": "HBOFamilyAsia.sg@HD",
+      "tvg-language": "English",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/HBOFamilyAsia.sg.webp",
+      "tvg-name": "HBO Family Asia (English)"
+    },
+    "directives": [],
+    "source_file": "sources/english_movies.m3u",
+    "category": "English Movies",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "[tcp @ 00000000000c2140] Connection to tcp://202.150.165.66:8088 failed: Error number -138 occurred\nhttp://202.150.165.66:8088/play/103-HBOFamily/index.m3u8: Error number -138 occurred\n",
+    "retry_checks": [
+      {
+        "name": "HBO Family Asia (English)",
+        "url": "http://202.150.165.66:8088/play/103-HBOFamily/index.m3u8",
+        "attributes": {
+          "group-title": "English Movies",
+          "tvg-id": "HBOFamilyAsia.sg@HD",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/HBOFamilyAsia.sg.webp",
+          "tvg-name": "HBO Family Asia (English)"
+        },
+        "directives": [],
+        "category": "English Movies",
+        "streams": [],
+        "status": "failed",
+        "error": "[tcp @ 000000000078f540] Connection to tcp://202.150.165.66:8088 failed: Error number -138 occurred\nhttp://202.150.165.66:8088/play/103-HBOFamily/index.m3u8: Error number -138 occurred\n",
+        "original_url": "http://202.150.165.66:8088/play/103-HBOFamily/index.m3u8",
+        "attempt": "retry"
+      }
+    ]
+  },
+  {
+    "name": "HBO Signature Asia (English)",
+    "url": "http://202.150.165.66:8088/play/101-HBOSignature/index.m3u8",
+    "attributes": {
+      "group-title": "English Movies",
+      "tvg-id": "HBOSignatureAsia.sg@HD",
+      "tvg-language": "English",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/HBOSignatureAsia.sg.webp",
+      "tvg-name": "HBO Signature Asia (English)"
+    },
+    "directives": [],
+    "source_file": "sources/english_movies.m3u",
+    "category": "English Movies",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "[tcp @ 0000000000196f80] Connection to tcp://202.150.165.66:8088 failed: Error number -138 occurred\nhttp://202.150.165.66:8088/play/101-HBOSignature/index.m3u8: Error number -138 occurred\n",
+    "retry_checks": [
+      {
+        "name": "HBO Signature Asia (English)",
+        "url": "http://202.150.165.66:8088/play/101-HBOSignature/index.m3u8",
+        "attributes": {
+          "group-title": "English Movies",
+          "tvg-id": "HBOSignatureAsia.sg@HD",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/HBOSignatureAsia.sg.webp",
+          "tvg-name": "HBO Signature Asia (English)"
+        },
+        "directives": [],
+        "category": "English Movies",
+        "streams": [],
+        "status": "failed",
+        "error": "[tcp @ 0000000000117680] Connection to tcp://202.150.165.66:8088 failed: Error number -138 occurred\nhttp://202.150.165.66:8088/play/101-HBOSignature/index.m3u8: Error number -138 occurred\n",
+        "original_url": "http://202.150.165.66:8088/play/101-HBOSignature/index.m3u8",
+        "attempt": "retry"
+      }
+    ]
+  },
+  {
+    "name": "AMC (US, English)",
+    "url": "http://23.239.31.26:8989/amc/index.m3u8",
+    "attributes": {
+      "group-title": "English Movies",
+      "tvg-id": "AMC.us@EastHD",
+      "tvg-language": "English",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/AMC.us.webp",
+      "tvg-name": "AMC (US, English)"
+    },
+    "directives": [],
+    "source_file": "sources/english_movies.m3u",
+    "category": "English Movies",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "[tcp @ 00000000008931c0] Connection to tcp://23.239.31.26:8989 failed: Error number -138 occurred\nhttp://23.239.31.26:8989/amc/index.m3u8: Error number -138 occurred\n",
+    "retry_checks": [
+      {
+        "name": "AMC (US, English)",
+        "url": "http://23.239.31.26:8989/amc/index.m3u8",
+        "attributes": {
+          "group-title": "English Movies",
+          "tvg-id": "AMC.us@EastHD",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/AMC.us.webp",
+          "tvg-name": "AMC (US, English)"
+        },
+        "directives": [],
+        "category": "English Movies",
+        "streams": [],
+        "status": "failed",
+        "error": "[tcp @ 00000000006b0fc0] Connection to tcp://23.239.31.26:8989 failed: Error number -138 occurred\nhttp://23.239.31.26:8989/amc/index.m3u8: Error number -138 occurred\n",
+        "original_url": "http://23.239.31.26:8989/amc/index.m3u8",
+        "attempt": "retry"
+      },
+      {
+        "name": "AMC (US, English)",
+        "url": "http://41.205.93.154/AMC/index.m3u8",
+        "attributes": {
+          "group-title": "English Movies",
+          "tvg-id": "AMC.us@EastHD",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/AMC.us.webp",
+          "tvg-name": "AMC (US, English)"
+        },
+        "directives": [],
+        "category": "English Movies",
+        "streams": [],
+        "status": "failed",
+        "error": "[tcp @ 00000000006cfb40] Connection to tcp://41.205.93.154:80 failed: Error number -138 occurred\nhttp://41.205.93.154/AMC/index.m3u8: Error number -138 occurred\n",
+        "original_url": "http://23.239.31.26:8989/amc/index.m3u8",
+        "attempt": "alternative"
+      }
+    ]
+  },
+  {
+    "name": "iFilm English",
+    "url": "https://live.presstv.co.uk/hls/ifilmen.m3u8",
+    "attributes": {
+      "group-title": "English Movies",
+      "tvg-id": "iFilmEnglish.ir@SD",
+      "tvg-language": "English",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/iFilmEnglish.ir.webp",
+      "tvg-name": "iFilm English"
+    },
+    "directives": [],
+    "source_file": "sources/english_movies.m3u",
+    "category": "English Movies",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "[tls @ 0000000000093040] Peer certificate failed verification\nhttps://live.presstv.co.uk/hls/ifilmen.m3u8: I/O error\n",
+    "retry_checks": [
+      {
+        "name": "iFilm English",
+        "url": "https://live.presstv.co.uk/hls/ifilmen.m3u8",
+        "attributes": {
+          "group-title": "English Movies",
+          "tvg-id": "iFilmEnglish.ir@SD",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/iFilmEnglish.ir.webp",
+          "tvg-name": "iFilm English"
+        },
+        "directives": [],
+        "category": "English Movies",
+        "streams": [],
+        "status": "failed",
+        "error": "[tls @ 0000000000750c00] Peer certificate failed verification\nhttps://live.presstv.co.uk/hls/ifilmen.m3u8: I/O error\n",
+        "original_url": "https://live.presstv.co.uk/hls/ifilmen.m3u8",
+        "attempt": "retry"
+      }
+    ]
+  }
+]

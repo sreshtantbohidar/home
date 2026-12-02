@@ -7,16 +7,8 @@ https://amg00416-amg00416c9-samsung-in-4882.playouts.now.amagi.tv/playlist/amg00
 https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/playlist/amg01448-samsungindia-historychannelenglish-samsungin/playlist.m3u8
 #EXTINF:-1 group-title="Knowledge" tvg-id="History.TV18.HD.Hindi.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/HistoryTV18.in.webp" tvg-name="History TV18",History TV18 HD Hindi (1080p) [Geo-blocked]
 https://amg01448-amg01448c16-samsung-in-3495.playouts.now.amagi.tv/ts-ap-s1-n1/playlist/amg01448-samsungindia-historychannelhindi-samsungin/playlist.m3u8
-#EXTINF:-1 group-title="Knowledge" tvg-id="Animal.Planet.HD.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/AnimalPlanet.in.webp" tvg-name="Animal Planet",Animal Planet HD
-https://drk6xq0vhn.gpcdn.net/live/animal_planet_hd/index.m3u8
-#EXTINF:-1 group-title="Knowledge" tvg-id="Discovery.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/DiscoveryChannel.in.webp" tvg-name="Discovery Channel",Discovery
-https://drk6xq0vhn.gpcdn.net/live/discovery_sd_abr/index.m3u8
-#EXTINF:-1 group-title="Knowledge" tvg-id="Nat.Geo.Wild.HD.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NationalGeographicWild.in.webp" tvg-name="National Geographic Wild",National Wild HD
-http://202.70.146.135:8000/play/a05j/index.m3u8
 #EXTINF:-1 group-title="Knowledge" tvg-id="LoveNature.ca@SD" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/LoveNature.ca.webp" tvg-name="Love Nature",Love Natural
 https://bamusa-naturetime-emea-eng-rakuten.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="Knowledge" tvg-id="SONY.BBC.Earth.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/SonyBBCEarth.in.webp" tvg-name="Sony BBC Earth",Sony BBC Earth
-https://amg00793-amg00793c6-xumo-us-2669.playouts.now.amagi.tv/BBCStudios-BBCEarthA-hls/playlist540p.m3u8
 #EXTINF:-1 group-title="Knowledge" tvg-id="National.Geographic.HD.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NationalGeographic.in.webp" tvg-name="National Geographic",National Geographic HD
 http://rgkkw.live:8080/live/4dfoydR2gZ/clever3still/98874.ts
 #EXTINF:-1 group-title="Knowledge" tvg-id="CGTNDocumentary.cn@SD" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/CGTNDocumentary.cn.webp" tvg-name="CGTN Documentary",CGTN Documentary

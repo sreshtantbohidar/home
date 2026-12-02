@@ -1,0 +1,71 @@
+[
+  {
+    "name": "Bada Khabar (432p)",
+    "url": "https://stream.ashokadigital.net/badakhabar/badakhabar/index.m3u8",
+    "attributes": {
+      "group-title": "Odia",
+      "tvg-id": "Badakhabar.in",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/BadaKhabar.in.webp",
+      "tvg-name": "Bada Khabar"
+    },
+    "directives": [],
+    "source_file": "sources/o.m3u",
+    "category": "Odia",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "https://stream.ashokadigital.net/badakhabar/badakhabar/index.m3u8: Server returned 404 Not Found\n",
+    "retry_checks": [
+      {
+        "name": "Bada Khabar (432p)",
+        "url": "https://stream.ashokadigital.net/badakhabar/badakhabar/index.m3u8",
+        "attributes": {
+          "group-title": "Odia",
+          "tvg-id": "Badakhabar.in",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/BadaKhabar.in.webp",
+          "tvg-name": "Bada Khabar"
+        },
+        "directives": [],
+        "category": "Odia",
+        "streams": [],
+        "status": "failed",
+        "error": "https://stream.ashokadigital.net/badakhabar/badakhabar/index.m3u8: Server returned 404 Not Found\n",
+        "original_url": "https://stream.ashokadigital.net/badakhabar/badakhabar/index.m3u8",
+        "attempt": "retry"
+      },
+      {
+        "name": "Bada Khabar (432p)",
+        "url": "https://mumbai-edge.smartplaytv.in/BADAKHABAR/index.m3u8",
+        "attributes": {
+          "group-title": "Odia",
+          "tvg-id": "Badakhabar.in",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/BadaKhabar.in.webp",
+          "tvg-name": "Bada Khabar"
+        },
+        "directives": [],
+        "category": "Odia",
+        "streams": [],
+        "status": "failed",
+        "error": "[tls @ 00000000007b53c0] Error in the pull function.\n[tls @ 00000000007b53c0] IO error: Error number -138 occurred\n[https @ 00000000007ad100] Error reading HTTP response: Error number -138 occurred\nhttps://mumbai-edge.smartplaytv.in/BADAKHABAR/index.m3u8: Error number -138 occurred\n",
+        "original_url": "https://stream.ashokadigital.net/badakhabar/badakhabar/index.m3u8",
+        "attempt": "alternative"
+      },
+      {
+        "name": "Bada Khabar (432p)",
+        "url": "https://badakhabar.livebox.co.in/Badakhabarhls/live.m3u8",
+        "attributes": {
+          "group-title": "Odia",
+          "tvg-id": "Badakhabar.in",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/BadaKhabar.in.webp",
+          "tvg-name": "Bada Khabar"
+        },
+        "directives": [],
+        "category": "Odia",
+        "streams": [],
+        "status": "failed",
+        "error": "[tcp @ 00000000006a7140] Failed to resolve hostname badakhabar.livebox.co.in: The name does not resolve for the supplied parameters\nhttps://badakhabar.livebox.co.in/Badakhabarhls/live.m3u8: I/O error\n",
+        "original_url": "https://stream.ashokadigital.net/badakhabar/badakhabar/index.m3u8",
+        "attempt": "alternative"
+      }
+    ]
+  }
+]

@@ -9,42 +9,24 @@ https://vods2.aynaott.com/hindimovies/index.m3u8
 https://jmp2.uk/stvp-IN3800008CX
 #EXTINF:-1 group-title="Movies" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/bollywood4u.webp" tvg-name="BOLLYWOOD 4U",BOLLYWOOD 4U
 https://ssailive.vgcdn.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/b6e0af97-b4c7-443e-a152-a8caa844c256/main.m3u8
-#EXTINF:-1 group-title="Movies" tvg-id="B4U.Movies.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/B4UMovies.in.webp" tvg-name="B4U Movies",B4U MOVIES
-https://mix.drmlive.net/mix/xiaomi-66224.m3u8
 #EXTINF:-1 group-title="Movies" tvg-id="B4U.Kadak.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/B4UKadak.in.webp" tvg-name="B4U Kadak",B4U KADAK
-https://mix.drmlive.net/mix/xiaomi-66226.m3u8
+https://cdn.pishow.tv/ott/live/227/master.m3u8
 #EXTINF:-1 group-title="Movies" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/hollywooddesi.webp" tvg-name="HOLLYWOOD DESI",HOLLYWOOD DESI
 https://jmp2.uk/stvp-IN3800010SH
-#EXTINF:-1 group-title="Movies" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/starvision.webp" tvg-name="STAR VISION",STAR VISION
-https://in1.sunilprasad.com.np/yuppLive/star-vision/master.m3u8
 #EXTINF:-1 group-title="Movies" tvg-id="TheMovieClub.in@SD" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/TheMovieClub.in.webp" tvg-name="The Movie Club",THE MOVIE CLUB
 https://jmp2.uk/stvp-IN38000072R
 #EXTINF:-1 group-title="Movies" tvg-id="NHBollyFlix.in@HD" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NHBollyFlix.in.webp" tvg-name="NH BollyFlix",NH BOLLYFLIX
 https://nh-runntv-blyflx.cdn.runn.tv/nhstdz/stream/blyflx/playlist.m3u8
-#EXTINF:-1 group-title="Movies" tvg-id="Shemaroo.Bollywood.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ShemarooBollywood.us.webp" tvg-name="Shemaroo Bollywood",Shemaro Bollywood
-https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8
 #EXTINF:-1 group-title="Movies" tvg-id="ZeeHorrorNights.in@HD" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ZeeHorrorNights.in.webp" tvg-name="Zee Horror Nights",Zee Horror Nights (1080p)
 https://amg00862-amg00862c7-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c7-amgplt0173/playlist.m3u8
 #EXTINF:-1 group-title="Movies" tvg-id="ManoranjanMovies.in@SD" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ManoranjanMovies.in.webp" tvg-name="Manoranjan Movies",Manoranjan Movies
 https://mumt04.tangotv.in/m18aqlK4MANORANJANMOVIES/index.m3u8
 #EXTINF:-1 group-title="Movies" tvg-id="Bhojpuri.Cinema.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/BhojpuriCinema.in.webp" tvg-name="Bhojpuri Cinema",Bhojpuri Cinema
 https://live-bhojpuri.akamaized.net/liveabr/playlist.m3u8
-#EXTINF:-1 group-title="Movies" tvg-id="Colors.Cineplex.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ColorsCineplex.in.webp" tvg-name="Colors Cineplex",Colors Cineplex
-http://202.70.146.135:8000/play/a04n/index.m3u8
-#EXTINF:-1 group-title="Movies" tvg-id="Star.Gold.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StarGold.in.webp" tvg-name="Star Gold",Star Gold HD
-http://202.70.146.135:8000/play/a02a/index.m3u8
-#EXTINF:-1 group-title="Movies" tvg-id="Star.Gold.Select.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StarGoldSelect.in.webp" tvg-name="Star Gold Select",Star Gold Select
-http://202.70.146.135:8000/play/a068/index.m3u8
-#EXTINF:-1 group-title="Movies" tvg-id="Zee.Cinema.HD.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ZeeCinema.in.webp" tvg-name="Zee Cinema",Zee Cinema HD
-https://drk6xq0vhn.gpcdn.net/live/zee_cinema_hd_abr/index.m3u8
-#EXTINF:-1 group-title="Movies" tvg-id="Zee.Bollywood.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ZeeBollywood.in.webp" tvg-name="Zee Bollywood",Zee Bollywood
-https://drk6xq0vhn.gpcdn.net/live/zee_bollywood_abr/index.m3u8
+#EXTINF:-1 group-title="Movies" tvg-id="Colors.Cineplex.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ColorsCineplex.in.webp" tvg-name="Colors Cineplex",Colors Cineplex (UK, SD)
+https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/gb/YuppTV/ColorsCineplexUK.m3u8
 #EXTINF:-1 group-title="Movies" tvg-id="Sony.Max.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/SonyMax.in.webp" tvg-name="Sony Max",Sony Max
-https://drk6xq0vhn.gpcdn.net/live/sony_max_sd_abr/index.m3u8
-#EXTINF:-1 group-title="Movies" tvg-id="Sony.Max.HD.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/SonyMax.in.webp" tvg-name="Sony Max",Sony Max HD
-https://drk6xq0vhn.gpcdn.net/live/max_hd_abr/index.m3u8
-#EXTINF:-1 group-title="Movies" tvg-id="Sony.Max.2.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/SonyMax2.in.webp" tvg-name="Sony Max 2",Sony Max 2
-https://drk6xq0vhn.gpcdn.net/live/max_2_abr/index.m3u8
+https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 #EXTINF:-1 group-title="Movies" tvg-id="B4U.Movies.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/B4UMovies.in.webp" tvg-name="B4U Movies",B4U Movie
 https://cdn.pishow.tv/ott/live/419/master.m3u8
 #EXTINF:-1 group-title="Movies" tvg-id="Goldmines.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Goldmines.in.webp" tvg-name="Goldmines",Gold Mines
@@ -69,6 +51,5 @@ https://mumt03.tangotv.in/Dsly5z3HMHONEMOVIE/index.m3u8
 https://mumt04.tangotv.in/m18aqlK4SHEMAROOJOSH/index.m3u8
 #EXTINF:-1 group-title="Movies" tvg-id="ZeeSouthFlix.in@HD" tvg-language="Hindi" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ZeeSouthFlix.in.webp" tvg-name="Zee South Flix",Zee South Flix
 https://amg00862-amg00862c9-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c9-amgplt0173/playlist.m3u8
-
 #EXTINF:-1 group-title="Movies" tvg-id="NHBollyGold.in@HD" tvg-language="Hindi" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NHBollyGold.in.webp" tvg-name="NH BollyGold",NH BollyGold
 https://nh-runntv-blygld.cdn.runn.tv/nhstdz/stream/blygld/playlist.m3u8

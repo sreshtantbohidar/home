@@ -13,8 +13,6 @@ https://livetv.tarangplus.in/tarangmusic-origin/live/tarangmusic-origin/live_720
 https://livetv.tarangplus.in/tarangtv-origin/live/tarangtv-origin/live_720p/chunks.m3u8
 #EXTINF:-1 group-title="Odia" tvg-id="News18.Oriya.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/News18Odia.in.webp" tvg-name="News18 Odia",News18 Odia (1080p)
 https://n18syndication.akamaized.net/bpk-tv/News18_Odia_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 group-title="Odia" tvg-id="Badakhabar.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/BadaKhabar.in.webp" tvg-name="Bada Khabar",Bada Khabar (432p)
-https://stream.ashokadigital.net/badakhabar/badakhabar/index.m3u8
 #EXTINF:-1 group-title="Odia" tvg-id="Kalinga.TV.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/KalingaTV.in.webp" tvg-name="Kalinga TV",Kalinga TV (720p)
 https://server.thelegitpro.in/kalingatv/kalingatv/index.fmp4.m3u8
 #EXTINF:-1 group-title="Odia" tvg-id="MBC.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/MBCTV.in.webp" tvg-name="MBC TV",MBC TV (576p)

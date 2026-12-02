@@ -1532,6 +1532,19 @@
       "tvg-name": "&TV",
       "tvg-id": "&TV.HD.in",
       "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/AndTV.in.webp"
+    },
+    "Colors Cineplex (UK, SD)": {
+      "group-title": "Movies",
+      "tvg-id": "ColorsCineplex.uk",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ColorsCineplex.in.webp",
+      "tvg-name": "Colors Cineplex (UK, SD)"
+    },
+    "HBO Asia (Vietnam feed)": {
+      "group-title": "English Movies",
+      "tvg-id": "HBOAsia.sg@Vietnam",
+      "tvg-language": "English",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/HBOAsia.sg.webp",
+      "tvg-name": "HBO Asia (Vietnam feed)"
     }
   }
 }

@@ -1,0 +1,308 @@
+[
+  {
+    "name": "AXN Asia (English)",
+    "url": "http://202.150.165.66:8088/play/301-AXN/index.m3u8",
+    "attributes": {
+      "group-title": "English Entertainment",
+      "tvg-id": "AXNAsia.sg@Indonesia",
+      "tvg-language": "English",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/AXNAsia.sg.webp",
+      "tvg-name": "AXN Asia (English)"
+    },
+    "directives": [],
+    "source_file": "sources/english_entertainment.m3u",
+    "category": "English Entertainment",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "[tcp @ 00000000000a4100] Connection to tcp://202.150.165.66:8088 failed: Error number -138 occurred\nhttp://202.150.165.66:8088/play/301-AXN/index.m3u8: Error number -138 occurred\n",
+    "retry_checks": [
+      {
+        "name": "AXN Asia (English)",
+        "url": "http://202.150.165.66:8088/play/301-AXN/index.m3u8",
+        "attributes": {
+          "group-title": "English Entertainment",
+          "tvg-id": "AXNAsia.sg@Indonesia",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/AXNAsia.sg.webp",
+          "tvg-name": "AXN Asia (English)"
+        },
+        "directives": [],
+        "category": "English Entertainment",
+        "streams": [],
+        "status": "failed",
+        "error": "[tcp @ 0000000000710c40] Connection to tcp://202.150.165.66:8088 failed: Error number -138 occurred\nhttp://202.150.165.66:8088/play/301-AXN/index.m3u8: Error number -138 occurred\n",
+        "original_url": "http://202.150.165.66:8088/play/301-AXN/index.m3u8",
+        "attempt": "retry"
+      },
+      {
+        "name": "AXN Asia (English)",
+        "url": "http://103.165.207.108:8000/play/a00n/index.m3u8",
+        "attributes": {
+          "group-title": "English Entertainment",
+          "tvg-id": "AXNAsia.sg@Indonesia",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/AXNAsia.sg.webp",
+          "tvg-name": "AXN Asia (English)"
+        },
+        "directives": [],
+        "category": "English Entertainment",
+        "streams": [],
+        "status": "failed",
+        "error": "[tcp @ 0000000000728240] Connection to tcp://103.165.207.108:8000 failed: Error number -138 occurred\nhttp://103.165.207.108:8000/play/a00n/index.m3u8: Error number -138 occurred\n",
+        "original_url": "http://202.150.165.66:8088/play/301-AXN/index.m3u8",
+        "attempt": "alternative"
+      },
+      {
+        "name": "AXN Asia (English)",
+        "url": "http://125.227.210.55:4050/VideoInput/play.ts",
+        "attributes": {
+          "group-title": "English Entertainment",
+          "tvg-id": "AXNAsia.sg@Indonesia",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/AXNAsia.sg.webp",
+          "tvg-name": "AXN Asia (English)"
+        },
+        "directives": [],
+        "category": "English Entertainment",
+        "streams": [],
+        "status": "failed",
+        "error": "[tcp @ 00000000006df540] Connection to tcp://125.227.210.55:4050 failed: Error number -138 occurred\nhttp://125.227.210.55:4050/VideoInput/play.ts: Error number -138 occurred\n",
+        "original_url": "http://202.150.165.66:8088/play/301-AXN/index.m3u8",
+        "attempt": "alternative"
+      },
+      {
+        "name": "AXN Asia (English)",
+        "url": "http://103.253.74.210:7070/stream/89/index.m3u8",
+        "attributes": {
+          "group-title": "English Entertainment",
+          "tvg-id": "AXNAsia.sg@Indonesia",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/AXNAsia.sg.webp",
+          "tvg-name": "AXN Asia (English)"
+        },
+        "directives": [
+          "#EXTVLCOPT:http-user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/156.0.0.0 Safari/537.36"
+        ],
+        "category": "English Entertainment",
+        "streams": [],
+        "status": "failed",
+        "error": "http://103.253.74.210:7070/stream/89/index.m3u8: Server returned 403 Forbidden (access denied)\n",
+        "original_url": "http://202.150.165.66:8088/play/301-AXN/index.m3u8",
+        "attempt": "alternative"
+      },
+      {
+        "name": "AXN Asia (English)",
+        "url": "http://antm.dynu.net:14285/rtp/232.84.1.14:8058",
+        "attributes": {
+          "group-title": "English Entertainment",
+          "tvg-id": "AXNAsia.sg@Indonesia",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/AXNAsia.sg.webp",
+          "tvg-name": "AXN Asia (English)"
+        },
+        "directives": [],
+        "category": "English Entertainment",
+        "status": "failed",
+        "error": "Command '['ffprobe', '-v', 'error', '-rw_timeout', '6000000', '-user_agent', 'Mozilla/5.0', '-allowed_extensions', 'ALL', '-allowed_segment_extensions', 'ALL', '-extension_picky', '0', '-analyzeduration', '2000000', '-probesize', '1200000', '-show_entries', 'stream=codec_type,codec_name,width,height', '-of', 'json', 'http://antm.dynu.net:14285/rtp/",
+        "original_url": "http://202.150.165.66:8088/play/301-AXN/index.m3u8",
+        "attempt": "alternative"
+      }
+    ]
+  },
+  {
+    "name": "ION Plus",
+    "url": "https://aegis-cloudfront-1.tubi.video/5305de41-1f84-4226-a67b-6690552c7663/playlist.m3u8",
+    "attributes": {
+      "group-title": "English Entertainment",
+      "tvg-id": "IONPlus.us@East",
+      "tvg-language": "English",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/IONPlus.us.webp",
+      "tvg-name": "ION Plus"
+    },
+    "directives": [],
+    "source_file": "sources/english_entertainment.m3u",
+    "category": "English Entertainment",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "https://aegis-cloudfront-1.tubi.video/5305de41-1f84-4226-a67b-6690552c7663/playlist.m3u8: Server returned 404 Not Found\n",
+    "retry_checks": [
+      {
+        "name": "ION Plus",
+        "url": "https://aegis-cloudfront-1.tubi.video/5305de41-1f84-4226-a67b-6690552c7663/playlist.m3u8",
+        "attributes": {
+          "group-title": "English Entertainment",
+          "tvg-id": "IONPlus.us@East",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/IONPlus.us.webp",
+          "tvg-name": "ION Plus"
+        },
+        "directives": [],
+        "category": "English Entertainment",
+        "streams": [],
+        "status": "failed",
+        "error": "https://aegis-cloudfront-1.tubi.video/5305de41-1f84-4226-a67b-6690552c7663/playlist.m3u8: Server returned 404 Not Found\n",
+        "original_url": "https://aegis-cloudfront-1.tubi.video/5305de41-1f84-4226-a67b-6690552c7663/playlist.m3u8",
+        "attempt": "retry"
+      },
+      {
+        "name": "ION Plus",
+        "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8",
+        "attributes": {
+          "group-title": "English Entertainment",
+          "tvg-id": "IONPlus.us@East",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/IONPlus.us.webp",
+          "tvg-name": "ION Plus"
+        },
+        "directives": [],
+        "category": "English Entertainment",
+        "streams": [],
+        "status": "failed",
+        "error": "[tls @ 000000000072d380] Peer certificate failed verification\nhttps://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-ionplus-tablo/playlist.m3u8: I/O error\n",
+        "original_url": "https://aegis-cloudfront-1.tubi.video/5305de41-1f84-4226-a67b-6690552c7663/playlist.m3u8",
+        "attempt": "alternative"
+      },
+      {
+        "name": "ION Plus",
+        "url": "https://pb-tcsruiaw9dc0i.akamaized.net/Ion_Plus_US.m3u8",
+        "attributes": {
+          "group-title": "English Entertainment",
+          "tvg-id": "IONPlus.us@East",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/IONPlus.us.webp",
+          "tvg-name": "ION Plus"
+        },
+        "directives": [],
+        "category": "English Entertainment",
+        "streams": [],
+        "status": "failed",
+        "error": "https://pb-tcsruiaw9dc0i.akamaized.net/Ion_Plus_US.m3u8: Server returned 403 Forbidden (access denied)\n",
+        "original_url": "https://aegis-cloudfront-1.tubi.video/5305de41-1f84-4226-a67b-6690552c7663/playlist.m3u8",
+        "attempt": "alternative"
+      },
+      {
+        "name": "ION Plus",
+        "url": "https://6358c493.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fSW9uUGx1c19ITFM/playlist.m3u8",
+        "attributes": {
+          "group-title": "English Entertainment",
+          "tvg-id": "IONPlus.us@East",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/IONPlus.us.webp",
+          "tvg-name": "ION Plus"
+        },
+        "directives": [],
+        "category": "English Entertainment",
+        "status": "failed",
+        "error": "Command '['ffprobe', '-v', 'error', '-rw_timeout', '6000000', '-user_agent', 'Mozilla/5.0', '-allowed_extensions', 'ALL', '-allowed_segment_extensions', 'ALL', '-extension_picky', '0', '-analyzeduration', '2000000', '-probesize', '1200000', '-show_entries', 'stream=codec_type,codec_name,width,height', '-of', 'json', 'https://6358c493.wurl.com/maste",
+        "original_url": "https://aegis-cloudfront-1.tubi.video/5305de41-1f84-4226-a67b-6690552c7663/playlist.m3u8",
+        "attempt": "alternative"
+      }
+    ]
+  },
+  {
+    "name": "Bounce XL",
+    "url": "https://aegis-cloudfront-1.tubi.video/22eea4e9-00a6-427c-92dd-57e78cc160dc/playlist.m3u8",
+    "attributes": {
+      "group-title": "English Entertainment",
+      "tvg-id": "BounceXL.us@SD",
+      "tvg-language": "English",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/BounceXL.us.webp",
+      "tvg-name": "Bounce XL"
+    },
+    "directives": [],
+    "source_file": "sources/english_entertainment.m3u",
+    "category": "English Entertainment",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "https://aegis-cloudfront-1.tubi.video/22eea4e9-00a6-427c-92dd-57e78cc160dc/playlist.m3u8: Server returned 404 Not Found\n",
+    "retry_checks": [
+      {
+        "name": "Bounce XL",
+        "url": "https://aegis-cloudfront-1.tubi.video/22eea4e9-00a6-427c-92dd-57e78cc160dc/playlist.m3u8",
+        "attributes": {
+          "group-title": "English Entertainment",
+          "tvg-id": "BounceXL.us@SD",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/BounceXL.us.webp",
+          "tvg-name": "Bounce XL"
+        },
+        "directives": [],
+        "category": "English Entertainment",
+        "streams": [],
+        "status": "failed",
+        "error": "https://aegis-cloudfront-1.tubi.video/22eea4e9-00a6-427c-92dd-57e78cc160dc/playlist.m3u8: Server returned 404 Not Found\n",
+        "original_url": "https://aegis-cloudfront-1.tubi.video/22eea4e9-00a6-427c-92dd-57e78cc160dc/playlist.m3u8",
+        "attempt": "retry"
+      },
+      {
+        "name": "Bounce XL",
+        "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01438-ewscrippscompan-bouncexl-tablo/playlist.m3u8",
+        "attributes": {
+          "group-title": "English Entertainment",
+          "tvg-id": "BounceXL.us@SD",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/BounceXL.us.webp",
+          "tvg-name": "Bounce XL"
+        },
+        "directives": [],
+        "category": "English Entertainment",
+        "status": "failed",
+        "error": "Command '['ffprobe', '-v', 'error', '-rw_timeout', '6000000', '-user_agent', 'Mozilla/5.0', '-allowed_extensions', 'ALL', '-allowed_segment_extensions', 'ALL', '-extension_picky', '0', '-analyzeduration', '2000000', '-probesize', '1200000', '-show_entries', 'stream=codec_type,codec_name,width,height', '-of', 'json', 'https://cdn-uw2-prod.tsv2.amagi",
+        "original_url": "https://aegis-cloudfront-1.tubi.video/22eea4e9-00a6-427c-92dd-57e78cc160dc/playlist.m3u8",
+        "attempt": "alternative"
+      },
+      {
+        "name": "Bounce XL",
+        "url": "https://jmp2.uk/plu-6176fd25e83a5f0007a464c9.m3u8",
+        "attributes": {
+          "group-title": "English Entertainment",
+          "tvg-id": "BounceXL.us@SD",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/BounceXL.us.webp",
+          "tvg-name": "Bounce XL"
+        },
+        "directives": [],
+        "category": "English Entertainment",
+        "status": "failed",
+        "error": "Command '['ffprobe', '-v', 'error', '-rw_timeout', '6000000', '-user_agent', 'Mozilla/5.0', '-allowed_extensions', 'ALL', '-allowed_segment_extensions', 'ALL', '-extension_picky', '0', '-analyzeduration', '2000000', '-probesize', '1200000', '-show_entries', 'stream=codec_type,codec_name,width,height', '-of', 'json', 'https://jmp2.uk/plu-6176fd25e83",
+        "original_url": "https://aegis-cloudfront-1.tubi.video/22eea4e9-00a6-427c-92dd-57e78cc160dc/playlist.m3u8",
+        "attempt": "alternative"
+      },
+      {
+        "name": "Bounce XL",
+        "url": "https://pb-xp0ozx9lyqeiv.akamaized.net/BounceXL_US.m3u8",
+        "attributes": {
+          "group-title": "English Entertainment",
+          "tvg-id": "BounceXL.us@SD",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/BounceXL.us.webp",
+          "tvg-name": "Bounce XL"
+        },
+        "directives": [],
+        "category": "English Entertainment",
+        "streams": [],
+        "status": "failed",
+        "error": "https://pb-xp0ozx9lyqeiv.akamaized.net/BounceXL_US.m3u8: Server returned 403 Forbidden (access denied)\n",
+        "original_url": "https://aegis-cloudfront-1.tubi.video/22eea4e9-00a6-427c-92dd-57e78cc160dc/playlist.m3u8",
+        "attempt": "alternative"
+      },
+      {
+        "name": "Bounce XL",
+        "url": "https://9286b882.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/Vml6aW9fQm91bmNlWExfSExT/playlist.m3u8",
+        "attributes": {
+          "group-title": "English Entertainment",
+          "tvg-id": "BounceXL.us@SD",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/BounceXL.us.webp",
+          "tvg-name": "Bounce XL"
+        },
+        "directives": [],
+        "category": "English Entertainment",
+        "status": "failed",
+        "error": "Command '['ffprobe', '-v', 'error', '-rw_timeout', '6000000', '-user_agent', 'Mozilla/5.0', '-allowed_extensions', 'ALL', '-allowed_segment_extensions', 'ALL', '-extension_picky', '0', '-analyzeduration', '2000000', '-probesize', '1200000', '-show_entries', 'stream=codec_type,codec_name,width,height', '-of', 'json', 'https://9286b882.wurl.com/maste",
+        "original_url": "https://aegis-cloudfront-1.tubi.video/22eea4e9-00a6-427c-92dd-57e78cc160dc/playlist.m3u8",
+        "attempt": "alternative"
+      }
+    ]
+  }
+]

@@ -1,0 +1,296 @@
+[
+  {
+    "name": "STAR VISION",
+    "url": "https://in1.sunilprasad.com.np/yuppLive/star-vision/master.m3u8",
+    "attributes": {
+      "group-title": "Movies",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/starvision.webp",
+      "tvg-name": "STAR VISION"
+    },
+    "directives": [],
+    "source_file": "sources/mo.m3u",
+    "category": "Movies",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "[tcp @ 00000000007c0900] Failed to resolve hostname in1.sunilprasad.com.np: The name does not resolve for the supplied parameters\nhttps://in1.sunilprasad.com.np/yuppLive/star-vision/master.m3u8: I/O error\n",
+    "retry_checks": [
+      {
+        "name": "STAR VISION",
+        "url": "https://in1.sunilprasad.com.np/yuppLive/star-vision/master.m3u8",
+        "attributes": {
+          "group-title": "Movies",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/starvision.webp",
+          "tvg-name": "STAR VISION"
+        },
+        "directives": [],
+        "category": "Movies",
+        "streams": [],
+        "status": "failed",
+        "error": "[tcp @ 00000000000e0b00] Failed to resolve hostname in1.sunilprasad.com.np: The name does not resolve for the supplied parameters\nhttps://in1.sunilprasad.com.np/yuppLive/star-vision/master.m3u8: I/O error\n",
+        "original_url": "https://in1.sunilprasad.com.np/yuppLive/star-vision/master.m3u8",
+        "attempt": "retry"
+      }
+    ]
+  },
+  {
+    "name": "Shemaro Bollywood",
+    "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8",
+    "attributes": {
+      "group-title": "Movies",
+      "tvg-id": "Shemaroo.Bollywood.in",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ShemarooBollywood.us.webp",
+      "tvg-name": "Shemaroo Bollywood"
+    },
+    "directives": [],
+    "source_file": "sources/mo.m3u",
+    "category": "Movies",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8: Invalid data found when processing input\n",
+    "retry_checks": [
+      {
+        "name": "Shemaro Bollywood",
+        "url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8",
+        "attributes": {
+          "group-title": "Movies",
+          "tvg-id": "Shemaroo.Bollywood.in",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ShemarooBollywood.us.webp",
+          "tvg-name": "Shemaroo Bollywood"
+        },
+        "directives": [],
+        "category": "Movies",
+        "streams": [],
+        "status": "failed",
+        "error": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8: Invalid data found when processing input\n",
+        "original_url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8",
+        "attempt": "retry"
+      },
+      {
+        "name": "Shemaro Bollywood",
+        "url": "https://mumbai-edge.smartplaytv.in/ShemaroBollywood/index.m3u8",
+        "attributes": {
+          "group-title": "Movies",
+          "tvg-id": "Shemaroo.Bollywood.in",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ShemarooBollywood.us.webp",
+          "tvg-name": "Shemaroo Bollywood"
+        },
+        "directives": [],
+        "category": "Movies",
+        "streams": [],
+        "status": "failed",
+        "error": "[tls @ 00000000007a63c0] Error in the pull function.\n[tls @ 00000000007a63c0] IO error: Error number -138 occurred\n[https @ 000000000079e900] Error reading HTTP response: Error number -138 occurred\nhttps://mumbai-edge.smartplaytv.in/ShemaroBollywood/index.m3u8: Error number -138 occurred\n",
+        "original_url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8",
+        "attempt": "alternative"
+      },
+      {
+        "name": "Shemaro Bollywood",
+        "url": "https://amg00864-shemarooenterta-shemabollywood-ono-nlwbw.amagi.tv/playlist/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8",
+        "attributes": {
+          "group-title": "Movies",
+          "tvg-id": "Shemaroo.Bollywood.in",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ShemarooBollywood.us.webp",
+          "tvg-name": "Shemaroo Bollywood"
+        },
+        "directives": [],
+        "category": "Movies",
+        "streams": [],
+        "status": "failed",
+        "error": "https://amg00864-shemarooenterta-shemabollywood-ono-nlwbw.amagi.tv/playlist/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8: Invalid data found when processing input\n",
+        "original_url": "https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00864-shemarooenterta-shemabollywood-ono/playlist.m3u8",
+        "attempt": "alternative"
+      }
+    ]
+  },
+  {
+    "name": "Star Gold HD",
+    "url": "http://202.70.146.135:8000/play/a02a/index.m3u8",
+    "attributes": {
+      "group-title": "Movies",
+      "tvg-id": "Star.Gold.in",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StarGold.in.webp",
+      "tvg-name": "Star Gold"
+    },
+    "directives": [],
+    "source_file": "sources/mo.m3u",
+    "category": "Movies",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "http://202.70.146.135:8000/play/a02a/index.m3u8: Server returned 403 Forbidden (access denied)\n",
+    "retry_checks": [
+      {
+        "name": "Star Gold HD",
+        "url": "http://202.70.146.135:8000/play/a02a/index.m3u8",
+        "attributes": {
+          "group-title": "Movies",
+          "tvg-id": "Star.Gold.in",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StarGold.in.webp",
+          "tvg-name": "Star Gold"
+        },
+        "directives": [],
+        "category": "Movies",
+        "streams": [],
+        "status": "failed",
+        "error": "http://202.70.146.135:8000/play/a02a/index.m3u8: Server returned 403 Forbidden (access denied)\n",
+        "original_url": "http://202.70.146.135:8000/play/a02a/index.m3u8",
+        "attempt": "retry"
+      }
+    ]
+  },
+  {
+    "name": "Star Gold Select",
+    "url": "http://202.70.146.135:8000/play/a068/index.m3u8",
+    "attributes": {
+      "group-title": "Movies",
+      "tvg-id": "Star.Gold.Select.in",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StarGoldSelect.in.webp",
+      "tvg-name": "Star Gold Select"
+    },
+    "directives": [],
+    "source_file": "sources/mo.m3u",
+    "category": "Movies",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "http://202.70.146.135:8000/play/a068/index.m3u8: Server returned 403 Forbidden (access denied)\n",
+    "retry_checks": [
+      {
+        "name": "Star Gold Select",
+        "url": "http://202.70.146.135:8000/play/a068/index.m3u8",
+        "attributes": {
+          "group-title": "Movies",
+          "tvg-id": "Star.Gold.Select.in",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StarGoldSelect.in.webp",
+          "tvg-name": "Star Gold Select"
+        },
+        "directives": [],
+        "category": "Movies",
+        "streams": [],
+        "status": "failed",
+        "error": "http://202.70.146.135:8000/play/a068/index.m3u8: Server returned 403 Forbidden (access denied)\n",
+        "original_url": "http://202.70.146.135:8000/play/a068/index.m3u8",
+        "attempt": "retry"
+      }
+    ]
+  },
+  {
+    "name": "Zee Cinema HD",
+    "url": "https://drk6xq0vhn.gpcdn.net/live/zee_cinema_hd_abr/index.m3u8",
+    "attributes": {
+      "group-title": "Movies",
+      "tvg-id": "Zee.Cinema.HD.in",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ZeeCinema.in.webp",
+      "tvg-name": "Zee Cinema"
+    },
+    "directives": [],
+    "source_file": "sources/mo.m3u",
+    "category": "Movies",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "https://drk6xq0vhn.gpcdn.net/live/zee_cinema_hd_abr/index.m3u8: Server returned 404 Not Found\n",
+    "retry_checks": [
+      {
+        "name": "Zee Cinema HD",
+        "url": "https://drk6xq0vhn.gpcdn.net/live/zee_cinema_hd_abr/index.m3u8",
+        "attributes": {
+          "group-title": "Movies",
+          "tvg-id": "Zee.Cinema.HD.in",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ZeeCinema.in.webp",
+          "tvg-name": "Zee Cinema"
+        },
+        "directives": [],
+        "category": "Movies",
+        "streams": [],
+        "status": "failed",
+        "error": "https://drk6xq0vhn.gpcdn.net/live/zee_cinema_hd_abr/index.m3u8: Server returned 404 Not Found\n",
+        "original_url": "https://drk6xq0vhn.gpcdn.net/live/zee_cinema_hd_abr/index.m3u8",
+        "attempt": "retry"
+      },
+      {
+        "name": "Zee Cinema HD",
+        "url": "https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main/streams/sg/YuppTV/ZeeCinemaAPAC.m3u8",
+        "attributes": {
+          "group-title": "Movies",
+          "tvg-id": "Zee.Cinema.HD.in",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ZeeCinema.in.webp",
+          "tvg-name": "Zee Cinema"
+        },
+        "directives": [],
+        "category": "Movies",
+        "streams": [],
+        "status": "failed",
+        "error": "No audio/video streams detected",
+        "original_url": "https://drk6xq0vhn.gpcdn.net/live/zee_cinema_hd_abr/index.m3u8",
+        "attempt": "alternative"
+      }
+    ]
+  },
+  {
+    "name": "Zee Bollywood",
+    "url": "https://drk6xq0vhn.gpcdn.net/live/zee_bollywood_abr/index.m3u8",
+    "attributes": {
+      "group-title": "Movies",
+      "tvg-id": "Zee.Bollywood.in",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ZeeBollywood.in.webp",
+      "tvg-name": "Zee Bollywood"
+    },
+    "directives": [],
+    "source_file": "sources/mo.m3u",
+    "category": "Movies",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "https://drk6xq0vhn.gpcdn.net/live/zee_bollywood_abr/index.m3u8: Server returned 404 Not Found\n",
+    "retry_checks": [
+      {
+        "name": "Zee Bollywood",
+        "url": "https://drk6xq0vhn.gpcdn.net/live/zee_bollywood_abr/index.m3u8",
+        "attributes": {
+          "group-title": "Movies",
+          "tvg-id": "Zee.Bollywood.in",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ZeeBollywood.in.webp",
+          "tvg-name": "Zee Bollywood"
+        },
+        "directives": [],
+        "category": "Movies",
+        "streams": [],
+        "status": "failed",
+        "error": "https://drk6xq0vhn.gpcdn.net/live/zee_bollywood_abr/index.m3u8: Server returned 404 Not Found\n",
+        "original_url": "https://drk6xq0vhn.gpcdn.net/live/zee_bollywood_abr/index.m3u8",
+        "attempt": "retry"
+      }
+    ]
+  },
+  {
+    "name": "Sony Max 2",
+    "url": "https://drk6xq0vhn.gpcdn.net/live/max_2_abr/index.m3u8",
+    "attributes": {
+      "group-title": "Movies",
+      "tvg-id": "Sony.Max.2.in",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/SonyMax2.in.webp",
+      "tvg-name": "Sony Max 2"
+    },
+    "directives": [],
+    "source_file": "sources/mo.m3u",
+    "category": "Movies",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "https://drk6xq0vhn.gpcdn.net/live/max_2_abr/index.m3u8: Server returned 404 Not Found\n",
+    "retry_checks": [
+      {
+        "name": "Sony Max 2",
+        "url": "https://drk6xq0vhn.gpcdn.net/live/max_2_abr/index.m3u8",
+        "attributes": {
+          "group-title": "Movies",
+          "tvg-id": "Sony.Max.2.in",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/SonyMax2.in.webp",
+          "tvg-name": "Sony Max 2"
+        },
+        "directives": [],
+        "category": "Movies",
+        "streams": [],
+        "status": "failed",
+        "error": "https://drk6xq0vhn.gpcdn.net/live/max_2_abr/index.m3u8: Server returned 404 Not Found\n",
+        "original_url": "https://drk6xq0vhn.gpcdn.net/live/max_2_abr/index.m3u8",
+        "attempt": "retry"
+      }
+    ]
+  }
+]

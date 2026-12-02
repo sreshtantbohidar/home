@@ -1,0 +1,7 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/guide.xml.gz"
+#EXTINF:-1 group-title="English Entertainment" tvg-id="AXNAsia.sg@Indonesia" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/AXNAsia.sg.webp" tvg-name="AXN Asia (English)",AXN Asia (English)
+http://202.150.165.66:8088/play/301-AXN/index.m3u8
+#EXTINF:-1 group-title="English Entertainment" tvg-id="IONPlus.us@East" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/IONPlus.us.webp" tvg-name="ION Plus",ION Plus
+https://aegis-cloudfront-1.tubi.video/5305de41-1f84-4226-a67b-6690552c7663/playlist.m3u8
+#EXTINF:-1 group-title="English Entertainment" tvg-id="BounceXL.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/BounceXL.us.webp" tvg-name="Bounce XL",Bounce XL
+https://aegis-cloudfront-1.tubi.video/22eea4e9-00a6-427c-92dd-57e78cc160dc/playlist.m3u8

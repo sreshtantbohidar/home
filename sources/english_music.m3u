@@ -17,8 +17,6 @@ https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8
 https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
 #EXTINF:-1 group-title="English Music" tvg-id="CMCUSACountryMusicChannel.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/CMCUSACountryMusicChannel.us.webp" tvg-name="CMC-USA Country Music Channel",CMC-USA Country Music Channel
 https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="LIVExLIVE.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/LIVExLIVE.us.webp" tvg-name="LIVExLIVE",LIVExLIVE
-https://livestream.liveone.com/lc1/p1.m3u8
 #EXTINF:-1 group-title="English Music" tvg-id="Now90s00s.uk@Poland" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Now90s00s.uk.webp" tvg-name="Now 90s00s",Now 90s00s
 https://amg01076-amg01076c19-samsung-gb-6683.playouts.now.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="English Music" tvg-id="TheCountryNetwork.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/TheCountryNetwork.us.webp" tvg-name="The Country Network",The Country Network

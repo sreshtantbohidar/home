@@ -1,0 +1,223 @@
+[
+  {
+    "name": "Sony Yay! (1080p) [Geo-blocked]",
+    "url": "https://sl.vodep39240327.workers.dev/channel/SONY%20YAY.m3u8",
+    "attributes": {
+      "group-title": "Kids",
+      "tvg-id": "SONY.YAY!.in",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/SonyYay.in.webp",
+      "tvg-name": "Sony Yay!"
+    },
+    "directives": [],
+    "source_file": "sources/k.m3u",
+    "category": "Kids",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "Static placeholder and watermark rather than Sony YAY programming",
+    "retry_checks": [
+      {
+        "name": "Sony Yay! (1080p) [Geo-blocked]",
+        "url": "https://sl.vodep39240327.workers.dev/channel/SONY%20YAY.m3u8",
+        "attributes": {
+          "group-title": "Kids",
+          "tvg-id": "SONY.YAY!.in",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/SonyYay.in.webp",
+          "tvg-name": "Sony Yay!"
+        },
+        "directives": [],
+        "category": "Kids",
+        "streams": [
+          {
+            "codec_name": "h264",
+            "codec_type": "video",
+            "width": 1280,
+            "height": 720
+          },
+          {
+            "codec_name": "aac",
+            "codec_type": "audio"
+          }
+        ],
+        "decoded_seconds": 5.0,
+        "status": "playback_ok",
+        "original_url": "https://sl.vodep39240327.workers.dev/channel/SONY%20YAY.m3u8",
+        "attempt": "retry"
+      }
+    ]
+  },
+  {
+    "name": "Sony YaY",
+    "url": "https://drk6xq0vhn.gpcdn.net/live/sony_yay_abr/index.m3u8",
+    "attributes": {
+      "group-title": "Kids",
+      "tvg-id": "SONY.YAY!.in",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/SonyYay.in.webp",
+      "tvg-name": "Sony Yay!"
+    },
+    "directives": [],
+    "source_file": "sources/k.m3u",
+    "category": "Kids",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "https://drk6xq0vhn.gpcdn.net/live/sony_yay_abr/index.m3u8: Server returned 404 Not Found\n",
+    "retry_checks": [
+      {
+        "name": "Sony YaY",
+        "url": "https://drk6xq0vhn.gpcdn.net/live/sony_yay_abr/index.m3u8",
+        "attributes": {
+          "group-title": "Kids",
+          "tvg-id": "SONY.YAY!.in",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/SonyYay.in.webp",
+          "tvg-name": "Sony Yay!"
+        },
+        "directives": [],
+        "category": "Kids",
+        "streams": [],
+        "status": "failed",
+        "error": "https://drk6xq0vhn.gpcdn.net/live/sony_yay_abr/index.m3u8: Server returned 404 Not Found\n",
+        "original_url": "https://drk6xq0vhn.gpcdn.net/live/sony_yay_abr/index.m3u8",
+        "attempt": "retry"
+      }
+    ]
+  },
+  {
+    "name": "Cartoon Network HD",
+    "url": "https://drk6xq0vhn.gpcdn.net/live/cn_hd_abr/index.m3u8",
+    "attributes": {
+      "group-title": "Kids",
+      "tvg-id": "Cartoon.Network.HD+.in",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/CartoonNetwork.in.webp",
+      "tvg-name": "Cartoon Network"
+    },
+    "directives": [],
+    "source_file": "sources/k.m3u",
+    "category": "Kids",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "https://drk6xq0vhn.gpcdn.net/live/cn_hd_abr/index.m3u8: Server returned 404 Not Found\n",
+    "retry_checks": [
+      {
+        "name": "Cartoon Network HD",
+        "url": "https://drk6xq0vhn.gpcdn.net/live/cn_hd_abr/index.m3u8",
+        "attributes": {
+          "group-title": "Kids",
+          "tvg-id": "Cartoon.Network.HD+.in",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/CartoonNetwork.in.webp",
+          "tvg-name": "Cartoon Network"
+        },
+        "directives": [],
+        "category": "Kids",
+        "streams": [],
+        "status": "failed",
+        "error": "https://drk6xq0vhn.gpcdn.net/live/cn_hd_abr/index.m3u8: Server returned 404 Not Found\n",
+        "original_url": "https://drk6xq0vhn.gpcdn.net/live/cn_hd_abr/index.m3u8",
+        "attempt": "retry"
+      }
+    ]
+  },
+  {
+    "name": "Cartoon Network",
+    "url": "https://drk6xq0vhn.gpcdn.net/live/cn_sd_abr/index.m3u8",
+    "attributes": {
+      "group-title": "Kids",
+      "tvg-id": "Cartoon.Network.in",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/CartoonNetwork.in.webp",
+      "tvg-name": "Cartoon Network"
+    },
+    "directives": [],
+    "source_file": "sources/k.m3u",
+    "category": "Kids",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "https://drk6xq0vhn.gpcdn.net/live/cn_sd_abr/index.m3u8: Server returned 404 Not Found\n",
+    "retry_checks": [
+      {
+        "name": "Cartoon Network",
+        "url": "https://drk6xq0vhn.gpcdn.net/live/cn_sd_abr/index.m3u8",
+        "attributes": {
+          "group-title": "Kids",
+          "tvg-id": "Cartoon.Network.in",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/CartoonNetwork.in.webp",
+          "tvg-name": "Cartoon Network"
+        },
+        "directives": [],
+        "category": "Kids",
+        "streams": [],
+        "status": "failed",
+        "error": "https://drk6xq0vhn.gpcdn.net/live/cn_sd_abr/index.m3u8: Server returned 404 Not Found\n",
+        "original_url": "https://drk6xq0vhn.gpcdn.net/live/cn_sd_abr/index.m3u8",
+        "attempt": "retry"
+      }
+    ]
+  },
+  {
+    "name": "Discovery Kids",
+    "url": "https://drk6xq0vhn.gpcdn.net/live/discovery_kids_abr/index.m3u8",
+    "attributes": {
+      "group-title": "Kids",
+      "tvg-id": "Discovery.Kids.in",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/DiscoveryKids.in.webp",
+      "tvg-name": "Discovery Kids"
+    },
+    "directives": [],
+    "source_file": "sources/k.m3u",
+    "category": "Kids",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "https://drk6xq0vhn.gpcdn.net/live/discovery_kids_abr/index.m3u8: Server returned 404 Not Found\n",
+    "retry_checks": [
+      {
+        "name": "Discovery Kids",
+        "url": "https://drk6xq0vhn.gpcdn.net/live/discovery_kids_abr/index.m3u8",
+        "attributes": {
+          "group-title": "Kids",
+          "tvg-id": "Discovery.Kids.in",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/DiscoveryKids.in.webp",
+          "tvg-name": "Discovery Kids"
+        },
+        "directives": [],
+        "category": "Kids",
+        "streams": [],
+        "status": "failed",
+        "error": "https://drk6xq0vhn.gpcdn.net/live/discovery_kids_abr/index.m3u8: Server returned 404 Not Found\n",
+        "original_url": "https://drk6xq0vhn.gpcdn.net/live/discovery_kids_abr/index.m3u8",
+        "attempt": "retry"
+      }
+    ]
+  },
+  {
+    "name": "Pogo",
+    "url": "https://drk6xq0vhn.gpcdn.net/live/pogo_sd_abr/index.m3u8",
+    "attributes": {
+      "group-title": "Kids",
+      "tvg-id": "Pogo.in",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Pogo.in.webp",
+      "tvg-name": "Pogo"
+    },
+    "directives": [],
+    "source_file": "sources/k.m3u",
+    "category": "Kids",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "https://drk6xq0vhn.gpcdn.net/live/pogo_sd_abr/index.m3u8: Server returned 404 Not Found\n",
+    "retry_checks": [
+      {
+        "name": "Pogo",
+        "url": "https://drk6xq0vhn.gpcdn.net/live/pogo_sd_abr/index.m3u8",
+        "attributes": {
+          "group-title": "Kids",
+          "tvg-id": "Pogo.in",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Pogo.in.webp",
+          "tvg-name": "Pogo"
+        },
+        "directives": [],
+        "category": "Kids",
+        "streams": [],
+        "status": "failed",
+        "error": "https://drk6xq0vhn.gpcdn.net/live/pogo_sd_abr/index.m3u8: Server returned 404 Not Found\n",
+        "original_url": "https://drk6xq0vhn.gpcdn.net/live/pogo_sd_abr/index.m3u8",
+        "attempt": "retry"
+      }
+    ]
+  }
+]

@@ -1,0 +1,11 @@
+#EXTM3U x-tvg-url="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/guide.xml.gz" url-tvg="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/guide.xml.gz"
+#EXTINF:-1 group-title="English Movies" tvg-id="TVSDriveInMovie.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/TVSDriveInMovie.us.webp" tvg-name="TVS Drive In Movie",TVS Drive In Movie
+https://rpn.bozztv.com/gusa/gusa-tvsdriveinmovie/index.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="HBOFamilyAsia.sg@HD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/HBOFamilyAsia.sg.webp" tvg-name="HBO Family Asia (English)",HBO Family Asia (English)
+http://202.150.165.66:8088/play/103-HBOFamily/index.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="HBOSignatureAsia.sg@HD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/HBOSignatureAsia.sg.webp" tvg-name="HBO Signature Asia (English)",HBO Signature Asia (English)
+http://202.150.165.66:8088/play/101-HBOSignature/index.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="AMC.us@EastHD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/AMC.us.webp" tvg-name="AMC (US, English)",AMC (US, English)
+http://23.239.31.26:8989/amc/index.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="iFilmEnglish.ir@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/iFilmEnglish.ir.webp" tvg-name="iFilm English",iFilm English
+https://live.presstv.co.uk/hls/ifilmen.m3u8

@@ -1,0 +1,38 @@
+[
+  {
+    "name": "LIVExLIVE",
+    "url": "https://livestream.liveone.com/lc1/p1.m3u8",
+    "attributes": {
+      "group-title": "English Music",
+      "tvg-id": "LIVExLIVE.us@SD",
+      "tvg-language": "English",
+      "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/LIVExLIVE.us.webp",
+      "tvg-name": "LIVExLIVE"
+    },
+    "directives": [],
+    "source_file": "sources/english_music.m3u",
+    "category": "English Music",
+    "checked_date": "2026-12-02",
+    "status": "backlog",
+    "reason": "Command '['ffprobe', '-v', 'error', '-rw_timeout', '6000000', '-user_agent', 'Mozilla/5.0', '-allowed_extensions', 'ALL', '-allowed_segment_extensions', 'ALL', '-extension_picky', '0', '-analyzeduration', '2000000', '-probesize', '1200000', '-show_entries', 'stream=codec_type,codec_name,width,height', '-of', 'json', 'https://livestream.liveone.com/",
+    "retry_checks": [
+      {
+        "name": "LIVExLIVE",
+        "url": "https://livestream.liveone.com/lc1/p1.m3u8",
+        "attributes": {
+          "group-title": "English Music",
+          "tvg-id": "LIVExLIVE.us@SD",
+          "tvg-language": "English",
+          "tvg-logo": "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/LIVExLIVE.us.webp",
+          "tvg-name": "LIVExLIVE"
+        },
+        "directives": [],
+        "category": "English Music",
+        "status": "failed",
+        "error": "Command '['ffprobe', '-v', 'error', '-rw_timeout', '6000000', '-user_agent', 'Mozilla/5.0', '-allowed_extensions', 'ALL', '-allowed_segment_extensions', 'ALL', '-extension_picky', '0', '-analyzeduration', '2000000', '-probesize', '1200000', '-show_entries', 'stream=codec_type,codec_name,width,height', '-of', 'json', 'https://livestream.liveone.com/",
+        "original_url": "https://livestream.liveone.com/lc1/p1.m3u8",
+        "attempt": "retry"
+      }
+    ]
+  }
+]
