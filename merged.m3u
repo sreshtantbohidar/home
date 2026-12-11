@@ -238,6 +238,66 @@ https://vidaa.kableone.com/hls/live/2111218/YrfMusic/1.m3u8
 https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 #EXTINF:-1 group-title="Hindi Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Hare_Krsna_music.png" tvg-name="Hare Krsna Music",Hare Krsna Music (1080p)
 https://d1y1fq5zo7b6pt.cloudfront.net/v1/master/071c0467fcd02420cdf0d8a1ca3524b96c27a151/hkmusic/HKTV/HKMusic/playlist.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="Now70s.uk@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Now70s.uk.webp" tvg-name="Now 70s",NOW 70s
+https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="Now80s.uk@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Now80s.uk.webp" tvg-name="Now 80s",NOW 80s
+https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="NOWRock.uk@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NOWRock.uk.webp" tvg-name="NOW Rock",NOW 90s
+https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="English Music" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/MusicReload.custom.webp" tvg-name="MUSIC RELOAD",MUSIC RELOAD
+http://web.onair-radio.eu:1935/video/video/chunklist_w1235825277.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="VevoHipHopRB.uk" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/VevoHipHop.us.webp" tvg-name="Vevo Hip-Hop & R&B",VEVO HIP HOP & R&B
+https://d7i20u8nlyf1b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lymqk2na77cwn/VevoHipHopRB_GB.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="Retro.ru@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Retro.ru.webp" tvg-name="Retro",RETRO
+http://stream.mediawork.cz/retrotv/retrotvHQ1/chunklist_w636544618.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="CaliforniaMusicChannel.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/CaliforniaMusicChannel.us.webp" tvg-name="California Music Channel",California Music Channel
+https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="ClubbingTV.us@UK" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ClubbingTV.us.webp" tvg-name="Clubbing TV",Clubbing TV
+https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="CMCUSACountryMusicChannel.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/CMCUSACountryMusicChannel.us.webp" tvg-name="CMC-USA Country Music Channel",CMC-USA Country Music Channel
+https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="Now90s00s.uk@Poland" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Now90s00s.uk.webp" tvg-name="Now 90s00s",Now 90s00s
+https://amg01076-amg01076c19-samsung-gb-6683.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="TheCountryNetwork.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/TheCountryNetwork.us.webp" tvg-name="The Country Network",The Country Network
+https://amg00600-amg00600c1-thecountrynetwork-us-5497.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="TraceUK.uk@HD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/TraceUK.uk.webp" tvg-name="Trace UK",Trace UK
+https://d2l4tng0wskzvn.cloudfront.net/Trace_GB.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="V2BEATTV.uk@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/V2BEATTV.uk.webp" tvg-name="V2BEAT TV",V2BEAT TV
+https://abr.de1se01.v2beat.live/playlist.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="VevoPop.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/VevoPop.us.webp" tvg-name="Vevo Pop",Vevo Pop
+https://amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="VideoMixTV.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/VideoMixTV.us.webp" tvg-name="Video Mix TV",Video Mix TV
+https://2-fss-2.streamhoster.com/pl_118/206436-3189488-1/playlist.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="XITE90sThrowback.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/XITE90sThrowback.us.webp" tvg-name="XITE 90's Throwback",XITE 90's Throwback
+https://d284aawtm5vi48.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fjdfi2br1jtq7/XITE_90s_Throwback.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="QelloConcertsbyStingray.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/QelloConcertsbyStingray.ca.webp" tvg-name="Qello Concerts by Stingray",Qello Concerts by Stingray
+https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="StingrayClassicRock.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StingrayClassicRock.ca.webp" tvg-name="Stingray Classic Rock",Stingray Classic Rock
+https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="StingrayEverything80s.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StingrayEverything80s.ca.webp" tvg-name="Stingray Everything '80s",Stingray Everything '80s
+https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="StingrayFlashback70s.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StingrayFlashback70s.ca.webp" tvg-name="Stingray Flashback 70's",Stingray Flashback 70's
+https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="StingrayHitList.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StingrayHitList.ca.webp" tvg-name="Stingray Hit List",Stingray Hit List
+https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="StingrayHotCountry.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StingrayHotCountry.ca.webp" tvg-name="Stingray Hot Country",Stingray Hot Country
+https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="StingrayJukeboxOldies.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StingrayJukeboxOldies.ca.webp" tvg-name="Stingray Jukebox Oldies",Stingray Jukebox Oldies
+https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="StingrayNothinBut90s.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StingrayNothinBut90s.ca.webp" tvg-name="Stingray Nothin' But 90s",Stingray Nothin' But 90s
+https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="StingrayPopAdult.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StingrayPopAdult.ca.webp" tvg-name="Stingray Pop Adult",Stingray Pop Adult
+https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="StingrayRockAlternative.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StingrayRockAlternative.ca.webp" tvg-name="Stingray Rock Alternative",Stingray Rock Alternative
+https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="StingraySoulStorm.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StingraySoulStorm.ca.webp" tvg-name="Stingray Soul Storm",Stingray Soul Storm
+https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="StingrayDJAZZ.ca@SD" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Stingray_Djazz.png/960px-Stingray_Djazz.png" tvg-name="Stingray DJAZZ",Stingray DJAZZ (1080p)
+https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="StingrayKaraoke.ca@SD" tvg-language="English" tvg-logo="https://i.imgur.com/9TLTLS3.png" tvg-name="Stingray Karaoke",Stingray Karaoke (1080p)
+https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8
+#EXTINF:-1 group-title="English Music" tvg-id="VevoCountry.us@SD" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/5da0d75e84830900098a1ea0/featuredImage.jpg" tvg-name="Vevo Country",Vevo Country
+https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8
 #EXTINF:-1 group-title="Hindi Entertainment" tvg-id="NAZARA.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/EpicBharat.in.webp" tvg-name="Epic Bharat",Nazara (1080p)
 https://epiconvh.akamaized.net/live/nazara/master.m3u8
 #EXTINF:-1 group-title="Hindi Entertainment" tvg-id="Colors.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Colors.in.webp" tvg-name="Colors",Colors (SD, APAC)
@@ -308,6 +368,22 @@ https://srknowapp.ncare.live/srktvhlswodrm/srktv.stream/playlist.m3u8
 https://d1rc86nwwc9fag.cloudfront.net/260723/starplusuk_2500/chunks.m3u8
 #EXTINF:-1 group-title="Hindi Entertainment" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Swastik_Stories.png" tvg-name="Swastik Stories",Swastik Stories (1080p)
 https://amg14122-amg14122c1-amgplt0835.playout.now3.amagi.tv/playout/amg14122/amg14122c1/amgplt0835/amgplt0835.m3u8
+#EXTINF:-1 group-title="English Entertainment" tvg-id="ElectricNow.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ElectricNow.us.webp" tvg-name="Electric Now",Electric Now
+https://amg01705-amg01705c1-amgplt0095.playout.now3.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="English Entertainment" tvg-id="Buzzr.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Buzzr.us.webp" tvg-name="Buzzr",Buzzr
+https://buzzrota-ono.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="English Entertainment" tvg-id="EntertainmentTonight.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/EntertainmentTonight.us.webp" tvg-name="Entertainment Tonight",Entertainment Tonight
+https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8
+#EXTINF:-1 group-title="English Entertainment" tvg-id="HollyWire.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/HollyWire.us.webp" tvg-name="HollyWire",HollyWire
+https://di1slo8304ver.cloudfront.net/playlist.m3u8
+#EXTINF:-1 group-title="English Entertainment" tvg-id="Circle.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Circle.us.webp" tvg-name="Circle",Circle
+https://circle-roku.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="English Entertainment" tvg-id="AbsoluteRealitybyWETV.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/AbsoluteRealitybyWETV.us.webp" tvg-name="Absolute Reality by WE TV",Absolute Reality by WE TV
+https://amc-absolutereality-1-us.plex.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="English Entertainment" tvg-id="ClassicArtsShowcase.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ClassicArtsShowcase.us.webp" tvg-name="Classic Arts Showcase",Classic Arts Showcase
+https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
+#EXTINF:-1 group-title="English Entertainment" tvg-id="Nosey.us@US" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Nosey.us.webp" tvg-name="Nosey",Nosey
+https://nosey-intl-1-samsungau.amagi.tv/playlist.m3u8
 #EXTINF:-1 group-title="Movies" tvg-id="ZeeDilSe.in@HD" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ZeeDilSe.in.webp" tvg-name="Zee Dil Se",Zee Dil Se (1080p)
 https://amg00862-amg00862c6-amgplt0173.playout.now3.amagi.tv/playlist/amg00862-amg00862c6-amgplt0173/playlist.m3u8
 #EXTINF:-1 group-title="Movies" tvg-id="ZeeCineClassic.in@SD" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ZeeCineClassic.in.webp" tvg-name="Zee Cine Classic",Zee Cine Classic (1080p)
@@ -408,6 +484,80 @@ http://103.175.73.12:8080/live/270/270_0.m3u8
 https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
 #EXTINF:-1 group-title="Movies" tvg-logo="https://i.imgur.com/ugPo6ca.png" tvg-name="Bollywood Classic Romania",Bollywood Classic Romania (576p)
 https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="24HourFreeMovies.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/24HourFreeMovies.us.webp" tvg-name="24 Hour Free Movies",24 Hour Free Movies
+https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="30ATVClassicMovies.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/30ATVClassicMovies.us.webp" tvg-name="30A TV Classic Movies",30A TV Classic Movies
+https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="ActionHollywoodMovies.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ActionHollywoodMovies.us.webp" tvg-name="Action Hollywood Movies",Action Hollywood Movies
+https://lightning-actionhollywood-xiaomi.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="ActionHollywoodMovies.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ActionHollywoodMovies.us.webp" tvg-name="Action Hollywood Movies (NZ)",Action Hollywood Movies (NZ) (fallback 1)
+https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="ARTFLIXMovieClassics.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ARTFLIXMovieClassics.us.webp" tvg-name="ARTFLIX Movie Classics",ARTFLIX Movie Classics
+https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="DarkMatterTV.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/DarkMatterTV.us.webp" tvg-name="Dark Matter TV",Dark Matter TV
+https://tricoast-tv-dark-matter-01-us.ono.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="EbonyTVbyLionsgate.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/EbonyTVbyLionsgate.us.webp" tvg-name="Ebony TV by Lionsgate",Ebony TV by Lionsgate
+https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="FilmRiseWestern.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FilmRiseWestern.us.webp" tvg-name="FilmRise Western",FilmRise Western
+https://dz05z8iljgvbe.cloudfront.net/master.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="FrightFlix.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FrightFlix.us.webp" tvg-name="FrightFlix",FrightFlix
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2229
+#EXTINF:-1 group-title="English Movies" tvg-id="GravitasMovies.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/GravitasMovies.us.webp" tvg-name="Gravitas Movies",Gravitas Movies
+https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="HallmarkMoviesMore.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/HallmarkMoviesMore.us.webp" tvg-name="Hallmark Movies & More",Hallmark Movies & More
+https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
+#EXTINF:-1 group-title="English Movies" tvg-id="MaverickBlackCinema.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/MaverickBlackCinema.us.webp" tvg-name="Maverick Black Cinema",Maverick Black Cinema
+https://maverick-maverick-black-cinema-3-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="MovieSphere.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/MovieSphere.us.webp" tvg-name="MovieSphere",MovieSphere
+https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="MyTimeMovieNetworkEast.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/MyTimeMovieNetworkEast.us.webp" tvg-name="MyTime Movie Network",MyTime Movie Network
+https://mytime-tcl.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="NOST.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NOST.us.webp" tvg-name="NOST",NOST
+https://a-cdn.klowdtv.com/live2/nost_720p/playlist.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="OuterSphere.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/OuterSphere.us.webp" tvg-name="OuterSphere",OuterSphere
+https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="WatchitScream.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/WatchitScream.us.webp" tvg-name="Watch it Scream!",Watch it Scream!
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246
+#EXTINF:-1 group-title="English Movies" tvg-id="WhiplashCinema.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/WhiplashCinema.us.webp" tvg-name="Whiplash Cinema",Whiplash Cinema
+https://cdn.whiplash.cc/whiplash-cinema/index.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="Cinevault80s.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Cinevault80s.us.webp" tvg-name="Cinevault 80s",Cinevault 80s
+https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="GREATmovies.uk@UK" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/GREATmovies.uk.webp" tvg-name="GREAT! movies",GREAT! movies
+https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="GREATromance.uk@UK" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/GREATromance.uk.webp" tvg-name="GREAT! romance",GREAT! romance
+https://amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatchristmas-lggb/playlist.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="KidsFlix.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/KidsFlix.us.webp" tvg-name="KidsFlix",KidsFlix
+https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
+#EXTINF:-1 group-title="English Movies" tvg-id="NollyAfrica.uk@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NollyAfrica.uk.webp" tvg-name="Nolly Africa",Nolly Africa
+https://amg02784-amg02784c2-amgplt0002.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02784-amg02784c2-amgplt0002/playlist.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="WuTangCollection.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/WuTangCollection.us.webp" tvg-name="Wu Tang Collection",Wu Tang Collection
+https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745
+#EXTINF:-1 group-title="English Movies" tvg-id="GrjngoWesternMovies.de@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/GrjngoWesternMovies.de.webp" tvg-name="Grjngo Western Movies",Grjngo Western Movies
+https://amogonetworx-grjngo-3-gb.samsung.wurl.tv/playlist.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="HBOAsia.sg@Vietnam" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/HBOAsia.sg.webp" tvg-name="HBO Asia (Vietnam feed)",HBO Asia (Vietnam feed)
+http://antm.dynu.net:14285/rtp/232.84.1.19:8088
+#EXTINF:-1 group-title="English Movies" tvg-id="MoviesNow.in@HD" tvg-language="English" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MOVIES_NOW/images/LOGO_HD/image.png" tvg-name="Movies Now HD",Movies Now HD (576p)
+http://27.124.71.27/Movies_Now/index.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="HBO.cz@SD" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" tvg-name="HBO",HBO (Europe) (1080p)
+http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="HBO2.cz@SD" tvg-language="English" tvg-logo="https://i.imgur.com/2e3muOJ.png" tvg-name="HBO 2",HBO 2 (Europe) (1080p)
+http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="HBO3.cz@SD" tvg-language="English" tvg-logo="https://i.imgur.com/3QIHh2V.png" tvg-name="HBO 3",HBO 3 (Europe) (1080p)
+http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="Cinemax.cz@Czechia" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" tvg-name="Cinemax",Cinemax (Europe) (1080p)
+http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="CinemaxHits.us@East" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/Cinemax_Hits_Logo.png/960px-Cinemax_Hits_Logo.png" tvg-name="Cinemax Hits",Cinemax Hits (United States) (1080p)
+http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="CinemaxClassics.us@East" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/66/Cinemax_Classics_Logo.png/960px-Cinemax_Classics_Logo.png" tvg-name="Cinemax Classics",Cinemax Classics (United States) (1080p)
+http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="Cinemax.us@West" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" tvg-name="Cinemax West",Cinemax (United States) West (720p)
+http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="Starz.us@West" tvg-language="English" tvg-logo="https://i.imgur.com/N7oSm4d.png" tvg-name="Starz West",Starz West (United States) (1080p)
+http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="StarzComedy.us@East" tvg-language="English" tvg-logo="https://i.imgur.com/JpKvjZe.png" tvg-name="Starz Comedy",Starz Comedy (United States) (1080p)
+http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="ShowtimeFamilyZone.us@East" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Showtime_Family_Zone.svg/960px-Showtime_Family_Zone.svg.png" tvg-name="Showtime Family Zone",Showtime Family Zone (United States) (720p)
+http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
 #EXTINF:-1 group-title="South Indian" tvg-id="Asianet.in@HD" tvg-logo="https://i.imgur.com/Wv7MOzg.png" tvg-name="Asianet HD",Asianet HD (1080p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:starasianet.smil/chunklist_b1928000.m3u8
 #EXTINF:-1 group-title="South Indian" tvg-id="AsianetMovies.in@SD" tvg-logo="https://i.imgur.com/cps67hs.png" tvg-name="Asianet Movies",Asianet Movies (396p)
@@ -579,153 +729,125 @@ http://ww6gvvez.ukminlt.fun/iptv/GKTT8YW6E9SFM2/527/index.m3u8?Billybob.Glory.To
 http://ronaldo.tvfor.pro/slEStOnTic/434exeg2tikzusx3dukea343
 #EXTINF:-1 group-title="Lifestyle" tvg-id="NDTVGoodTimes.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOOD_TIMES/images/LOGO_HD/image.png" tvg-name="NDTV Good Times",NDTV Good Times (1080p) (fallback 1)
 https://amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv/playlist/amg01448-samsungin-ndtvgoodtimes-samsungin/playlist.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="24HourFreeMovies.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/24HourFreeMovies.us.webp" tvg-name="24 Hour Free Movies",24 Hour Free Movies
-https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="30ATVClassicMovies.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/30ATVClassicMovies.us.webp" tvg-name="30A TV Classic Movies",30A TV Classic Movies
-https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="ActionHollywoodMovies.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ActionHollywoodMovies.us.webp" tvg-name="Action Hollywood Movies",Action Hollywood Movies
-https://lightning-actionhollywood-xiaomi.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="ActionHollywoodMovies.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ActionHollywoodMovies.us.webp" tvg-name="Action Hollywood Movies (NZ)",Action Hollywood Movies (NZ) (fallback 1)
-https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="ARTFLIXMovieClassics.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ARTFLIXMovieClassics.us.webp" tvg-name="ARTFLIX Movie Classics",ARTFLIX Movie Classics
-https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="DarkMatterTV.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/DarkMatterTV.us.webp" tvg-name="Dark Matter TV",Dark Matter TV
-https://tricoast-tv-dark-matter-01-us.ono.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="EbonyTVbyLionsgate.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/EbonyTVbyLionsgate.us.webp" tvg-name="Ebony TV by Lionsgate",Ebony TV by Lionsgate
-https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="FilmRiseWestern.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FilmRiseWestern.us.webp" tvg-name="FilmRise Western",FilmRise Western
-https://dz05z8iljgvbe.cloudfront.net/master.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="FrightFlix.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/FrightFlix.us.webp" tvg-name="FrightFlix",FrightFlix
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2229
-#EXTINF:-1 group-title="English Movies" tvg-id="GravitasMovies.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/GravitasMovies.us.webp" tvg-name="Gravitas Movies",Gravitas Movies
-https://d6dg3ebeih71x.cloudfront.net/Gravitas_Movies.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="HallmarkMoviesMore.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/HallmarkMoviesMore.us.webp" tvg-name="Hallmark Movies & More",Hallmark Movies & More
-https://dbrb49pjoymg4.cloudfront.net/v1/master/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/master.m3u8?ads.xumo_channelId=99991709
-#EXTINF:-1 group-title="English Movies" tvg-id="MaverickBlackCinema.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/MaverickBlackCinema.us.webp" tvg-name="Maverick Black Cinema",Maverick Black Cinema
-https://maverick-maverick-black-cinema-3-us.roku.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="MovieSphere.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/MovieSphere.us.webp" tvg-name="MovieSphere",MovieSphere
-https://moviesphereuk-samsunguk.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="MyTimeMovieNetworkEast.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/MyTimeMovieNetworkEast.us.webp" tvg-name="MyTime Movie Network",MyTime Movie Network
-https://mytime-tcl.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="NOST.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NOST.us.webp" tvg-name="NOST",NOST
-https://a-cdn.klowdtv.com/live2/nost_720p/playlist.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="OuterSphere.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/OuterSphere.us.webp" tvg-name="OuterSphere",OuterSphere
-https://d3o593mz1glx8d.cloudfront.net/OuterSphere_US.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="WatchitScream.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/WatchitScream.us.webp" tvg-name="Watch it Scream!",Watch it Scream!
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2246
-#EXTINF:-1 group-title="English Movies" tvg-id="WhiplashCinema.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/WhiplashCinema.us.webp" tvg-name="Whiplash Cinema",Whiplash Cinema
-https://cdn.whiplash.cc/whiplash-cinema/index.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="Cinevault80s.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Cinevault80s.us.webp" tvg-name="Cinevault 80s",Cinevault 80s
-https://gsn-cinevault-80s-2-us.roku.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="GREATmovies.uk@UK" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/GREATmovies.uk.webp" tvg-name="GREAT! movies",GREAT! movies
-https://amg01753-narrativeuk-amg01753c3-lg-gb-1833.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatmovies-lggb/playlist.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="GREATromance.uk@UK" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/GREATromance.uk.webp" tvg-name="GREAT! romance",GREAT! romance
-https://amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv/playlist/amg01753-narrativeuk-greatchristmas-lggb/playlist.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="KidsFlix.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/KidsFlix.us.webp" tvg-name="KidsFlix",KidsFlix
-https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=50
-#EXTINF:-1 group-title="English Movies" tvg-id="NollyAfrica.uk@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NollyAfrica.uk.webp" tvg-name="Nolly Africa",Nolly Africa
-https://amg02784-amg02784c2-amgplt0002.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02784-amg02784c2-amgplt0002/playlist.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="WuTangCollection.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/WuTangCollection.us.webp" tvg-name="Wu Tang Collection",Wu Tang Collection
-https://dbrb49pjoymg4.cloudfront.net/10001/99991745/hls/master.m3u8?ads.xumo_channelId=99991745
-#EXTINF:-1 group-title="English Movies" tvg-id="GrjngoWesternMovies.de@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/GrjngoWesternMovies.de.webp" tvg-name="Grjngo Western Movies",Grjngo Western Movies
-https://amogonetworx-grjngo-3-gb.samsung.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="HBOAsia.sg@Vietnam" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/HBOAsia.sg.webp" tvg-name="HBO Asia (Vietnam feed)",HBO Asia (Vietnam feed)
-http://antm.dynu.net:14285/rtp/232.84.1.19:8088
-#EXTINF:-1 group-title="English Movies" tvg-id="MoviesNow.in@HD" tvg-language="English" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MOVIES_NOW/images/LOGO_HD/image.png" tvg-name="Movies Now HD",Movies Now HD (576p)
-http://27.124.71.27/Movies_Now/index.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="HBO.cz@SD" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/960px-HBO_logo.svg.png" tvg-name="HBO",HBO (Europe) (1080p)
-http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="HBO2.cz@SD" tvg-language="English" tvg-logo="https://i.imgur.com/2e3muOJ.png" tvg-name="HBO 2",HBO 2 (Europe) (1080p)
-http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="HBO3.cz@SD" tvg-language="English" tvg-logo="https://i.imgur.com/3QIHh2V.png" tvg-name="HBO 3",HBO 3 (Europe) (1080p)
-http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="Cinemax.cz@Czechia" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" tvg-name="Cinemax",Cinemax (Europe) (1080p)
-http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="CinemaxHits.us@East" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/Cinemax_Hits_Logo.png/960px-Cinemax_Hits_Logo.png" tvg-name="Cinemax Hits",Cinemax Hits (United States) (1080p)
-http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="CinemaxClassics.us@East" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/66/Cinemax_Classics_Logo.png/960px-Cinemax_Classics_Logo.png" tvg-name="Cinemax Classics",Cinemax Classics (United States) (1080p)
-http://23.237.104.106:8080/USA_5STARMAX/index.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="Cinemax.us@West" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png" tvg-name="Cinemax West",Cinemax (United States) West (720p)
-http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="Starz.us@West" tvg-language="English" tvg-logo="https://i.imgur.com/N7oSm4d.png" tvg-name="Starz West",Starz West (United States) (1080p)
-http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="StarzComedy.us@East" tvg-language="English" tvg-logo="https://i.imgur.com/JpKvjZe.png" tvg-name="Starz Comedy",Starz Comedy (United States) (1080p)
-http://23.237.104.106:8080/USA_STARZ_COMEDY/index.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="ShowtimeFamilyZone.us@East" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Showtime_Family_Zone.svg/960px-Showtime_Family_Zone.svg.png" tvg-name="Showtime Family Zone",Showtime Family Zone (United States) (720p)
-http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="Now70s.uk@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Now70s.uk.webp" tvg-name="Now 70s",NOW 70s
-https://lightning-now70s-samsungnz.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="Now80s.uk@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Now80s.uk.webp" tvg-name="Now 80s",NOW 80s
-https://lightning-now80s-samsungnz.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="NOWRock.uk@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NOWRock.uk.webp" tvg-name="NOW Rock",NOW 90s
-https://lightning-now90s-samsungnz.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="English Music" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/MusicReload.custom.webp" tvg-name="MUSIC RELOAD",MUSIC RELOAD
-http://web.onair-radio.eu:1935/video/video/chunklist_w1235825277.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="VevoHipHopRB.uk" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/VevoHipHop.us.webp" tvg-name="Vevo Hip-Hop & R&B",VEVO HIP HOP & R&B
-https://d7i20u8nlyf1b.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-lymqk2na77cwn/VevoHipHopRB_GB.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="Retro.ru@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Retro.ru.webp" tvg-name="Retro",RETRO
-http://stream.mediawork.cz/retrotv/retrotvHQ1/chunklist_w636544618.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="CaliforniaMusicChannel.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/CaliforniaMusicChannel.us.webp" tvg-name="California Music Channel",California Music Channel
-https://cmc-cmctv-cineverse.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="ClubbingTV.us@UK" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ClubbingTV.us.webp" tvg-name="Clubbing TV",Clubbing TV
-https://a-cdn.klowdtv.com/live3/clubbingtv_720p/playlist.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="CMCUSACountryMusicChannel.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/CMCUSACountryMusicChannel.us.webp" tvg-name="CMC-USA Country Music Channel",CMC-USA Country Music Channel
-https://hwlive.streamingmediahosting.com/14215-live/0_obd393sh/playlist.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="Now90s00s.uk@Poland" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Now90s00s.uk.webp" tvg-name="Now 90s00s",Now 90s00s
-https://amg01076-amg01076c19-samsung-gb-6683.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="TheCountryNetwork.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/TheCountryNetwork.us.webp" tvg-name="The Country Network",The Country Network
-https://amg00600-amg00600c1-thecountrynetwork-us-5497.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="TraceUK.uk@HD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/TraceUK.uk.webp" tvg-name="Trace UK",Trace UK
-https://d2l4tng0wskzvn.cloudfront.net/Trace_GB.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="V2BEATTV.uk@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/V2BEATTV.uk.webp" tvg-name="V2BEAT TV",V2BEAT TV
-https://abr.de1se01.v2beat.live/playlist.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="VevoPop.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/VevoPop.us.webp" tvg-name="Vevo Pop",Vevo Pop
-https://amg00056-amg00056c6-rakuten-uk-3235.playouts.now.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="VideoMixTV.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/VideoMixTV.us.webp" tvg-name="Video Mix TV",Video Mix TV
-https://2-fss-2.streamhoster.com/pl_118/206436-3189488-1/playlist.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="XITE90sThrowback.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/XITE90sThrowback.us.webp" tvg-name="XITE 90's Throwback",XITE 90's Throwback
-https://d284aawtm5vi48.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-fjdfi2br1jtq7/XITE_90s_Throwback.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="QelloConcertsbyStingray.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/QelloConcertsbyStingray.ca.webp" tvg-name="Qello Concerts by Stingray",Qello Concerts by Stingray
-https://lotus.stingray.com/manifest/qello-qello001-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="StingrayClassicRock.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StingrayClassicRock.ca.webp" tvg-name="Stingray Classic Rock",Stingray Classic Rock
-https://lotus.stingray.com/manifest/ose-101ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="StingrayEverything80s.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StingrayEverything80s.ca.webp" tvg-name="Stingray Everything '80s",Stingray Everything '80s
-https://lotus.stingray.com/manifest/ose-128ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="StingrayFlashback70s.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StingrayFlashback70s.ca.webp" tvg-name="Stingray Flashback 70's",Stingray Flashback 70's
-https://lotus.stingray.com/manifest/ose-115ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="StingrayHitList.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StingrayHitList.ca.webp" tvg-name="Stingray Hit List",Stingray Hit List
-https://lotus.stingray.com/manifest/ose-107ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="StingrayHotCountry.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StingrayHotCountry.ca.webp" tvg-name="Stingray Hot Country",Stingray Hot Country
-https://lotus.stingray.com/manifest/ose-108ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="StingrayJukeboxOldies.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StingrayJukeboxOldies.ca.webp" tvg-name="Stingray Jukebox Oldies",Stingray Jukebox Oldies
-https://lotus.stingray.com/manifest/ose-021ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="StingrayNothinBut90s.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StingrayNothinBut90s.ca.webp" tvg-name="Stingray Nothin' But 90s",Stingray Nothin' But 90s
-https://lotus.stingray.com/manifest/ose-142ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="StingrayPopAdult.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StingrayPopAdult.ca.webp" tvg-name="Stingray Pop Adult",Stingray Pop Adult
-https://lotus.stingray.com/manifest/ose-104ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="StingrayRockAlternative.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StingrayRockAlternative.ca.webp" tvg-name="Stingray Rock Alternative",Stingray Rock Alternative
-https://lotus.stingray.com/manifest/ose-102ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="StingraySoulStorm.ca@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/StingraySoulStorm.ca.webp" tvg-name="Stingray Soul Storm",Stingray Soul Storm
-https://lotus.stingray.com/manifest/ose-134ads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="StingrayDJAZZ.ca@SD" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/14/Stingray_Djazz.png/960px-Stingray_Djazz.png" tvg-name="Stingray DJAZZ",Stingray DJAZZ (1080p)
-https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="StingrayKaraoke.ca@SD" tvg-language="English" tvg-logo="https://i.imgur.com/9TLTLS3.png" tvg-name="Stingray Karaoke",Stingray Karaoke (1080p)
-https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8
-#EXTINF:-1 group-title="English Music" tvg-id="VevoCountry.us@SD" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/5da0d75e84830900098a1ea0/featuredImage.jpg" tvg-name="Vevo Country",Vevo Country
-https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8
-#EXTINF:-1 group-title="English Entertainment" tvg-id="ElectricNow.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ElectricNow.us.webp" tvg-name="Electric Now",Electric Now
-https://amg01705-amg01705c1-amgplt0095.playout.now3.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="English Entertainment" tvg-id="Buzzr.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Buzzr.us.webp" tvg-name="Buzzr",Buzzr
-https://buzzrota-ono.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="English Entertainment" tvg-id="EntertainmentTonight.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/EntertainmentTonight.us.webp" tvg-name="Entertainment Tonight",Entertainment Tonight
-https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8
-#EXTINF:-1 group-title="English Entertainment" tvg-id="HollyWire.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/HollyWire.us.webp" tvg-name="HollyWire",HollyWire
-https://di1slo8304ver.cloudfront.net/playlist.m3u8
-#EXTINF:-1 group-title="English Entertainment" tvg-id="Circle.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Circle.us.webp" tvg-name="Circle",Circle
-https://circle-roku.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="English Entertainment" tvg-id="AbsoluteRealitybyWETV.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/AbsoluteRealitybyWETV.us.webp" tvg-name="Absolute Reality by WE TV",Absolute Reality by WE TV
-https://amc-absolutereality-1-us.plex.wurl.tv/playlist.m3u8
-#EXTINF:-1 group-title="English Entertainment" tvg-id="ClassicArtsShowcase.us@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ClassicArtsShowcase.us.webp" tvg-name="Classic Arts Showcase",Classic Arts Showcase
-https://classicarts.akamaized.net/hls/live/1024257/CAS/master.m3u8
-#EXTINF:-1 group-title="English Entertainment" tvg-id="Nosey.us@US" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Nosey.us.webp" tvg-name="Nosey",Nosey
-https://nosey-intl-1-samsungau.amagi.tv/playlist.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/09/Brazzers-logo.png" tvg-name="Brazzers TV Europe",Brazzers TV Europe
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/910/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/09/Brazzers-logo.png" tvg-name="Brazzers HD",Brazzers HD
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6182/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/09/Brazzers-logo.png" tvg-name="Brazzers eXXtra",Brazzers eXXtra
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6181/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Dorcel_TV.svg/250px-Dorcel_TV.svg.png" tvg-name="Dorcel TV HD",Dorcel TV HD
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/245/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Dorcel_TV.svg/250px-Dorcel_TV.svg.png" tvg-name="Dorcel TV FHD",Dorcel TV FHD
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/12131/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b6/Dorcel_TV.svg/250px-Dorcel_TV.svg.png" tvg-name="Dorcel Club",Dorcel Club
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6197/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/HustlerTV.svg/250px-HustlerTV.svg.png" tvg-name="Hustler HD Europe",Hustler HD Europe
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/244/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/HustlerTV.svg/250px-HustlerTV.svg.png" tvg-name="Hustler HD",Hustler HD
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/9065/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Play_Boy_TV_logo_2016.svg/250px-Play_Boy_TV_logo_2016.svg.png" tvg-name="Playboy TV",Playboy TV
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/527/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Play_Boy_TV_logo_2016.svg/250px-Play_Boy_TV_logo_2016.svg.png" tvg-name="Playboy TV Europe",Playboy TV Europe
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/20026/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2f/Play_Boy_TV_logo_2016.svg/250px-Play_Boy_TV_logo_2016.svg.png" tvg-name="Playboy Plus",Playboy Plus
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6242/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Penthouse_TV.svg/250px-Penthouse_TV.svg.png" tvg-name="Penthouse Gold HD",Penthouse Gold HD
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/5011/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Penthouse_TV.svg/250px-Penthouse_TV.svg.png" tvg-name="Penthouse Passion",Penthouse Passion
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/5010/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/26/Penthouse_TV.svg/250px-Penthouse_TV.svg.png" tvg-name="Penthouse Reality TV",Penthouse Reality TV
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/5012/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Vivid_Entertainment_logo.svg/250px-Vivid_Entertainment_logo.svg.png" tvg-name="Vivid TV Europe",Vivid TV Europe
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6264/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e1/Vivid_Entertainment_logo.svg/250px-Vivid_Entertainment_logo.svg.png" tvg-name="Vivid Red HD",Vivid Red HD
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/2162/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7f/Leo_TV.png/250px-Leo_TV.png" tvg-name="Leo TV",Leo TV
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6272/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/25/Sexy_Hot_logo.png/250px-Sexy_Hot_logo.png" tvg-name="Sexy Hot",Sexy Hot
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6282/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/4/41/XXL_TV_2024.png" tvg-name="XXL",XXL
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/5009/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://www.pasjatv.pl/files/tv/photo/max/152302558372_logo_privatetvhd_ok1.png" tvg-name="Private TV",Private TV
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/243/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://www.pasjatv.pl/files/tv/photo/max/152302558372_logo_privatetvhd_ok1.png" tvg-name="Private HD",Private HD
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6245/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d8/Vixen_TV_Canada_logo.png/250px-Vixen_TV_Canada_logo.png" tvg-name="Vixen HD",Vixen HD
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6265/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Exxxotica HD",Exxxotica HD
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/2397/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Exxxotica HD orig",Exxxotica HD orig
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/9346/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Pink Erotica 1",Pink Erotica 1
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/12146/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Pink Erotica 2",Pink Erotica 2
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/12147/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Pink Erotica 3",Pink Erotica 3
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/12148/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Pink Erotica 4",Pink Erotica 4
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/12149/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Pink Erotica 5",Pink Erotica 5
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/12150/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Pink Erotica 6",Pink Erotica 6
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/12151/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Pink Erotica 7",Pink Erotica 7
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/12152/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Pink Erotica 8",Pink Erotica 8
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/12153/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Erotic Spice",Erotic Spice
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/12110/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Redlight HD",Redlight HD
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/242/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="21 Sextury",21 Sextury
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/12205/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Adult Time",Adult Time
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6166/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="SexArt",SexArt
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6253/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Erotica X",Erotica X
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/12109/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="VeraPorn 4K",VeraPorn 4K
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/12137/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Stingray Pop Adult HD",Stingray Pop Adult HD
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/15002/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Day with a Pornstar",Day with a Pornstar
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6192/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Pornstar Red TV",Pornstar Red TV
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6243/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Big Ass Adult TV",Big Ass Adult TV
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6175/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Big Tits Adult TV",Big Tits Adult TV
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6177/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Brunette Adult TV",Brunette Adult TV
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6183/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Compilation Adult TV",Compilation Adult TV
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6187/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Gangbang Adult TV",Gangbang Adult TV
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6214/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Gay Adult TV",Gay Adult TV
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6215/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Live Cams Adult TV",Live Cams Adult TV
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6231/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="POV Adult TV",POV Adult TV
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6244/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Rough Adult TV",Rough Adult TV
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6250/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Russian Adult TV",Russian Adult TV
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6251/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Balkan Erotic",Balkan Erotic
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6270/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Erotic 2",Erotic 2
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6290/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Erotic 6",Erotic 6
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6293/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Erotic 7",Erotic 7
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6294/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Erotic 8",Erotic 8
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/6295/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="VeraPorn Group Sex",VeraPorn Group Sex
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/12141/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="VeraPorn Group Sex 2",VeraPorn Group Sex 2
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/12142/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Yosso TV Sexy",Yosso TV Sexy
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/14176/index.m3u8
+#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="VF Cartoon 18+",VF Cartoon 18+
+http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/11117/index.m3u8
