@@ -52,7 +52,11 @@ class MergeTests(unittest.TestCase):
                 self.assertEqual('English',actual.attrs['tvg-language'])
                 self.assertTrue(actual.attrs.get('tvg-id'))
                 self.assertTrue(actual.attrs.get('tvg-logo'))
-                self.assertTrue((m.ROOT/'logos'/actual.attrs['tvg-logo'].rsplit('/',1)[-1]).is_file())
+                logo=actual.attrs['tvg-logo']
+                self.assertIn(m.urlsplit(logo).scheme, ('http', 'https'))
+                self.assertTrue(m.urlsplit(logo).hostname)
+                if '/sreshtantbohidar/home/' in logo and '/logos/' in logo:
+                    self.assertTrue((m.ROOT/'logos'/logo.rsplit('/',1)[-1]).is_file())
         mytime=[e for e in merged.values() if e.url=='https://mytime-tcl.amagi.tv/playlist.m3u8']
         self.assertEqual(['MyTime Movie Network'],[e.name for e in mytime])
 

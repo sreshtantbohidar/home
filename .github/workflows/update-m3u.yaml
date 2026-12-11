@@ -34,8 +34,8 @@ jobs:
           python-version: '3.11'
       - name: Test parser and safe publishing
         run: python -m unittest discover -s tests -v
-      - name: Build playlist from checked-in sources
-        run: python merge_m3u.py
+      - name: Sync English categories into the published playlist
+        run: python tools/sync_english_only.py
       - name: Refresh mapped programme guide
         run: python tools/build_epg.py
       - name: Optional stream audit

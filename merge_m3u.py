@@ -79,6 +79,8 @@ def enrich(entry, metadata):
     # A name-specific mapping preserves HD/SD guide variants of one channel.
     entry.attrs.update(info)
     entry.attrs.update(named)
+    if entry.attrs.get('group-title', '').startswith('English '):
+        entry.attrs.setdefault('tvg-language', 'English')
     entry.attrs.setdefault('tvg-name', re.sub(r"\s*\([^)]*\)|\s*\[[^]]*\]", "", entry.name).strip())
     return entry
 
