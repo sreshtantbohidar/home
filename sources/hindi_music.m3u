@@ -11,7 +11,7 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-sagamusic-xiaomi/p
 https://mcncdndigital.com/balleballetv/index.m3u8
 #EXTINF:-1 group-title="Hindi Music" tvg-id="Music.India.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/MusicIndia.in.webp" tvg-name="Music India",MUSIC INDIA HD
 https://jmp2.uk/stvp-INBD4700015M0
-#EXTINF:-1 group-title="Hindi Music" tvg-id="Music.India.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/MusicIndia.in.webp" tvg-name="Music India",Music India (720p) [Not 24/7]
+#EXTINF:-1 group-title="Hindi Music" tvg-id="Music.India.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/MusicIndia.in.webp" tvg-name="Music India",Music India (720p) [Not 24/7] (fallback 1)
 https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8
 #EXTINF:-1 group-title="Hindi Music" tvg-id="B4U.Music.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/B4UMusic.in.webp" tvg-name="B4U Music",B4U MUSIC
 https://cdn.pishow.tv/ott/live/415/master.m3u8
@@ -47,7 +47,7 @@ https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8
 https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
 #EXTINF:-1 group-title="Hindi Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png",Balle Balle (1080p)
 https://mcncdndigital.com/worldpunjabitv/index.m3u8
-#EXTINF:-1 group-title="Hindi Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png",Balle Balle HD (1080p)
+#EXTINF:-1 group-title="Hindi Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png",Balle Balle HD (1080p) (fallback 1)
 https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8
 #EXTINF:-1 group-title="Hindi Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Boogle_Bollywood.png",Boogle Bollywood (720p)
 https://yuppnimrestreammum.akamaized.net/181224/smil:bogglebollywood.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b

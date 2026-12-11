@@ -19,7 +19,7 @@ https://server.thelegitpro.in/kalingatv/kalingatv/index.fmp4.m3u8
 https://cdn.pishow.tv/ott/live/1017/master.m3u8
 #EXTINF:-1 group-title="Odia" tvg-id="Nandighosha.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NandighoshaTV.in.webp" tvg-name="Nandighosha TV",Nandighosha TV (720p)
 https://mumt05.tangotv.in/87NeALx2NANDIGHOSHATV/index.m3u8
-#EXTINF:-1 group-title="Odia" tvg-id="Prarthana.TV.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/PrarthanaTV.in.webp" tvg-name="Prarthana TV",Prarthana TV (720p)
+#EXTINF:-1 group-title="Odia" tvg-id="Prarthana.TV.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/PrarthanaTV.in.webp" tvg-name="Prarthana TV",Prarthana TV (720p) (fallback 1)
 https://livetv.tarangplus.in/prarthana-origin/live/playlist.m3u8
 #EXTINF:-1 group-title="Odia" tvg-id="Argus.News.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ArgusNews.in.webp" tvg-name="Argus News",Argus News
 https://mumt05.tangotv.in/87NeALx2ARGUSNEWS/index.m3u8
@@ -99,17 +99,17 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01550-indiatv-indiatvlive-lg-lgin/p
 https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8
 #EXTINF:-1 group-title="News" tvg-id="NDTV.India.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NDTVIndia.in.webp" tvg-name="NDTV India",NDTV INDIA
 https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8
-#EXTINF:-1 group-title="News" tvg-id="NDTV.India.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NDTVIndia.in.webp" tvg-name="NDTV India",NDTV INDIA
+#EXTINF:-1 group-title="News" tvg-id="NDTV.India.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NDTVIndia.in.webp" tvg-name="NDTV India",NDTV INDIA (fallback 1)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01605-ndtvconvergence-ndtvindia-lgin/playlist.m3u8
 #EXTINF:-1 group-title="News" tvg-id="Aaj.Tak.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/AajTak.in.webp" tvg-name="Aaj Tak",AAJ TAK HD
 https://aajtakhdlive-amd.akamaized.net/hls/live/2014415/aajtakhd/aajtakhdlive/live_720p/chunks.m3u8
-#EXTINF:-1 group-title="News" tvg-id="Zee.News.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ZeeNews.in.webp" tvg-name="Zee News",Z NEWS
+#EXTINF:-1 group-title="News" tvg-id="Zee.News.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ZeeNews.in.webp" tvg-name="Zee News",Z NEWS (fallback 1)
 https://dknttpxmr0dwf.cloudfront.net/index_2.m3u8
 #EXTINF:-1 group-title="News" tvg-id="News.18.India.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/News18India.in.webp" tvg-name="News18 India",NEWS18 INDIA
 https://nw18live.cdn.jio.com/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 group-title="News" tvg-id="NDTV.24x7.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NDTV24x7.in.webp" tvg-name="NDTV 24x7",NDTV 24x7
 https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
-#EXTINF:-1 group-title="News" tvg-id="NDTV.24x7.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NDTV24x7.in.webp" tvg-name="NDTV 24x7",NDTV 24x7
+#EXTINF:-1 group-title="News" tvg-id="NDTV.24x7.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NDTV24x7.in.webp" tvg-name="NDTV 24x7",NDTV 24x7 (fallback 1)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01605-ndtvconvergence-ndtv24x7-lgin/playlist.m3u8
 #EXTINF:-1 group-title="News" tvg-id="Zee.Bharat.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ZeeBharat.in.webp" tvg-name="Zee Bharat",Zee Bharat (720p)
 https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeehindustan/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/96bbab12-582e-4540-af70-510ab6824581/main.m3u8
@@ -121,9 +121,9 @@ https://nw18live.cdn.jio.com/bpk-tv/CNN_News18_NW18_MOB/output01/playlist.m3u8
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2e31d831f08640ff92f65003bdc89991/index.m3u8
 #EXTINF:-1 group-title="News" tvg-id="Wion.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/WION.in.webp" tvg-name="WION",WION (1080p)
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
-#EXTINF:-1 group-title="News" tvg-id="Wion.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/WION.in.webp" tvg-name="WION",WION (720p)
+#EXTINF:-1 group-title="News" tvg-id="Wion.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/WION.in.webp" tvg-name="WION",WION (720p) (fallback 1)
 https://d7x8z4yuq42qn.cloudfront.net/index_1.m3u8
-#EXTINF:-1 group-title="News" tvg-id="Wion.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/WION.in.webp" tvg-name="WION",WION (Adaptive) (1080p)
+#EXTINF:-1 group-title="News" tvg-id="Wion.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/WION.in.webp" tvg-name="WION",WION (Adaptive) (1080p) (fallback 2)
 https://raw.githubusercontent.com/Alstruit/adaptive-streams/alstruit-10_23_in/streams/in/WION.in.m3u8
 #EXTINF:-1 group-title="News" tvg-id="LiveNOWfromFOX.us@SD" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/LiveNOWfromFOX.us.webp" tvg-name="LiveNOW from FOX",LiveNOW from FOX
 https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
@@ -176,7 +176,7 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01412-xiaomiasia-sagamusic-xiaomi/p
 https://mcncdndigital.com/balleballetv/index.m3u8
 #EXTINF:-1 group-title="Hindi Music" tvg-id="Music.India.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/MusicIndia.in.webp" tvg-name="Music India",MUSIC INDIA HD
 https://jmp2.uk/stvp-INBD4700015M0
-#EXTINF:-1 group-title="Hindi Music" tvg-id="Music.India.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/MusicIndia.in.webp" tvg-name="Music India",Music India (720p) [Not 24/7]
+#EXTINF:-1 group-title="Hindi Music" tvg-id="Music.India.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/MusicIndia.in.webp" tvg-name="Music India",Music India (720p) [Not 24/7] (fallback 1)
 https://streams.tangotv.in/MUSICINDIA/ORIGIN/index.m3u8
 #EXTINF:-1 group-title="Hindi Music" tvg-id="B4U.Music.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/B4UMusic.in.webp" tvg-name="B4U Music",B4U MUSIC
 https://cdn.pishow.tv/ott/live/415/master.m3u8
@@ -212,7 +212,7 @@ https://7xshreeshyam.akamaized.net/7XPunjabi/index.m3u8
 https://wiselp.wiseplayout.com/9X_Jalwa/master.m3u8
 #EXTINF:-1 group-title="Hindi Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png" tvg-name="Balle Balle",Balle Balle (1080p)
 https://mcncdndigital.com/worldpunjabitv/index.m3u8
-#EXTINF:-1 group-title="Hindi Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png" tvg-name="Balle Balle HD",Balle Balle HD (1080p)
+#EXTINF:-1 group-title="Hindi Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Balle_Balle_TV.png" tvg-name="Balle Balle HD",Balle Balle HD (1080p) (fallback 1)
 https://mcncdndigital.com/WorldPunjabiTV/livestream/playlist.m3u8
 #EXTINF:-1 group-title="Hindi Music" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Boogle_Bollywood.png" tvg-name="Boogle Bollywood",Boogle Bollywood (720p)
 https://yuppnimrestreammum.akamaized.net/181224/smil:bogglebollywood.smil/playlist.m3u8?hdnts=st=1735898689~exp=1835898688~acl=*~hmac=f5fe24724fe05481e3841f9eb5ab8efdee0a3dd83645ae9dcf45703f525bab7b
@@ -416,7 +416,7 @@ https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 https://cdn.pishow.tv/ott/live/419/master.m3u8
 #EXTINF:-1 group-title="Movies" tvg-id="Goldmines.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Goldmines.in.webp" tvg-name="Goldmines",Gold Mines
 https://streams.tangotv.in/GOLDMINES/ORIGIN/index.m3u8
-#EXTINF:-1 group-title="Movies" tvg-id="Goldmines.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Goldmines.in.webp" tvg-name="Goldmines",Gold Mines Movie
+#EXTINF:-1 group-title="Movies" tvg-id="Goldmines.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Goldmines.in.webp" tvg-name="Goldmines",Gold Mines Movie (fallback 1)
 https://streams.tangotv.in/GOLDMINEMOVIES/ORIGIN/index.m3u8
 #EXTINF:-1 group-title="Movies" tvg-id="Goldmines.Bollywood.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/GoldminesBollywood.in.webp" tvg-name="Goldmines Bollywood",Gold Mines Bollywood
 https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/index.m3u8
@@ -490,7 +490,7 @@ https://d1j2u714xk898n.cloudfront.net/scheduler/scheduleMaster/145.m3u8
 https://30a-tv.com/feeds/pzaz/30atvmovies.m3u8
 #EXTINF:-1 group-title="English Movies" tvg-id="ActionHollywoodMovies.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ActionHollywoodMovies.us.webp" tvg-name="Action Hollywood Movies",Action Hollywood Movies
 https://lightning-actionhollywood-xiaomi.amagi.tv/playlist.m3u8
-#EXTINF:-1 group-title="English Movies" tvg-id="ActionHollywoodMovies.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ActionHollywoodMovies.us.webp" tvg-name="Action Hollywood Movies (NZ)",Action Hollywood Movies (NZ)
+#EXTINF:-1 group-title="English Movies" tvg-id="ActionHollywoodMovies.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ActionHollywoodMovies.us.webp" tvg-name="Action Hollywood Movies (NZ)",Action Hollywood Movies (NZ) (fallback 1)
 https://amg01076-lightningintern-actionhollywood-samsungnz-82rry.amagi.tv/playlist/amg01076-lightningintern-actionhollywood-samsungnz/playlist.m3u8
 #EXTINF:-1 group-title="English Movies" tvg-id="ARTFLIXMovieClassics.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ARTFLIXMovieClassics.us.webp" tvg-name="ARTFLIX Movie Classics",ARTFLIX Movie Classics
 https://amogonetworx-artflix-1-nl.samsung.wurl.tv/playlist.m3u8
@@ -727,5 +727,5 @@ http://rr3.tvdosug.net/~201c530646afaf2b318ce39031c622e319c/97184/hls/pl.m3u8
 http://ww6gvvez.ukminlt.fun/iptv/GKTT8YW6E9SFM2/527/index.m3u8?Billybob.Glory.To.Ukraine!
 #EXTINF:-1 group-title="Lifestyle" tvg-id="PlayboyTV.us@HD" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/PlayboyTV.webp" tvg-name="Playboy TV",Playboy TV HD
 http://ronaldo.tvfor.pro/slEStOnTic/434exeg2tikzusx3dukea343
-#EXTINF:-1 group-title="Lifestyle" tvg-id="NDTVGoodTimes.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOOD_TIMES/images/LOGO_HD/image.png" tvg-name="NDTV Good Times",NDTV Good Times (1080p)
+#EXTINF:-1 group-title="Lifestyle" tvg-id="NDTVGoodTimes.in@SD" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOOD_TIMES/images/LOGO_HD/image.png" tvg-name="NDTV Good Times",NDTV Good Times (1080p) (fallback 1)
 https://amg01448-samsungin-ndtvgoodtimes-samsungin-ad-gp.amagi.tv/playlist/amg01448-samsungin-ndtvgoodtimes-samsungin/playlist.m3u8

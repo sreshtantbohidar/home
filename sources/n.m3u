@@ -5,17 +5,17 @@ https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01550-indiatv-indiatvlive-lg-lgin/p
 https://dknttpxmr0dwf.cloudfront.net/index_57.m3u8
 #EXTINF:-1 group-title="News" tvg-id="NDTV.India.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NDTVIndia.in.webp" tvg-name="NDTV India",NDTV INDIA
 https://ndtvindiaelemarchana.akamaized.net/hls/live/2003679/ndtvindia/master.m3u8
-#EXTINF:-1 group-title="News" tvg-id="NDTV.India.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NDTVIndia.in.webp" tvg-name="NDTV India",NDTV INDIA
+#EXTINF:-1 group-title="News" tvg-id="NDTV.India.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NDTVIndia.in.webp" tvg-name="NDTV India",NDTV INDIA (fallback 1)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01605-ndtvconvergence-ndtvindia-lgin/playlist.m3u8
 #EXTINF:-1 group-title="News" tvg-id="Aaj.Tak.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/AajTak.in.webp" tvg-name="Aaj Tak",AAJ TAK HD
 https://aajtakhdlive-amd.akamaized.net/hls/live/2014415/aajtakhd/aajtakhdlive/live_720p/chunks.m3u8
-#EXTINF:-1 group-title="News" tvg-id="Zee.News.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ZeeNews.in.webp" tvg-name="Zee News",Z NEWS
+#EXTINF:-1 group-title="News" tvg-id="Zee.News.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ZeeNews.in.webp" tvg-name="Zee News",Z NEWS (fallback 1)
 https://dknttpxmr0dwf.cloudfront.net/index_2.m3u8
 #EXTINF:-1 group-title="News" tvg-id="News.18.India.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/News18India.in.webp" tvg-name="News18 India",NEWS18 INDIA
 https://nw18live.cdn.jio.com/bpk-tv/News18_India_NW18_MOB/output01/index.m3u8
 #EXTINF:-1 group-title="News" tvg-id="NDTV.24x7.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NDTV24x7.in.webp" tvg-name="NDTV 24x7",NDTV 24x7
 https://ndtv24x7elemarchana.akamaized.net/hls/live/2003678/ndtv24x7/master.m3u8
-#EXTINF:-1 group-title="News" tvg-id="NDTV.24x7.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NDTV24x7.in.webp" tvg-name="NDTV 24x7",NDTV 24x7
+#EXTINF:-1 group-title="News" tvg-id="NDTV.24x7.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NDTV24x7.in.webp" tvg-name="NDTV 24x7",NDTV 24x7 (fallback 1)
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg01605-ndtvconvergence-ndtv24x7-lgin/playlist.m3u8
 #EXTINF:-1 group-title="News" tvg-id="Zee.Bharat.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ZeeBharat.in.webp" tvg-name="Zee Bharat",Zee Bharat (720p)
 https://vg-zeefta.akamaized.net/ptnr-yupptv/title-zeehindustan/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/96bbab12-582e-4540-af70-510ab6824581/main.m3u8
@@ -27,9 +27,9 @@ https://nw18live.cdn.jio.com/bpk-tv/CNN_News18_NW18_MOB/output01/playlist.m3u8
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/2e31d831f08640ff92f65003bdc89991/index.m3u8
 #EXTINF:-1 group-title="News" tvg-id="Wion.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/WION.in.webp" tvg-name="WION",WION (1080p)
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
-#EXTINF:-1 group-title="News" tvg-id="Wion.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/WION.in.webp" tvg-name="WION",WION (720p)
+#EXTINF:-1 group-title="News" tvg-id="Wion.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/WION.in.webp" tvg-name="WION",WION (720p) (fallback 1)
 https://d7x8z4yuq42qn.cloudfront.net/index_1.m3u8
-#EXTINF:-1 group-title="News" tvg-id="Wion.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/WION.in.webp" tvg-name="WION",WION (Adaptive) (1080p)
+#EXTINF:-1 group-title="News" tvg-id="Wion.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/WION.in.webp" tvg-name="WION",WION (Adaptive) (1080p) (fallback 2)
 https://raw.githubusercontent.com/Alstruit/adaptive-streams/alstruit-10_23_in/streams/in/WION.in.m3u8
 #EXTINF:-1 group-title="News" tvg-id="LiveNOWfromFOX.us@SD" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/LiveNOWfromFOX.us.webp" tvg-name="LiveNOW from FOX",LiveNOW from FOX
 https://fox-foxnewsnow-vizio.amagi.tv/playlist.m3u8
@@ -54,19 +54,19 @@ https://d1rc86nwwc9fag.cloudfront.net/vglive-sk-472500/abpnews/master.m3u8
 https://cdn.pishow.tv/ott/live/1053/master.m3u8
 #EXTINF:-1 group-title="News" tvg-id="News.9.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/News9Live.in.webp" tvg-name="News9Live",News9Live
 https://amg01106-amg01106c3-amgplt0844.playout.now3.amagi.tv/ts-ap-s1-n1/playlist/amg01106-amg01106c3-amgplt0844/playlist.m3u8
-#EXTINF:-1 group-title="News" tvg-id="Bharat24.in" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bharat_24.png" tvg-language="Hindi" tvg-name="Bharat24",Bharat24
+#EXTINF:-1 group-title="News" tvg-id="Bharat24.in" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bharat_24.png" tvg-name="Bharat24",Bharat24
 https://cdn.ottlive.co.in/bharat24/index.m3u8
-#EXTINF:-1 group-title="News" tvg-id="CNBCAwaaz.in" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCAwaaz.png" tvg-language="Hindi" tvg-name="CNBC Awaaz",CNBC Awaaz
+#EXTINF:-1 group-title="News" tvg-id="CNBCAwaaz.in" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCAwaaz.png" tvg-name="CNBC Awaaz",CNBC Awaaz
 https://n18syndication.akamaized.net/bpk-tv/CNBC_Awaaz_NW18_MOB/output01/master.m3u8
-#EXTINF:-1 group-title="News" tvg-id="CNBCTV18.in" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCTV18.png" tvg-language="English" tvg-name="CNBC TV18",CNBC TV18
+#EXTINF:-1 group-title="News" tvg-id="CNBCTV18.in" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CNBCTV18.png" tvg-name="CNBC TV18",CNBC TV18
 https://n18syndication.akamaized.net/bpk-tv/CNBC_TV18_NW18_MOB/output01/index.m3u8
-#EXTINF:-1 group-title="News" tvg-id="GoodNewsToday.in" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tez.png" tvg-language="Hindi" tvg-name="Good News Today",Good News Today
+#EXTINF:-1 group-title="News" tvg-id="GoodNewsToday.in" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tez.png" tvg-name="Good News Today",Good News Today
 https://cc-89m9zu7a2upfe.akamaized.net/hls/live/2016145/gnt/gntlive/playlist.m3u8
-#EXTINF:-1 group-title="News" tvg-id="NewsNation.in" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_Nation.png" tvg-language="Hindi" tvg-name="News Nation",News Nation
+#EXTINF:-1 group-title="News" tvg-id="NewsNation.in" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/News_Nation.png" tvg-name="News Nation",News Nation
 https://nn-khabriyatv.originein.in/nntv/national/master_nnna_khabriyatv.m3u8
-#EXTINF:-1 group-title="News" tvg-id="TimesNowNavbharat.in" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Times_Now_Navbharat.png" tvg-language="Hindi" tvg-name="Times Now Navbharat",Times Now Navbharat
+#EXTINF:-1 group-title="News" tvg-id="TimesNowNavbharat.in" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Times_Now_Navbharat.png" tvg-name="Times Now Navbharat",Times Now Navbharat
 https://dztlhgid9me95.cloudfront.net/live-tv/Vidgyor/navbharat/navbharat_master.m3u8
-#EXTINF:-1 group-title="News" tvg-id="TV9Bharatvarsh.in" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV9_Bharatvarsh.png" tvg-language="Hindi" tvg-name="TV9 Bharatvarsh",TV9 Bharatvarsh
+#EXTINF:-1 group-title="News" tvg-id="TV9Bharatvarsh.in" tvg-language="Hindi" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/TV9_Bharatvarsh.png" tvg-name="TV9 Bharatvarsh",TV9 Bharatvarsh
 https://bharatvarshnews9.akamaized.net/ts-ap-s1-n1/playlist/amg01106-amg01106c2-amgplt0844/playlist.m3u8
-#EXTINF:-1 group-title="News" tvg-id="France24.fr@English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/France_24.png" tvg-language="English" tvg-name="France 24 English",France 24 English
+#EXTINF:-1 group-title="News" tvg-id="France24.fr@English" tvg-language="English" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/France_24.png" tvg-name="France 24 English",France 24 English
 https://live.france24.com/hls/live/2037218/F24_EN_HI_HLS/master_2300.m3u8

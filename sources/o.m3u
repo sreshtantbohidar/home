@@ -19,7 +19,7 @@ https://server.thelegitpro.in/kalingatv/kalingatv/index.fmp4.m3u8
 https://cdn.pishow.tv/ott/live/1017/master.m3u8
 #EXTINF:-1 group-title="Odia" tvg-id="Nandighosha.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NandighoshaTV.in.webp" tvg-name="Nandighosha TV",Nandighosha TV (720p)
 https://mumt05.tangotv.in/87NeALx2NANDIGHOSHATV/index.m3u8
-#EXTINF:-1 group-title="Odia" tvg-id="Prarthana.TV.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/PrarthanaTV.in.webp" tvg-name="Prarthana TV",Prarthana TV (720p)
+#EXTINF:-1 group-title="Odia" tvg-id="Prarthana.TV.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/PrarthanaTV.in.webp" tvg-name="Prarthana TV",Prarthana TV (720p) (fallback 1)
 https://livetv.tarangplus.in/prarthana-origin/live/playlist.m3u8
 #EXTINF:-1 group-title="Odia" tvg-id="Argus.News.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/ArgusNews.in.webp" tvg-name="Argus News",Argus News
 https://mumt05.tangotv.in/87NeALx2ARGUSNEWS/index.m3u8
