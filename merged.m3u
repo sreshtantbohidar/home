@@ -550,6 +550,8 @@ http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
 http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 #EXTINF:-1 group-title="English Movies" tvg-id="ShowtimeFamilyZone.us@East" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Showtime_Family_Zone.svg/960px-Showtime_Family_Zone.svg.png" tvg-name="Showtime Family Zone",Showtime Family Zone (United States) (720p)
 http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="TNT.us@East" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tnt-us.png" tvg-name="TNT",TNT (1080p)
+http://212.5.144.156/tnt/index.m3u8
 #EXTINF:-1 group-title="English Movies" tvg-id="HBOLatinAmerica.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/hbo-lam.png" tvg-name="HBO (English)",HBO (English)
 https://cdnbarinas.tvzamora.com/hbohd/index.m3u8
 #EXTINF:-1 group-title="English Movies" tvg-id="HBO2LatinAmerica.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/hbo-2-lam.png" tvg-name="HBO 2 (English)",HBO 2 (English)
