@@ -1,0 +1,79 @@
+{
+ "checked_date": "2026-12-13",
+ "checked_categories": [
+  "English Movies"
+ ],
+ "channels_checked": 37,
+ "audio_video_sample_seconds": 5,
+ "initial_passed": 21,
+ "recovered_on_retry": [
+  "Cinemax Classics (United States)"
+ ],
+ "replaced_entries": 1,
+ "backlogged_entries": 14,
+ "non_english_audio_backlogged": 4,
+ "active_before": 425,
+ "active_after": 411,
+ "categories": {
+  "English Movies": {
+   "checked": 37,
+   "passed_initial": 21,
+   "recovered_on_retry": 1,
+   "replaced": 1,
+   "backlogged": 14
+  }
+ },
+ "audio_language_method": "HLS #EXT-X-MEDIA language tags, ffprobe stream language tags, and an on-screen ident frame from every playing stream. Audio was not listened to, so untagged feeds are reported as not tagged rather than confirmed English.",
+ "non_english_audio": [
+  {
+   "name": "HBO (Europe)",
+   "url": "http://88.212.15.50/live/test_hbo_hd_hevc/playlist.m3u8",
+   "audio_language": "Czech",
+   "resolution": "1080p",
+   "action": "backlogged, no English feed decoded"
+  },
+  {
+   "name": "HBO 2 (Europe)",
+   "url": "http://88.212.15.50/live/test_hbo2_hd_hevc/playlist.m3u8",
+   "audio_language": "Czech",
+   "resolution": "1080p",
+   "action": "backlogged, no English feed decoded"
+  },
+  {
+   "name": "HBO 3 (Europe)",
+   "url": "http://88.212.15.50/live/test_hbo3_hd_hevc/playlist.m3u8",
+   "audio_language": "Czech",
+   "resolution": "1080p",
+   "action": "backlogged, no English feed decoded"
+  },
+  {
+   "name": "Cinemax (Europe)",
+   "url": "http://88.212.15.50/live/test_cinemax_hd_hevc/playlist.m3u8",
+   "audio_language": "Czech",
+   "resolution": "1080p",
+   "action": "backlogged, no English feed decoded"
+  }
+ ],
+ "replaced": [
+  {
+   "name": "Ebony TV by Lionsgate",
+   "old_url": "https://aegis-cloudfront-1.tubi.video/a0ad4b53-ab3a-48dd-be12-bc7f533c372c/playlist.m3u8",
+   "new_url": "https://pb-6csswagmy4nat.akamaized.net/Ebony_TV_by_Lionsgate.m3u8",
+   "resolution": "640x360",
+   "audio_language": "eng (manifest tag)",
+   "identity": "EBONY ident on screen"
+  }
+ ],
+ "backlogged_dead": [
+  "Action Hollywood Movies (NZ)",
+  "Whiplash Cinema",
+  "GREAT! movies",
+  "GREAT! romance",
+  "Nolly Africa",
+  "Movies Now HD",
+  "Cinemax Hits (United States)",
+  "Cinemax (United States) West",
+  "Starz West (United States)",
+  "Showtime Family Zone (United States)"
+ ]
+}
