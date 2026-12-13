@@ -97,3 +97,29 @@ http://103.175.73.12:8080/live/270/270_0.m3u8
 https://j6nfugukcl.gpcdn.net/tile_5/master.m3u8
 #EXTINF:-1 group-title="Movies" tvg-logo="https://i.imgur.com/ugPo6ca.png",Bollywood Classic Romania (576p)
 https://hls02ns.antenaplay.ro/hls/bollywood-sd/index.m3u8
+#EXTINF:-1 group-title="Movies" tvg-id="StarGold2.in@SD" tvg-language="Hindi" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-gold-2-in.png" tvg-name="Star Gold 2",Star Gold 2 (576p)
+http://103.253.18.58:8000/play/a00r
+#EXTINF:-1 group-title="Movies" tvg-id="StarGoldSelect.in@HD" tvg-language="Hindi" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-gold-select-in.png" tvg-name="Star Gold Select",Star Gold Select (1080p)
+http://103.253.18.58:8000/play/a02u
+#EXTINF:-1 group-title="Movies" tvg-id="StarGoldRomance.in@SD" tvg-language="Hindi" tvg-name="Star Gold Romance",Star Gold Romance (576p)
+http://103.253.18.58:8000/play/a017
+#EXTINF:-1 group-title="Movies" tvg-id="StarGoldThrills.in@SD" tvg-language="Hindi" tvg-name="Star Gold Thrills",Star Gold Thrills (576p)
+http://103.253.18.58:8000/play/a00o
+#EXTINF:-1 group-title="Movies" tvg-id="StarUtsavMovies.in@SD" tvg-language="Hindi" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/star-utsav-movies-in.png" tvg-name="Star Utsav Movies",Star Utsav Movies (576p)
+http://149.71.34.166:8000/play/a059/index.m3u8
+#EXTINF:-1 group-title="Movies" tvg-id="ColorsCineplex.in@HD" tvg-language="Hindi" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-cineplex-hd-in.png" tvg-name="Colors Cineplex HD",Colors Cineplex HD (1080p)
+http://149.71.34.166:8000/play/a00b/index.m3u8
+#EXTINF:-1 group-title="Movies" tvg-id="ColorsCineplexBollywood.in@SD" tvg-language="Hindi" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-cineplex-bollywood-in.png" tvg-name="Colors Cineplex Bollywood",Colors Cineplex Bollywood (576p)
+http://103.72.101.252:8080/live/1763.m3u8
+#EXTINF:-1 group-title="Movies" tvg-id="ColorsCineplexSuperhits.in@SD" tvg-language="Hindi" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/colors-cineplex-superhits-in.png" tvg-name="Colors Cineplex Superhits",Colors Cineplex Superhits (576p)
+http://103.72.101.252:8080/live/1450.m3u8
+#EXTINF:-1 group-title="Movies" tvg-id="SonyMax2.in@SD" tvg-language="Hindi" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/sony-max-2-in.png" tvg-name="Sony Max 2",Sony Max 2 (576p)
+http://149.71.34.166:8000/play/a00z/index.m3u8
+#EXTINF:-1 group-title="Movies" tvg-id="ZeeClassic.in@SD" tvg-language="Hindi" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-classic-in.png" tvg-name="Zee Classic",Zee Classic (576p)
+http://103.72.101.252:8080/live/1691.m3u8
+#EXTINF:-1 group-title="Movies" tvg-id="ZeeBollywood.in@SD" tvg-language="Hindi" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/zee-bollywood-in.png" tvg-name="Zee Bollywood",Zee Bollywood (576p)
+http://149.71.34.166:8000/play/a01q/index.m3u8
+#EXTINF:-1 group-title="Movies" tvg-id="AndPictures.in@SD" tvg-language="Hindi" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/india/and-pictures-in.png" tvg-name="&pictures",&pictures (576p)
+https://trs1.aynaott.com/andpictureshd/index.m3u8
+#EXTINF:-1 group-title="Movies" tvg-id="AndXplor.in@HD" tvg-language="Hindi" tvg-name="&xplor HD",&xplor HD (1080p)
+http://149.71.34.166:8000/play/a001/index.m3u8
