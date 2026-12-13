@@ -65,3 +65,17 @@ http://23.237.104.106:8080/USA_CINEMAX_WEST/index.m3u8
 http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 #EXTINF:-1 group-title="English Movies" tvg-id="ShowtimeFamilyZone.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Showtime_Family_Zone.svg/960px-Showtime_Family_Zone.svg.png",Showtime Family Zone (United States) (720p)
 http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="HBOLatinAmerica.us" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/de/HBO_logo.svg/320px-HBO_logo.svg.png" tvg-name="HBO (English)",HBO (English)
+https://cdnbarinas.tvzamora.com/hbohd/index.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="HBO2LatinAmerica.us" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6c/HBO2_logo.svg/320px-HBO2_logo.svg.png" tvg-name="HBO 2 (English)",HBO 2 (English)
+https://cdnbarinas.tvzamora.com/hbo2/index.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="HBOFamilyLatinAmerica.us" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/HBO_Family.svg/320px-HBO_Family.svg.png" tvg-name="HBO Family (English)",HBO Family (English)
+https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="HBOSignatureLatinAmerica.us" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9e/HBO_Signature.svg/320px-HBO_Signature.svg.png" tvg-name="HBO Signature (English)",HBO Signature (English)
+https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="HBOPopLatinAmerica.us" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1b/HBO_Pop.svg/320px-HBO_Pop.svg.png" tvg-name="HBO Pop (English)",HBO Pop (English)
+https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="HBOXtremeLatinAmerica.us" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/HBO_Xtreme.svg/320px-HBO_Xtreme.svg.png" tvg-name="HBO Xtreme (English)",HBO Xtreme (English)
+https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
+#EXTINF:-1 group-title="English Movies" tvg-id="HBOPlusLatinAmerica.us" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Logohboplus2019.svg/320px-Logohboplus2019.svg.png" tvg-name="HBO+ (English)",HBO+ (English)
+https://cdnbarinas.tvzamora.com/hbomas/index.m3u8
