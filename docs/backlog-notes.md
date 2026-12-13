@@ -5,7 +5,7 @@ One JSON and M3U file per category, directly in this folder. Every JSON entry ha
 | Category | Entries | Links and checks |
 |---|---:|---|
 | English Entertainment | 3 | [english-entertainment.m3u](../backlog/english-entertainment.m3u), [JSON](../backlog/english-entertainment.json) |
-| English Movies | 5 | [english-movies.m3u](../backlog/english-movies.m3u), [JSON](../backlog/english-movies.json) |
+| English Movies | 19 | [english-movies.m3u](../backlog/english-movies.m3u), [JSON](../backlog/english-movies.json) |
 | English Music | 1 | [english-music.m3u](../backlog/english-music.m3u), [JSON](../backlog/english-music.json) |
 | Hindi Entertainment | 4 | [hindi-entertainment.m3u](../backlog/hindi-entertainment.m3u), [JSON](../backlog/hindi-entertainment.json) |
 | Kids | 6 | [kids.m3u](../backlog/kids.m3u), [JSON](../backlog/kids.json) |
