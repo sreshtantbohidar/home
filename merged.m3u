@@ -456,6 +456,8 @@ https://shd-gcp-live.edgenextcdn.net/live/bitmovin-mbc-bollywood/546eb40d7dcf9a2
 https://fta.ektv.in/live/48/48_0.m3u8
 #EXTINF:-1 group-title="Movies" tvg-logo="https://dtil.tmsimg.com/assets/s143302_ld_h15_aa.png?lock=720x540" tvg-name="Manoranjan Grand",Manoranjan Grand (720p)
 https://cdn.pishow.tv/ott/live/1011/master.m3u8
+#EXTINF:-1 group-title="Movies" tvg-id="ManoranjanPrime.in@SD" tvg-language="Hindi" tvg-name="Manoranjan Prime",Manoranjan Prime (576p)
+https://cdn.pishow.tv/ott/live/1474/master.m3u8
 #EXTINF:-1 group-title="Movies" tvg-logo="https://i.ibb.co/yF9MPTDK/blyflx.png" tvg-name="NH BollyFlix",NH BollyFlix (1080p)
 https://jmp2.uk/stvp-IN46000140Q
 #EXTINF:-1 group-title="Movies" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/p_pktflm.png" tvg-name="Pocket Films",Pocket Films
