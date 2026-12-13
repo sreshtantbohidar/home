@@ -6,9 +6,17 @@ A categorized M3U playlist for Next Gen and other compatible IPTV players.
 - [Combined programme guide](https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/guide.xml.gz)
 - Sources: Odia, Doordarshan, News, Hindi Music, English Music, Hindi Entertainment, English Entertainment, Movies, English Movies, Kids, Sports, Knowledge and Lifestyle under `sources/`.
 
+## December 13, 2026: English Movies checked for health and English audio
+
+Checked all **37 English Movies streams**, decoding five-second video and audio samples and checking the audio language of each. **21** passed at once, **Cinemax Classics (US)** failed once and recovered on retry, and **1** was replaced: **Ebony TV by Lionsgate** now uses its 360p Akamai feed with an English manifest tag and the EBONY ident on screen.
+
+**14 entries left the active playlist.** Four play at 1080p but carry only Czech audio: **HBO (Europe)**, **HBO 2 (Europe)**, **HBO 3 (Europe)** and **Cinemax (Europe)**. No English feed of those channels decoded, and the one English-tagged Cinemax candidate was a session-token Vietnamese link with a third-party overlay, so it was rejected. Ten more did not play after two attempts: **Action Hollywood Movies (NZ)**, **Whiplash Cinema**, **GREAT! movies**, **GREAT! romance**, **Nolly Africa**, **Movies Now HD**, **Cinemax Hits (US)**, **Cinemax (US) West**, **Starz West (US)** and **Showtime Family Zone (US)**. All fourteen sit in the [English Movies backlog](../backlog/english-movies.m3u) with their original URLs, check dates and reasons.
+
+Audio language came from the HLS `#EXT-X-MEDIA` tags, ffprobe language tags and an on-screen ident frame; audio was not listened to, so untagged feeds read as not tagged rather than confirmed English. The active playlist now holds **411 unique streams** and the 13 repository tests pass. [Checks](../reports/english-movies-audit-2026-12-13.json). Refresh the playlist in Next Gen to load this change.
+
 ## December 2, 2026: verified Full HD fashion feeds
 
-Added **Code Fashion TV (1080p)**, a Bulgarian fashion channel, and **CCTV Women’s Fashion (1080p)**, a Chinese fashion/lifestyle channel, with local logos and language metadata. Their actual highest 1920×1080 renditions decoded for eight seconds with audio; channel identities were visually checked. Existing **FashionTV Secrets (1080p)** and **FashionTV (Russia, 1080p)** also passed Full HD decoding. Their adaptive source URLs remain unchanged.
+Added **Code Fashion TV (1080p)**, a Bulgarian fashion channel, and **CCTV Women's Fashion (1080p)**, a Chinese fashion/lifestyle channel, with local logos and language metadata. Their actual highest 1920x1080 renditions decoded for eight seconds with audio; channel identities were visually checked. Existing **FashionTV Secrets (1080p)** and **FashionTV (Russia, 1080p)** also passed Full HD decoding. Their adaptive source URLs remain unchanged.
 
 No working FashionTV UHD/4K stream was verified. FashionTV Paris stays on its verified 480p fallback. The active playlist now contains **246 unique streams**. [Checks](../reports/fashion-fullhd-expansion-2026-12-02.json). README files remain empty.
 
@@ -32,7 +40,7 @@ Moved four unusable entries (two Sony SAB links, Star Plus HD and Zee TV) out of
 
 Added **39 playback-verified channels**: 10 English Entertainment, 10 Hindi Entertainment, 9 Lifestyle and 10 Kids. The playlist now has **280 unique streams**, all with local icons.
 
-Fashion additions include **FashionBox**, **Fashion&LifeStyle**, **FashionTV (Russia)** and **World Fashion Channel International**; the latter uses the broadcaster’s own live-page URL. Lifestyle also gains Fashion Finds (shopping), Superyacht TV, The Design Network, The Jamie Oliver Channel and NDTV Good Times. New cartoon choices include Mr Bean Animated, Smurf TV, Kartoon Channel!, LEGO Channel and Moonbug Kids.
+Fashion additions include **FashionBox**, **Fashion&LifeStyle**, **FashionTV (Russia)** and **World Fashion Channel International**; the latter uses the broadcaster's own live-page URL. Lifestyle also gains Fashion Finds (shopping), Superyacht TV, The Design Network, The Jamie Oliver Channel and NDTV Good Times. New cartoon choices include Mr Bean Animated, Smurf TV, Kartoon Channel!, LEGO Channel and Moonbug Kids.
 
 Every addition passed both video/audio probing and a five-second decode with non-silent audio. Comet and Garfield and Friends failed the decode timeout and were not added. Twelve matching programme-guide mappings were added; missing schedules have no invented programme entries. Original music groups and the 11 Stingray channels at the bottom of English Music are unchanged. Public links can change or be restricted; testing does not establish redistribution rights.
 
@@ -80,7 +88,7 @@ Checked 14 candidate URLs and confirmed audio and video for all three selected s
 
 Added **37 new channel identities and stream URLs**: **22** in Music, **7** in English Movies and **8 Hindi movie channels** in Movies. The combined playlist now contains **232 unique stream URLs**. Existing channel URLs and categories are preserved; Goldmines Movies was skipped because its stream already exists as Gold Mines Movie.
 
-Music additions include California Music Channel, CMC-USA Country Music Channel, Clubbing TV, LIVExLIVE, Now 90s00s, Qello Concerts, The Country Network, Trace UK, V2BEAT TV, Vevo Pop, Video Mix TV, XITE 90's Throwback, and ten Stingray song channels spanning classic rock, pop, country, oldies and the 1970s–1990s. The Stingray song channels show artwork rather than continuous music videos. English is the selected feed language; individual songs and occasional programs may use other languages.
+Music additions include California Music Channel, CMC-USA Country Music Channel, Clubbing TV, LIVExLIVE, Now 90s00s, Qello Concerts, The Country Network, Trace UK, V2BEAT TV, Vevo Pop, Video Mix TV, XITE 90's Throwback, and ten Stingray song channels spanning classic rock, pop, country, oldies and the 1970s-1990s. The Stingray song channels show artwork rather than continuous music videos. English is the selected feed language; individual songs and occasional programs may use other languages.
 
 English Movies adds Cinevault 80s, GREAT! movies, GREAT! romance, KidsFlix, Nolly Africa, Wu Tang Collection and Grjngo Western Movies (UK English feed). These include Hollywood classics, romance, family films, English-language African cinema and dubbed martial-arts/Western films; some channels also schedule series or seasonal programming. Movies adds All Time Movies, Goldmines 2, Goldmines Action, Maha Movie, Manoranjan Grand, MH One Movies, Shemaroo Josh and Zee South Flix.
 
