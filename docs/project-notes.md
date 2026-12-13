@@ -6,13 +6,15 @@ A categorized M3U playlist for Next Gen and other compatible IPTV players.
 - [Combined programme guide](https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/guide.xml.gz)
 - Sources: Odia, Doordarshan, News, Hindi Music, English Music, Hindi Entertainment, English Entertainment, Movies, English Movies, Kids, Sports, Knowledge and Lifestyle under `sources/`.
 
-## December 13, 2026: English Movies checked for health and English audio
+## December 13, 2026: English Movies health check and restore
 
-Checked all **37 English Movies streams**, decoding five-second video and audio samples and checking the audio language of each. **21** passed at once, **Cinemax Classics (US)** failed once and recovered on retry, and **1** was replaced: **Ebony TV by Lionsgate** now uses its 360p Akamai feed with an English manifest tag and the EBONY ident on screen.
+Checked all **37 English Movies streams** with five-second video and audio decode samples from a machine outside India. Ten of them refused that machine, so they were moved to the backlog. The owner reported that all ten play from India, and a second check confirmed their manifests answer: **Action Hollywood Movies (NZ)**, **Whiplash Cinema**, **GREAT! movies**, **GREAT! romance**, **Nolly Africa**, **Movies Now HD**, **Cinemax Hits (US)**, **Cinemax (US) West**, **Starz West (US)** and **Showtime Family Zone (US)**. All ten are back in the active playlist and removed from the backlog. A refusal from a hosting network outside the viewing region is not proof that a stream is dead, so a channel is now removed only when the owner asks for it or the link is clearly gone.
 
-**14 entries left the active playlist.** Four play at 1080p but carry only Czech audio: **HBO (Europe)**, **HBO 2 (Europe)**, **HBO 3 (Europe)** and **Cinemax (Europe)**. No English feed of those channels decoded, and the one English-tagged Cinemax candidate was a session-token Vietnamese link with a third-party overlay, so it was rejected. Ten more did not play after two attempts: **Action Hollywood Movies (NZ)**, **Whiplash Cinema**, **GREAT! movies**, **GREAT! romance**, **Nolly Africa**, **Movies Now HD**, **Cinemax Hits (US)**, **Cinemax (US) West**, **Starz West (US)** and **Showtime Family Zone (US)**. All fourteen sit in the [English Movies backlog](../backlog/english-movies.m3u) with their original URLs, check dates and reasons.
+**Ebony TV by Lionsgate** was replaced with its Akamai feed (360p, English manifest tag, EBONY ident on screen), and **Cinemax Classics (US)** recovered on retry.
 
-Audio language came from the HLS `#EXT-X-MEDIA` tags, ffprobe language tags and an on-screen ident frame; audio was not listened to, so untagged feeds read as not tagged rather than confirmed English. The active playlist now holds **411 unique streams** and the 13 repository tests pass. [Checks](../reports/english-movies-audit-2026-12-13.json). Refresh the playlist in Next Gen to load this change.
+Four 1080p feeds with **Czech-only audio** stay out of the English category pending the owner's word: **HBO (Europe)**, **HBO 2 (Europe)**, **HBO 3 (Europe)** and **Cinemax (Europe)**. Their original links and metadata sit in the [English Movies backlog](../backlog/english-movies.m3u), which now holds 9 entries.
+
+Audio language is no longer checked on every stream; the owner names the channels with the wrong audio. The active playlist holds **421 unique streams**. [Checks](../reports/english-movies-audit-2026-12-13.json). Refresh the playlist in Next Gen to load this change.
 
 ## December 2, 2026: verified Full HD fashion feeds
 
