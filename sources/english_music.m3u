@@ -62,3 +62,5 @@ https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master
 
 #EXTINF:-1 tvg-id="VevoCountry.us@SD" tvg-logo="https://images.pluto.tv/channels/5da0d75e84830900098a1ea0/featuredImage.jpg" group-title="English Music" tvg-language="English",Vevo Country
 https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8
+#EXTINF:-1 group-title="English Music" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Music Box Sexy",Music Box Sexy
+http://88.212.15.50/live/mb_sexy/index.m3u8
