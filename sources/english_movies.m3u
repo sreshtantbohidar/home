@@ -56,7 +56,7 @@ https://amg01753-narrativeuk-amg01753c2-lg-gb-1832.playouts.now.amagi.tv/playlis
 #EXTINF:-1 group-title="English Movies" tvg-id="NollyAfrica.uk@SD" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/NollyAfrica.uk.webp" tvg-name="Nolly Africa",Nolly Africa
 https://amg02784-amg02784c2-amgplt0002.playout.now3.amagi.tv/ts-eu-w1-n2/playlist/amg02784-amg02784c2-amgplt0002/playlist.m3u8
 #EXTINF:-1 group-title="English Movies" tvg-id="MoviesNow.in" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_MOVIES_NOW/images/LOGO_HD/image.png",Movies Now (360p)
-http://27.124.71.27/Movies_Now/tracks-v1a1/mono.m3u8
+http://27.124.71.27/Movies_Now/index.m3u8
 #EXTINF:-1 group-title="English Movies" tvg-id="CinemaxHits.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/f/fb/Cinemax_Hits_Logo.png/960px-Cinemax_Hits_Logo.png",Cinemax Hits (United States) (1080p)
 http://23.237.104.106:8080/USA_MOREMAX/index.m3u8
 #EXTINF:-1 group-title="English Movies" tvg-id="Cinemax.us@West" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Cinemax_2016.svg/960px-Cinemax_2016.svg.png",Cinemax (United States) West (720p)
@@ -66,20 +66,20 @@ http://23.237.104.106:8080/USA_STARZ_WEST/index.m3u8
 #EXTINF:-1 group-title="English Movies" tvg-id="ShowtimeFamilyZone.us@East" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0b/Showtime_Family_Zone.svg/960px-Showtime_Family_Zone.svg.png",Showtime Family Zone (United States) (720p)
 http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
 #EXTINF:-1 group-title="English Movies" tvg-id="TNT.us@East" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/tnt-us.png" tvg-name="TNT",TNT (720p)
-https://cdnbarinas.tvzamora.com/tnthd/index.m3u8
+http://15.204.246.24:8080/TNTHD/index.m3u8
 #EXTINF:-1 group-title="English Movies" tvg-id="WarnerTVLatinAmerica.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/warner-channel-lam.png" tvg-name="Warner TV (English)",Warner TV (English) (1080p)
-https://cdnbarinas.tvzamora.com/warner/index.m3u8
+http://15.204.246.24:8080/WarnerChannelHD/index.m3u8
 #EXTINF:-1 group-title="English Movies" tvg-id="HBOLatinAmerica.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/hbo-lam.png" tvg-name="HBO (English)",HBO (English)
-https://cdnbarinas.tvzamora.com/hbohd/index.m3u8
+http://15.204.246.24:8080/HBOHD/index.m3u8
 #EXTINF:-1 group-title="English Movies" tvg-id="HBO2LatinAmerica.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/hbo-2-lam.png" tvg-name="HBO 2 (English)",HBO 2 (English)
-https://cdnbarinas.tvzamora.com/hbo2/index.m3u8
+http://15.204.246.24:8080/HBO2HD/index.m3u8
 #EXTINF:-1 group-title="English Movies" tvg-id="HBOFamilyLatinAmerica.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/hbo-family-lam.png" tvg-name="HBO Family (English)",HBO Family (English)
-https://cdnbarinas.tvzamora.com/hbofamily/index.m3u8
+http://15.204.246.24:8080/HBOFamilyHD/index.m3u8
 #EXTINF:-1 group-title="English Movies" tvg-id="HBOSignatureLatinAmerica.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/hbo-signature-lam.png" tvg-name="HBO Signature (English)",HBO Signature (English)
 https://cdnbarinas.tvzamora.com/hbosignature/index.m3u8
 #EXTINF:-1 group-title="English Movies" tvg-id="HBOPopLatinAmerica.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/hbo-pop-lam.png" tvg-name="HBO Pop (English)",HBO Pop (English)
-https://cdnbarinas.tvzamora.com/hbopop/index.m3u8
+http://15.204.246.24:8080/HBOPOPHD/index.m3u8
 #EXTINF:-1 group-title="English Movies" tvg-id="HBOXtremeLatinAmerica.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/hbo-xtreme-lam.png" tvg-name="HBO Xtreme (English)",HBO Xtreme (English)
-https://cdnbarinas.tvzamora.com/hboxtreme/index.m3u8
+http://15.204.246.24:8080/HBOXTREMEHD/index.m3u8
 #EXTINF:-1 group-title="English Movies" tvg-id="HBOPlusLatinAmerica.us" tvg-language="English" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/world-latin-america/hbo-plus-lam.png" tvg-name="HBO+ (English)",HBO+ (English)
-https://cdnbarinas.tvzamora.com/hbomas/index.m3u8
+http://15.204.246.24:8080/HBOPlusHD/index.m3u8
