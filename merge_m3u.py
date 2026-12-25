@@ -11,6 +11,7 @@ SOURCES = {"Odia": "o.m3u", "Doordarshan": "dd.m3u", "News": "n.m3u",
            "Hindi Music": "hindi_music.m3u", "English Music": "english_music.m3u", "Hindi Entertainment": "he.m3u", "English Entertainment": "english_entertainment.m3u", "Movies": "mo.m3u",
            "English Movies": "english_movies.m3u", "South Indian": "south_indian.m3u",
            "Kids": "k.m3u", "Sports": "spo.m3u", "Knowledge": "kno.m3u", "Lifestyle": "f.m3u"}
+EXTRA_SOURCES = [("Lifestyle", "f_adult.m3u")]
 ATTR = re.compile(r'([\w-]+)="([^"]*)"')
 EPG_URL = "https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/guide.xml.gz"
 
@@ -65,8 +66,10 @@ def parse(content, category=""):
 
 def all_sources(root=ROOT):
     entries = []
-    for category, filename in SOURCES.items():
-        content = (root / 'sources' / filename).read_text(encoding='utf-8-sig')
+    for category, filename in [*SOURCES.items(), *EXTRA_SOURCES]:
+        path = root / 'sources' / filename
+        if not path.exists(): continue
+        content = path.read_text(encoding='utf-8-sig')
         if not content.strip().startswith('#EXTM3U'): raise ValueError(f"Invalid source: {filename}")
         entries.extend(parse(content, category))
     return entries
