@@ -296,6 +296,8 @@ https://lotus.stingray.com/manifest/djazz-djaads-montreal/samsungtvplus/master.m
 https://lotus.stingray.com/manifest/karaoke-kar000-montreal/samsungtvplus/master.m3u8
 #EXTINF:-1 group-title="English Music" tvg-id="VevoCountry.us@SD" tvg-language="English" tvg-logo="https://images.pluto.tv/channels/5da0d75e84830900098a1ea0/featuredImage.jpg" tvg-name="Vevo Country",Vevo Country
 https://jmp2.uk/plu-5da0d75e84830900098a1ea0.m3u8
+#EXTINF:-1 group-title="English Music" tvg-language="English" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Music Box Sexy",Music Box Sexy
+http://88.212.15.50/live/mb_sexy/index.m3u8
 #EXTINF:-1 group-title="Hindi Entertainment" tvg-id="NAZARA.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/EpicBharat.in.webp" tvg-name="Epic Bharat",Nazara (1080p)
 https://epiconvh.akamaized.net/live/nazara/master.m3u8
 #EXTINF:-1 group-title="Hindi Entertainment" tvg-id="Colors.in" tvg-logo="https://raw.githubusercontent.com/sreshtantbohidar/home/refs/heads/main/logos/Colors.in.webp" tvg-name="Colors",Colors (SD, APAC)
@@ -857,8 +859,6 @@ http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/14176/index.m3u8
 http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/11117/index.m3u8
 #EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="FAP TV (720p)",FAP TV (720p)
 https://edge.enhdtv.com/faptv/index.m3u8
-#EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Music Box Sexy",Music Box Sexy
-http://88.212.15.50/live/mb_sexy/index.m3u8
 #EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Eroxxx HD",Eroxxx HD
 http://05293b01.ottolok.net/iptv/5ZBKQAEG9QQXS2/5015/index.m3u8
 #EXTINF:-1 group-title="Lifestyle" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d9/Adults_only_warning.png/250px-Adults_only_warning.png" tvg-name="Penthouse Reality TV FHD",Penthouse Reality TV FHD
